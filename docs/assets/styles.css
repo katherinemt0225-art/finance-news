@@ -472,3 +472,5 @@ table.t th.n{text-align:right}
 .src-line a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
 .src-line a:hover{border-bottom-color:var(--ink)}
 .src-line b{font-weight:600;color:var(--ink)}
+.gloss{color:var(--muted);font-size:.86em;font-weight:400;white-space:nowrap}
+.regime .gloss,.brief .hero .gloss,.brief .closing .gloss{color:#9aa8c0}

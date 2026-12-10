@@ -212,7 +212,7 @@ function evCard(e, open){
   </article>`;
 }
 function bindCards(root = $('#view')){
-  $$('[data-toggle]', root).forEach(b => b.onclick = () => { const c = b.closest('.ncard'); const ex = $('.ex', c); ex.classList.toggle('hidden'); b.textContent = ex.classList.contains('hidden') ? '展开分析' : '收起'; linkIndicators(c); });
+  $$('[data-toggle]', root).forEach(b => b.onclick = () => { const c = b.closest('.ncard'); const ex = $('.ex', c); ex.classList.toggle('hidden'); b.textContent = ex.classList.contains('hidden') ? '展开分析' : '收起'; linkIndicators(c); glossify(c); });
   $$('[data-bm]', root).forEach(b => b.onclick = () => { const id = b.dataset.bm; S.saved = S.saved.includes(id) ? S.saved.filter(x => x !== id) : S.saved.concat(id); save('saved'); b.classList.toggle('on'); b.innerHTML = ic('bm', 20, S.saved.includes(id) ? 'fill="currentColor"' : ''); });
   $$('[data-askev]', root).forEach(b => b.onclick = () => { const e = allEvents().find(x => x.id === b.dataset.askev); if(e) openDrawer({mode:'sel', text: e.title, context: [e.summary, e.facts, e.interpretation].filter(Boolean).join(' '), section: e.category + ' · ' + e.date}); });
 }
@@ -242,10 +242,11 @@ PAGES.home = {crumb:'Home', render(){
   <div class="sec-t">Five markets today</div><div class="sec-s">美国 · 英国 · 香港 · 中国 · 国际 —— 每个市场的关键价格与最重要的一条信息</div>
   <div class="five">${REGIONS.map(([r, zh]) => { const its = REGION_KEYS[r].map(id => (D.market.items || []).find(x => x.id === id)).filter(Boolean);
       const evs = recent.filter(e => regionsOf(e).includes(r)).sort((a, b) => b.importance - a.importance || b.date.localeCompare(a.date));
-      const fd = ((D.feeds && D.feeds.items) || []).filter(f => f.region === r)[0];
+      const FIN = /market|stock|share|bank|HKMA|SFC|HKEX|economy|econom|financ|IPO|yuan|dollar|rate|bond|property|trade|invest|Hang Seng|inflation|GDP|tariff|PBOC|central bank|yield|IPO|fund|lend|credit/i;
+      const fdAll = ((D.feeds && D.feeds.items) || []).filter(f => f.region === r && !f.desk); const fd = fdAll.find(f => f.category !== 'Policy' && FIN.test(f.title)) || fdAll.find(f => FIN.test(f.title));
       return `<a class="fv" href="#/regions/${r}"><div class="fh"><b>${r}</b><span>${zh}</span><span class="small muted" style="margin-left:auto">${evs.length} 事件</span></div>
         ${its.map(i => { const c = chgOf(i); return `<div class="fr"><span>${esc(i.name)}</span><span class="num">${i.value != null ? fmtVal(i) : '—'}</span><span class="num ${c ? c.dir : ''}">${c ? c.txt : ''}</span></div>`; }).join('')}
-        <div class="fs">${evs[0] ? esc(evs[0].title) : fd ? esc(fd.title) + '<span class="tiny muted">（' + esc(fd.source) + '）</span>' : '<span class="muted">今日暂无入库信息</span>'}</div></a>`; }).join('')}</div>
+        <div class="fs">${evs[0] ? esc(evs[0].title) : fd ? `<span data-tz="${esc(fd.id)}">${esc(titleZh(fd) || fd.title)}</span><div class="tiny muted" style="margin-top:4px">最新标题 · ${esc(fd.source)}</div>` : '<span class="muted">今日暂无入库信息</span>'}</div></a>`; }).join('')}</div>
 
   <div class="split" style="margin-top:22px">
     <section class="card">
@@ -286,7 +287,7 @@ PAGES.home = {crumb:'Home', render(){
     </section>
   </div>`;
 }, after(){
-  $$('.story').forEach(s => { const t = () => { const x = $('.expand', s); x.classList.toggle('hidden'); linkIndicators(s); }; $('.go', s).onclick = t; $('h3', s).onclick = t; $('h3', s).style.cursor = 'pointer'; });
+  $$('.story').forEach(s => { const t = () => { const x = $('.expand', s); x.classList.toggle('hidden'); linkIndicators(s); glossify(s); }; $('.go', s).onclick = t; $('h3', s).onclick = t; $('h3', s).style.cursor = 'pointer'; });
   
   const k = $('#kAdd'); if(k) k.onclick = () => { const kn = latestBriefing().knowledge; upsertTerm({term: kn.term, zh: kn.zh, category:'Accounting', definition: kn.text, so_what:'', example:''}, null); toast('已收进 My Finance Book'); };
 }};
@@ -316,7 +317,7 @@ PAGES.regions = {crumb:'Market Monitor', render(){
     <div class="sec-t" style="margin-top:0">Key stories · 重要事件</div><div class="sec-s">按重要性与日期排序 · 已核实分析</div>
     <div class="grid">${ev.length ? ev.sort((a, b) => b.importance - a.importance || b.date.localeCompare(a.date)).slice(0, 10).map(e => evCard(e)).join('') : '<div class="empty">暂无已分析事件。下方是自动抓取的最新标题，等待纳入每日简报。</div>'}</div>
     <div class="sec-t">Latest headlines & official releases</div><div class="sec-s">自动抓取 · 原始标题，尚未人工分析 · 点击打开原文</div>
-    <section class="card">${feeds.length ? feeds.map(f => `<div class="list-row"><div class="d">${esc((f.published || '').slice(5, 16).replace('T', ' '))}</div><div class="b"><a href="${esc(f.link)}" target="_blank" rel="noopener" style="color:inherit;font-weight:500">${esc(f.title)}</a><div class="tiny muted">${esc(f.source)}</div></div></div>`).join('') : '<div class="muted small">下一次自动更新（09:30 / 15:30）后会出现。</div>'}</section>
+    <section class="card">${feeds.length ? feeds.map(f => `<div class="list-row"><div class="d">${esc((f.published || '').slice(5, 16).replace('T', ' '))}</div><div class="b">${ttl(f)}<div class="tiny muted">${esc(f.source)}</div></div></div>`).join('') : '<div class="muted small">下一次自动更新（09:30 / 15:30）后会出现。</div>'}</section>
   </div><div>
     <section class="card"><h2>Upcoming · 未来 3 周</h2><div class="cs">London time</div>${cal.length ? cal.map(c => `<div class="list-row"><div class="d">${esc(c.date.slice(5))} ${esc(c.time)}</div><div class="b">${c.indicator ? `<span class="ind" data-ind="${c.indicator}">${esc(c.event)}</span>` : `<b>${esc(c.event)}</b>`}<div class="small muted">${esc(c.why)}${c.consensus && c.consensus !== '—' ? ' · 预期 ' + esc(c.consensus) : ''}</div></div></div>`).join('') : '<div class="muted small" style="margin-top:10px">暂无记录事件</div>'}</section>
     <section class="card"><h2>Key indicators · 关键指标</h2><div class="cs">点击查看中英文解释</div>${inds.length ? inds.map(i => `<div class="list-row"><div class="b"><span class="ind" data-ind="${i.id}">${esc(i.code)}</span> <span class="small muted">${esc(i.zh)} · ${esc(i.frequency.split('（')[0])}</span>${i.latest && i.latest.actual ? `<div class="small">最新：<b class="num">${esc(i.latest.actual)}</b> <span class="muted">（${esc(i.latest.period)}）</span></div>` : ''}${i.next ? `<div class="tiny muted">下次：${esc(i.next)}</div>` : ''}</div></div>`).join('') : '<div class="muted small" style="margin-top:10px">这个市场的指标还没收录进指标库</div>'}</section>
@@ -353,6 +354,7 @@ PAGES.briefing = {crumb:'Daily Briefing', render(){
     body.insertAdjacentHTML('afterbegin', `<div class="note" style="margin-bottom:14px">只显示与 <b>${R} · ${rgZh(R)}</b> 相关的段落。<a href="javascript:void 0" id="brAll">显示全部</a></div>`);
     const ba = $('#brAll'); if(ba) ba.onclick = () => { S.briefRegion = null; render(); }; }
   linkIndicators(body, '.part');
+  glossify(body, '.part');
 }};
 function vbars(el, title, data, fmt){
   const max = Math.max(...data.map(d => Math.max(d.v, 0)), 0.0001), neg = Math.max(...data.map(d => Math.max(-d.v, 0)), 0), tot = max + neg, z = neg / tot * 100;
@@ -453,7 +455,7 @@ function rawFeedHTML(feedsAll){
   if(!feedsAll.length) return `<div class="empty">还没有 pipeline 抓取的官方原始更新。<br>部署到 GitHub 并启用 Actions 后，每天 09:30 / 15:30（London）会自动抓取 Fed、BoE、ECB、BLS、ONS、SEC、BIS 等官方 RSS，写入 <code>data/feeds.json</code>。</div>`;
   return chips + `<div class="muted small" style="margin-bottom:10px">${esc(D.feeds.generated ? '抓取于 ' + fmtLondon(D.feeds.generated) : '')} · 原始条目，尚未经过人工核实分析。${D.feeds.errors && D.feeds.errors.length ? ' · ' + D.feeds.errors.length + ' 个来源抓取失败（见来源状态）' : ''}</div>
   <div class="grid g2">${feeds.slice(0, 120).map(f => `<article class="ncard"><div class="top">${rgBadge(f.region || 'INTL')} <b style="color:var(--ink)">${esc(f.source)}</b> · ${esc((f.published || '').slice(0, 16).replace('T', ' '))}<span style="margin-left:auto">${verTag('raw')}</span></div>
-    <h3><span>${esc(f.title)}</span></h3>${f.summary_zh ? `<div class="sum">${esc(f.summary_zh)}</div><div class="tiny muted">AI 摘要（${esc(f.summary_model || 'GPT')}）· 与原文分开存储</div>` : (f.summary ? `<div class="sum">${esc(f.summary.slice(0, 260))}</div>` : '')}
+    <h3><span>${esc(titleZh(f) || f.title)}</span></h3>${titleZh(f) ? `<div class="tiny muted no-gloss" style="margin:-4px 0 6px">${esc(f.title)}</div>` : ''}${f.summary_zh ? `<div class="sum">${esc(f.summary_zh)}</div><div class="tiny muted">AI 摘要（${esc(f.summary_model || 'GPT')}）· 与原文分开存储</div>` : (f.summary ? `<div class="sum">${esc(f.summary.slice(0, 260))}</div>` : '')}
     <div class="foot"><span class="tag grey">${esc(f.category || 'Official')}</span><span style="margin-left:auto"></span>${f.link ? `<a class="btn sm" href="${esc(f.link)}" target="_blank" rel="noopener">原文 ↗</a>` : ''}</div></article>`).join('')}</div>`;
 }
 
@@ -666,7 +668,7 @@ const topicOf = (t, list) => (list.find(x => x[1].test(t)) || ['其他动态'])[
 function deskFeeds(desk){ return ((D.feeds && D.feeds.items) || []).filter(f => f.desk === desk || (desk === 'banking' && /Bank of England|FCA|ECB Banking/.test(f.feed || f.source) && /bank|tokeni|capital|deposit|payment|lend/i.test(f.title))); }
 function headlineRows(list, topics){
   return list.length ? list.map(f => `<div class="list-row"><div class="d">${esc((f.published || '').slice(5, 16).replace('T', ' '))}</div><div class="b">${rgBadge(f.region || 'INTL')}<span class="tag">${esc(topicOf(f.title, topics))}</span>
-    <div style="margin-top:4px"><a href="${esc(f.link)}" target="_blank" rel="noopener" style="color:inherit;font-weight:500">${esc(f.title)}</a></div><div class="tiny muted">来源：${esc(f.source)}</div></div></div>`).join('') : '<div class="muted small" style="padding:10px 0">暂无匹配的标题。下一次自动更新（09:30 / 15:30）后会出现。</div>';
+    <div style="margin-top:4px">${ttl(f)}</div><div class="tiny muted">来源：${esc(f.source)}</div></div></div>`).join('') : '<div class="muted small" style="padding:10px 0">暂无匹配的标题。下一次自动更新（09:30 / 15:30）后会出现。</div>';
 }
 function quoteTable(group){
   const its = (D.market.items || []).filter(i => i.group === group);
@@ -687,7 +689,7 @@ PAGES.banking = {crumb:'Banking', render(){
     <select class="inp" id="bkR" style="width:auto;margin-left:auto"><option value="">All markets</option>${REGIONS.map(r => `<option value="${r[0]}" ${R === r[0] ? 'selected' : ''}>${r[0]} · ${r[1]}</option>`).join('')}</select></div>
   <div class="split"><section class="card"><div class="card-h"><div><h2>Bank headlines</h2><div class="cs">${list.length} 条 · 最近 14 天 · 原始标题，尚未人工分析</div></div></div>${headlineRows(list, BANK_TOPICS)}</section>
     <div><section class="card"><h2>Tokenisation tracker</h2><div class="cs">银行与代币化存款、稳定币、DLT 相关标题</div><div class="stat" style="border:0;padding:12px 0 4px"><div class="v">${tok.length}</div><div class="l">最近 14 天相关标题</div></div>
-      ${tok.slice(0, 4).map(f => `<div class="list-row"><div class="b small"><a href="${esc(f.link)}" target="_blank" rel="noopener" style="color:inherit">${esc(f.title)}</a><div class="tiny muted">${esc(f.source)}</div></div></div>`).join('')}</section>
+      ${tok.slice(0, 4).map(f => `<div class="list-row"><div class="b small">${ttl(f, 'color:inherit')}<div class="tiny muted">${esc(f.source)}</div></div></div>`).join('')}</section>
     <section class="card"><h2>Bank share prices</h2><div class="cs">UK · US · HK · CN · Europe</div>${quoteTable('Banks')}</section>
     ${ev.length ? `<section class="card"><h2>已分析事件</h2>${ev.map(e => `<div class="list-row"><div class="d">${esc(e.date)}</div><div class="b"><a href="#/news/${esc(e.id)}">${esc(e.title)}</a></div></div>`).join('')}</section>` : ''}</div></div>`;
 }, after(){
@@ -840,6 +842,8 @@ PAGES.settings = {crumb:'Settings', render(){
   <section class="card"><h2>偏好</h2>
     <label class="small muted">工作区名称 / 缩写</label><input class="inp" id="sName" value="${esc(s.name)}">
     <label class="small muted" style="display:block;margin-top:12px">GitHub 仓库（owner/name，用于“手动更新”链接）</label><input class="inp" id="sRepo" value="${esc(s.repo)}" placeholder="yourname/finance-news">
+    <label class="small muted" style="display:block;margin-top:12px">中英术语对照</label><div class="seg" id="sGloss"><button data-g="1" class="${s.gloss !== false ? 'on' : ''}">开启</button><button data-g="0" class="${s.gloss === false ? 'on' : ''}">关闭</button></div>
+    <div class="tiny muted">在关键金融名词后自动补上英文或中文，例如：利差（Spread）、Credit Spread（信用利差）。每张卡片同一个词只标一次。</div>
     <label class="small muted" style="display:block;margin-top:12px">外观</label><div class="seg" id="sTheme"><button data-t="light" class="${s.theme !== 'dark' ? 'on' : ''}">Light</button><button data-t="dark" class="${s.theme === 'dark' ? 'on' : ''}">Dark</button></div>
     <h2 style="margin-top:24px">数据备份</h2><p class="small muted">Finance Book、收藏、Watchlist、研究笔记都存在浏览器里。换设备前导出，到新设备导入。</p>
     <div style="display:flex;gap:10px"><button class="btn" id="sExp">导出全部个人数据</button><label class="btn">导入<input type="file" id="sImp" accept=".json" hidden></label></div></section></div>`;
@@ -850,10 +854,107 @@ PAGES.settings = {crumb:'Settings', render(){
   $('#sTest').onclick = async () => { read(); const o = $('#sOut'); o.innerHTML = '<span class="spin"></span>测试中…';
     try{ const r = await fetch(S.settings.base.replace(/\/$/, '') + '/chat/completions', {method:'POST', headers:{'Content-Type':'application/json', 'Authorization':'Bearer ' + S.settings.key}, body: JSON.stringify({model:S.settings.model, messages:[{role:'user', content:'Reply OK'}], max_tokens:5})});
       if(!r.ok) throw new Error(await apiErr(r)); o.innerHTML = '<span class="up">✓ 连接成功</span>'; }catch(e){ o.innerHTML = '<span class="down">✗ ' + esc(e.message) + '</span>'; } };
+  $$('#sGloss button').forEach(b => b.onclick = () => { S.settings.gloss = b.dataset.g === '1'; save('settings'); toast('已' + (S.settings.gloss ? '开启' : '关闭') + '中英对照'); });
   $$('#sTheme button').forEach(b => b.onclick = () => { setTheme(b.dataset.t); $$('#sTheme button').forEach(x => x.classList.toggle('on', x === b)); });
   $('#sExp').onclick = () => download('market-desk-backup-' + londonDate() + '.json', JSON.stringify({book:S.book, saved:S.saved, watch:S.watch, notes:S.notes, settings:Object.assign({}, S.settings, {key:''})}, null, 2), 'application/json');
   $('#sImp').onchange = async e => { const f = e.target.files[0]; if(!f) return; try{ const d = JSON.parse(await f.text()); ['book', 'saved', 'watch', 'notes'].forEach(k => { if(Array.isArray(d[k])){ S[k] = d[k]; save(k); } }); toast('导入完成'); renderNav(); }catch(err){ toast('导入失败'); } };
 }};
+
+
+/* =========================================================================
+   Bilingual glossary: annotate key finance terms once per card
+   EN term -> （中文）, 中文术语 -> (English)
+   ========================================================================= */
+const GLOSS = [
+ ['Credit Spread','信用利差'],['Spread','利差'],['Yield Curve','收益率曲线'],['Term Premium','期限溢价'],['Risk Premium','风险溢价'],['Risk-free Rate','无风险利率'],
+ ['Basis Points','基点'],['bps','基点'],['Duration','久期'],['Inverted Yield Curve','收益率曲线倒挂'],['Policy Rate','政策利率'],['Forward Guidance','前瞻指引'],
+ ['Quantitative Tightening','量化紧缩'],['Quantitative Easing','量化宽松'],['Rate Cut','降息'],['Rate Hike','加息'],['Hawkish','鹰派'],['Dovish','鸽派'],
+ ['Disinflation','通胀放缓'],['Deflation','通货紧缩'],['Stagflation','滞胀'],['Recession','经济衰退'],['Headline Inflation','整体通胀'],['Core Inflation','核心通胀'],
+ ['Consensus','市场一致预期'],['Surprise','意外差值'],['Risk-on','风险偏好上升'],['Risk-off','避险情绪'],['Volatility','波动率'],['Liquidity','流动性'],
+ ['Valuation','估值'],['Discount Rate','折现率'],['Cost of Capital','资本成本'],['WACC','加权平均资本成本'],['EBITDA','息税折旧摊销前利润'],['EPS','每股收益'],
+ ['Free Cash Flow','自由现金流'],['Operating Cash Flow','经营现金流'],['Cash Flow','现金流'],['Gross Margin','毛利率'],['Operating Leverage','经营杠杆'],['Capex','资本开支'],
+ ['Capital Expenditure','资本开支'],['Revenue','收入'],['Guidance','业绩指引'],['Backlog','订单积压'],['RPO','剩余履约义务'],['Like-for-Like','同店'],['LFL','同店销售'],
+ ['Working Capital','营运资金'],['Inventory','库存'],['Receivables','应收账款'],['Leverage','杠杆'],['Net Leverage','净杠杆率'],['Interest Cover','利息覆盖倍数'],
+ ['Interest Coverage','利息覆盖倍数'],['DSCR','偿债覆盖率'],['CFADS','可用于偿债的现金流'],['Covenant','贷款契约'],['Headroom','空间余量'],['Refinancing Risk','再融资风险'],
+ ['Refinancing','再融资'],['Debt Capacity','举债能力'],['Collateral','抵押品'],['Residual Value','残值'],['LTV','贷款价值比'],['Default','违约'],['Credit Rating','信用评级'],
+ ['Downgrade','评级下调'],['Upgrade','评级上调'],['Investment Grade','投资级'],['High Yield','高收益'],['Leveraged Loan','杠杆贷款'],['Leveraged Finance','杠杆融资'],
+ ['Syndicated Loan','银团贷款'],['Bilateral Loan','双边贷款'],['Term Loan','定期贷款'],['TLB','B 类定期贷款'],['RCF','循环信贷额度'],['Revolving Credit Facility','循环信贷额度'],
+ ['Bridge Loan','过桥贷款'],['Acquisition Financing','收购融资'],['Acquisition Finance','收购融资'],['Project Finance','项目融资'],['Asset Based Lending','资产抵押融资'],['ABL','资产抵押融资'],
+ ['Invoice Discounting','发票贴现'],['Receivables Finance','应收账款融资'],['Inventory Finance','存货融资'],['Equipment Finance','设备融资'],['Asset Finance','资产融资'],
+ ['Private Credit','私募信贷'],['Private Equity','私募股权'],['Direct Lending','直接贷款'],['Structured Finance','结构化融资'],['Securitisation','资产证券化'],['Securitization','资产证券化'],
+ ['ABS','资产支持证券'],['CLO','担保贷款凭证'],['SRT','重大风险转移'],['RWA','风险加权资产'],['CET1','核心一级资本充足率'],['NII','净利息收入'],['NIM','净息差'],
+ ['Net Interest Margin','净息差'],['Impairment','减值'],['Deposit','存款'],['Tokenisation','代币化'],['Tokenization','代币化'],['Tokenised Deposits','代币化存款'],
+ ['Stablecoin','稳定币'],['Digital Assets','数字资产'],['DLT','分布式账本技术'],['CBDC','央行数字货币'],['Hedging','对冲'],['FX Hedging','外汇对冲'],['Interest Rate Hedging','利率对冲'],
+ ['Hyperscalers','超大规模云服务商'],['Hyperscaler','超大规模云服务商'],['Inference','推理'],['On-premises','本地部署'],['Data Centre','数据中心'],['Material Weakness','重大内部控制缺陷'],
+ ['Counterparty Risk','交易对手风险'],['Financial Reporting Risk','财务报告风险'],['Restatement','财务重述'],['Pull-forward Demand','需求提前释放'],['Nominal','名义值'],
+ ['Convergence','融合服务'],['Spectrum','无线频谱'],['M&A','并购'],['IPO','首次公开募股'],['DCM','债务资本市场'],['ECM','股权资本市场'],['Buyout','收购'],['Exit','退出'],
+ ['Fundraising','募资'],['Inflows','资金流入'],['Outflows','资金流出'],['Asset Allocation','资产配置'],['Sovereign Wealth Fund','主权财富基金'],['Hedge Fund','对冲基金'],
+ ['Trade Surplus','贸易顺差'],['Fiscal Deficit','财政赤字'],['Gilt','英国国债'],['Treasury Yield','美国国债收益率'],['Sell-side','卖方'],['Buy-side','买方']
+];
+const GLOSS_ZH = [['信用利差','Credit Spread'],['利差','Spread'],['收益率曲线','Yield Curve'],['期限溢价','Term Premium'],['风险溢价','Risk Premium'],['基点','bps'],
+ ['政策利率','Policy Rate'],['加息','Rate Hike'],['降息','Rate Cut'],['通胀放缓','Disinflation'],['核心通胀','Core Inflation'],['整体通胀','Headline Inflation'],
+ ['估值','Valuation'],['折现率','Discount Rate'],['融资成本','Funding Cost'],['资本开支','Capex'],['毛利率','Gross Margin'],['营运资金','Working Capital'],['现金流','Cash Flow'],
+ ['利息覆盖倍数','Interest Cover'],['偿债能力','Debt Serviceability'],['再融资','Refinancing'],['抵押品','Collateral'],['残值','Residual Value'],['违约','Default'],
+ ['银团贷款','Syndicated Loan'],['过桥贷款','Bridge Loan'],['收购融资','Acquisition Financing'],['项目融资','Project Finance'],['私募信贷','Private Credit'],['私募股权','Private Equity'],
+ ['资产证券化','Securitisation'],['贸易顺差','Trade Surplus'],['浮动利率','Floating Rate'],['无抵押融资','Unsecured Borrowing'],['信用风险','Credit Risk'],['交易对手风险','Counterparty Risk'],
+ ['代币化','Tokenisation'],['稳定币','Stablecoin'],['净息差','NIM'],['净利息收入','NII'],['资本充足率','Capital Ratio'],['存款','Deposits'],['外汇对冲','FX Hedging'],
+ ['利率对冲','Interest Rate Hedging'],['库存','Inventory'],['应收账款','Receivables'],['杠杆','Leverage'],['流动性','Liquidity'],['波动率','Volatility'],['市场一致预期','Consensus'],
+ ['前瞻指引','Forward Guidance'],['点阵图','Dot Plot'],['财政赤字','Fiscal Deficit'],['资产配置','Asset Allocation'],['主权基金','Sovereign Wealth Fund'],['对冲基金','Hedge Fund']];
+let glossRe = null; const glossMap = {};
+function buildGloss(){
+  const all = GLOSS.map(([en, zh]) => [en, zh, 'en']).concat(GLOSS_ZH.map(([zh, en]) => [zh, en, 'zh']));
+  all.sort((a, b) => b[0].length - a[0].length);
+  all.forEach(([t, g, k]) => glossMap[t] = [g, k]);
+  glossRe = new RegExp(all.map(([t, , k]) => { const e = t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); return k === 'en' ? `(?<![A-Za-z0-9&-])${e}(?![A-Za-z0-9&-])` : e; }).join('|'), 'g');
+}
+function glossify(root, scopeSel){
+  if(S.settings.gloss === false || !root) return;
+  if(!glossRe) buildGloss();
+  const SKIP = 'a,button,input,textarea,select,script,style,svg,th,label,.no-ind,.no-gloss,.gloss,.tag,.chip,.rg,.num,.mv,.code,h1,.crumb,.nav,.ph,.kv,.seg,.legend,.ht .hn,#indPop .ih,.pal,code,pre,.chain,.flow,.formula,.rel .l,.out .l,.name,.l,.bl,.lbl,.src-line,.srcs,.d';
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {acceptNode: n => { const p = n.parentElement; if(!p || p.closest(SKIP) || p.closest('.hidden')) return NodeFilter.FILTER_REJECT; glossRe.lastIndex = 0; return glossRe.test(n.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT; }});
+  const nodes = []; while(walker.nextNode()) nodes.push(walker.currentNode);
+  const seenBy = new Map();
+  nodes.forEach(n => {
+    const sc = scopeSel ? (n.parentElement.closest(scopeSel) || root) : root; if(!seenBy.has(sc)) seenBy.set(sc, new Set()); const seen = seenBy.get(sc);
+    const text = n.nodeValue, frag = document.createDocumentFragment(); let last = 0, changed = false, m; glossRe.lastIndex = 0;
+    while((m = glossRe.exec(text))){
+      const [g, k] = glossMap[m[0]] || []; if(!g) continue;
+      const key = (k === 'en' ? m[0] : g).toLowerCase(); if(seen.has(key)) continue;
+      const after = text.slice(m.index + m[0].length).trimStart(), before = text.slice(0, m.index).trimEnd();
+      if(/^[（(]/.test(after) || /[（(]$/.test(before) || after.startsWith(g) || before.endsWith(g)) { seen.add(key); continue; }          // already annotated in the source text
+      if(k === 'zh'){ const nx = text.charAt(m.index + m[0].length), pv = text.charAt(m.index - 1), CJ = /[\u4e00-\u9fff]/, OK = /[的和与及是在将会也都从对为上下扩收升降了]/;
+        if(/^[A-Za-z]/.test(after) || (CJ.test(nx) && !OK.test(nx)) || (CJ.test(pv) && !OK.test(pv))) continue; }
+      seen.add(key);
+      const end = m.index + m[0].length; frag.append(text.slice(last, end));
+      const sp = document.createElement('span'); sp.className = 'gloss'; sp.textContent = k === 'en' ? `（${g}）` : `（${g}）`; frag.append(sp);
+      last = end; changed = true;
+    }
+    if(changed){ frag.append(text.slice(last)); n.replaceWith(frag); }
+  });
+}
+
+/* ---------- headline translation (title_zh from pipeline, or on the fly with the user's key) ---------- */
+const TZ = LS.get('md.tz', {});
+const titleZh = f => f.title_zh || TZ[f.id] || null;
+function ttl(f, linkStyle){
+  const zh = titleZh(f), href = esc(f.link || '#');
+  return `<a href="${href}" target="_blank" rel="noopener" data-tz="${esc(f.id)}" style="${linkStyle || 'color:inherit;font-weight:500'}">${esc(zh || f.title)}</a>${zh ? `<div class="tiny muted no-gloss" style="margin-top:2px">${esc(f.title)}</div>` : ''}`;
+}
+let tzBusy = false;
+async function translateVisible(){
+  if(tzBusy || !S.settings.key) return;
+  const els = $$('[data-tz]').filter(a => !TZ[a.dataset.tz] && !/[一-鿿]/.test(a.textContent)).slice(0, 60);
+  if(!els.length) return;
+  tzBusy = true;
+  try{
+    const titles = els.map(a => a.textContent);
+    const r = await fetch(S.settings.base.replace(/\/$/, '') + '/chat/completions', {method:'POST', headers:{'Content-Type':'application/json', 'Authorization':'Bearer ' + S.settings.key},
+      body: JSON.stringify({model: S.settings.model, temperature: .1, response_format:{type:'json_object'}, messages:[{role:'system', content:'把每条英文财经新闻标题翻译成简洁的简体中文，保留公司名、ticker 和常用英文金融术语。只输出 JSON：{"t":[按原顺序的译文]}，数量与输入一致。'}, {role:'user', content: JSON.stringify(titles)}]})});
+    if(r.ok){ const out = JSON.parse((await r.json()).choices[0].message.content).t || [];
+      if(out.length === els.length){ els.forEach((a, i) => { TZ[a.dataset.tz] = out[i]; const orig = a.textContent; a.textContent = out[i]; if(!a.nextElementSibling || !a.nextElementSibling.classList.contains('no-gloss')) a.insertAdjacentHTML('afterend', `<div class="tiny muted no-gloss" style="margin-top:2px">${esc(orig)}</div>`); }); LS.set('md.tz', TZ); } }
+  }catch(e){}
+  tzBusy = false;
+}
 
 /* =========================================================================
    Trend chart (single series line, crosshair + tooltip)
@@ -1097,7 +1198,7 @@ async function ask(question){
   const shown = new Set($$('#dBody .mini-ind .ind').map(x => x.dataset.ind));
   const inds = findIndicators(question + ' ' + answer).filter(id => !shown.has(id)).slice(0, 3);
   if(inds.length){ const box = addMsg('ai', '<div class="tiny muted" style="margin-bottom:4px">这次提到的指标</div>' + inds.map(id => miniInd(D.indById[id])).join('')); box.style.background = 'transparent'; box.style.padding = '0'; }
-  linkIndicators(out);
+  linkIndicators(out); glossify(out);
   const note = addMsg('ok', '<span class="spin"></span>正在整理成 Key Term…');
   try{ const e = await summarise(question, answer); const t = upsertTerm(e, {q: e.question_summary || question, raw: question, a: answer, at: new Date().toISOString(), section: convo.section || 'Ask AI', selected: convo.text || ''}); note.innerHTML = `✓ 已计入 My Finance Book：<b>${esc(t.term)}</b>${t.zh ? '（' + esc(t.zh) + '）' : ''}`; }
   catch(err){ note.className = 'msg err'; note.textContent = '整理 Key Term 失败：' + err.message; }
@@ -1186,6 +1287,8 @@ async function render(){
   const v = $('#view'); v.innerHTML = pg.render(); bindHead();
   if(pg.after) await pg.after();
   if(page !== 'briefing') linkIndicators(v, '.card,.ncard,.story,section,.regime');
+  if(page !== 'briefing') glossify(v, '.card,.ncard,.story,section,.regime,.fv,.icard,.tc');
+  translateVisible();
 }
 window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
 (async function boot(){

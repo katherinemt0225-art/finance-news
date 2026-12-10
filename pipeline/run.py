@@ -309,11 +309,33 @@ def update_feeds():
     log(f"feeds: {len(keep)} items, {len(errors)} errors")
 
 
+def translate_titles(items, key, model):
+    """Batch-translate headlines into Chinese (kept separately as title_zh; original title untouched)."""
+    todo = [i for i in items if not i.get("title_zh") and not re.search(r"[\u4e00-\u9fff]", i["title"])][:200]
+    for k in range(0, len(todo), 40):
+        batch = todo[k:k + 40]
+        try:
+            r = requests.post("https://api.openai.com/v1/chat/completions", timeout=90,
+                              headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+                              json={"model": model, "temperature": 0.1, "response_format": {"type": "json_object"}, "messages": [
+                                  {"role": "system", "content": "把每条英文财经新闻标题翻译成简洁的简体中文，保留公司名、ticker 和常用英文金融术语（如 RCF、Private Credit、Tokenisation）。只输出 JSON：{\"t\": [译文按原顺序]}，数量必须与输入一致。"},
+                                  {"role": "user", "content": json.dumps([i["title"] for i in batch], ensure_ascii=False)}]})
+            r.raise_for_status()
+            out = json.loads(r.json()["choices"][0]["message"]["content"]).get("t", [])
+            if len(out) == len(batch):
+                for i, t in zip(batch, out):
+                    i["title_zh"] = str(t).strip()
+        except Exception as e:
+            log("translate failed:", str(e)[:120])
+            break
+
+
 def summarise(items):
     key = os.environ.get("OPENAI_API_KEY")
     if not key:
         return
-    model = os.environ.get("OPENAI_MODEL", "gpt-4o-mini")
+    model = os.environ.get("OPENAI_MODEL") or "gpt-4o-mini"
+    translate_titles(items, key, model)
     todo = [i for i in items if not i.get("summary_zh")][:40]
     for i in todo:
         try:
