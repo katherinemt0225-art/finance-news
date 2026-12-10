@@ -655,14 +655,14 @@ PAGES.sellside = {crumb:'Sell-side Signals', render(){
 const BANK_TOPICS = [
   ['Tokenisation & digital assets', /tokeni[sz]|stablecoin|digital asset|blockchain|\bDLT\b|crypto|digital pound|CBDC|deposit token|on-chain/i],
   ['Products & tech', /launch|\bapp\b|\bAI\b|platform|partner|feature|digital|payment|rolls out|introduc|unveil/i],
-  ['Results & guidance', /result|guidance|profit|earning|outlook|target|\bNII\b|margin|dividend|buyback|forecast/i],
-  ['Regulation & capital', /\bPRA\b|\bFCA\b|Basel|capital|regulat|fine[ds]?\b|stress test|CET1|ring-?fenc|supervis|probe|lawsuit/i],
+  ['Results & guidance', /result|guidance|profit|earning|outlook|target|\bNII\b|margin|dividend|buyback|forecast|quarter|\bQ[1-4]\b|revenue|upgrade|downgrade|shares|mortgage|lending|loan growth|deposit/i],
+  ['Regulation & capital', /\bPRA\b|\bFCA\b|Basel|capital|regulat|fine[ds]?\b|stress test|CET1|ring-?fenc|supervis|probe|lawsuit|administration|sanction|compliance|watchdog|Memorandum|review/i],
   ['Deals & strategy', /acqui|merger|takeover|sell|stake|deal|exit|branch|job cut|restructur|hire|appoint/i]];
 const BUY_SEGS = [
   ['Asset managers', /BlackRock|Vanguard|PIMCO|Fidelity|Legal & General|Schroders|Amundi|asset manag|inflow|outflow|\bETF\b/i],
   ['PE & private credit', /Blackstone|\bKKR\b|Apollo|Carlyle|\bCVC\b|\bEQT\b|Ares|private equity|buyout|private credit|fundrais/i],
   ['Hedge funds, pensions & SWFs', /hedge fund|pension|sovereign wealth|Norges|\bGIC\b|Temasek|Abu Dhabi|Bridgewater|Citadel|Millennium|endowment/i]];
-const topicOf = (t, list) => (list.find(x => x[1].test(t)) || ['Other'])[0];
+const topicOf = (t, list) => (list.find(x => x[1].test(t)) || ['其他动态'])[0];
 function deskFeeds(desk){ return ((D.feeds && D.feeds.items) || []).filter(f => f.desk === desk || (desk === 'banking' && /Bank of England|FCA|ECB Banking/.test(f.feed || f.source) && /bank|tokeni|capital|deposit|payment|lend/i.test(f.title))); }
 function headlineRows(list, topics){
   return list.length ? list.map(f => `<div class="list-row"><div class="d">${esc((f.published || '').slice(5, 16).replace('T', ' '))}</div><div class="b">${rgBadge(f.region || 'INTL')}<span class="tag">${esc(topicOf(f.title, topics))}</span>
@@ -683,7 +683,7 @@ PAGES.banking = {crumb:'Banking', render(){
   const ev = allEvents().filter(e => sectorsOf(e).includes('Banks'));
   return pageHead('Banking', '银行业动态 · 谁推出了什么、Tokenisation 走到哪、谁给了什么指引') + `
   <div class="hero"><div><div class="ey">BANKING INTELLIGENCE</div><h2>Who is building what in banking.</h2><p>新产品与技术 · Tokenisation 与数字资产 · 业绩与指引 · 监管与资本 · 交易与战略。标题自动抓取，每条注明来源。</p></div></div>
-  <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px"><div class="chips">${['All', ...BANK_TOPICS.map(t => t[0])].map(t => `<button class="chip ${T === t ? 'on' : ''}" data-bt="${esc(t)}">${t === 'All' ? '全部' : esc(t)}<span class="n">${t === 'All' ? all.length : all.filter(f => topicOf(f.title, BANK_TOPICS) === t).length}</span></button>`).join('')}</div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px"><div class="chips">${['All', ...BANK_TOPICS.map(t => t[0]), '其他动态'].map(t => `<button class="chip ${T === t ? 'on' : ''}" data-bt="${esc(t)}">${t === 'All' ? '全部' : esc(t)}<span class="n">${t === 'All' ? all.length : all.filter(f => topicOf(f.title, BANK_TOPICS) === t).length}</span></button>`).join('')}</div>
     <select class="inp" id="bkR" style="width:auto;margin-left:auto"><option value="">All markets</option>${REGIONS.map(r => `<option value="${r[0]}" ${R === r[0] ? 'selected' : ''}>${r[0]} · ${r[1]}</option>`).join('')}</select></div>
   <div class="split"><section class="card"><div class="card-h"><div><h2>Bank headlines</h2><div class="cs">${list.length} 条 · 最近 14 天 · 原始标题，尚未人工分析</div></div></div>${headlineRows(list, BANK_TOPICS)}</section>
     <div><section class="card"><h2>Tokenisation tracker</h2><div class="cs">银行与代币化存款、稳定币、DLT 相关标题</div><div class="stat" style="border:0;padding:12px 0 4px"><div class="v">${tok.length}</div><div class="l">最近 14 天相关标题</div></div>
@@ -703,7 +703,7 @@ PAGES.buyside = {crumb:'Buy-side Signals', render(){
   const outlooks = [['BlackRock Investment Institute', 'https://www.blackrock.com/'], ['PIMCO', 'https://www.pimco.com/'], ['Apollo Academy', 'https://www.apolloacademy.com/'], ['KKR', 'https://www.kkr.com/'], ['Blackstone', 'https://www.blackstone.com/'], ['Carlyle', 'https://www.carlyle.com/'], ['Norges Bank Investment Management', 'https://www.nbim.no/'], ['Bridgewater', 'https://www.bridgewater.com/']];
   return pageHead('Buy-side Signals', '买方动向 · 资管、私募股权 / 私募信贷、对冲基金、养老金与主权基金') + `
   <div class="hero"><div><div class="ey">BUY SIDE</div><h2>Where the real money is moving.</h2><p>卖方给观点，买方用钱投票。关注募资、资金流向、收购退出和资产配置的变化，对比 Sell-side Signals 一起看。</p></div></div>
-  <div class="chips" style="margin-bottom:18px">${['All', ...BUY_SEGS.map(x => x[0])].map(t => `<button class="chip ${G === t ? 'on' : ''}" data-bs="${esc(t)}">${t === 'All' ? '全部' : esc(t)}<span class="n">${t === 'All' ? all.length : all.filter(f => topicOf(f.title, BUY_SEGS) === t).length}</span></button>`).join('')}</div>
+  <div class="chips" style="margin-bottom:18px">${['All', ...BUY_SEGS.map(x => x[0]), '其他动态'].map(t => `<button class="chip ${G === t ? 'on' : ''}" data-bs="${esc(t)}">${t === 'All' ? '全部' : esc(t)}<span class="n">${t === 'All' ? all.length : all.filter(f => topicOf(f.title, BUY_SEGS) === t).length}</span></button>`).join('')}</div>
   <div class="split"><div><section class="card"><div class="card-h"><div><h2>Buy-side headlines</h2><div class="cs">${list.length} 条 · 最近 14 天 · 原始标题</div></div></div>${headlineRows(list, BUY_SEGS)}</section>
     ${ev.length ? `<div class="sec-t">与买方相关的已分析事件</div><div class="sec-s">PE 退出、私募信贷、AI 基建融资</div><div class="grid">${ev.map(e => evCard(e)).join('')}</div>` : ''}</div>
     <div><section class="card"><h2>Listed managers</h2><div class="cs">上市资管 / 另类资管股价</div>${quoteTable('Asset Managers')}</section>
