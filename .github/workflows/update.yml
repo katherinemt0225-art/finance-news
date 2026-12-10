@@ -1,12 +1,12 @@
 name: Update market data
 
-# 09:30 and 15:30 Europe/London, Monday–Friday.
-# GitHub cron runs in UTC, so there is one line for GMT (winter) and one for BST (summer);
-# pipeline/run.py only does the work for the line that matches the current London offset.
+# Target: 09:30 and 15:30 Europe/London, Monday–Friday.
+# GitHub cron is UTC and often runs late or skips a slot, so each slot is tried three times
+# (GMT and BST hours both listed). pipeline/run.py does the work once per London window
+# and skips the other attempts.
 on:
   schedule:
-    - cron: "30 9,15 * * 1-5"   # GMT (UTC+0)
-    - cron: "30 8,14 * * 1-5"   # BST (UTC+1)
+    - cron: "23,33,43 8,9,14,15 * * 1-5"
   workflow_dispatch: {}
 
 permissions:
@@ -28,7 +28,6 @@ jobs:
       - run: pip install -r pipeline/requirements.txt
       - name: Run pipeline
         env:
-          CRON: ${{ github.event.schedule }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}

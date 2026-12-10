@@ -55,15 +55,25 @@ def dump(name, obj):
 # delayed GitHub run never causes a double update.
 # ---------------------------------------------------------------------------
 def should_run() -> bool:
-    cron = os.environ.get("CRON", "").strip()
-    if not cron:  # manual run or local run
+    """Scheduled runs fire several times per slot (GitHub cron is often late or skipped).
+    Do the work only inside the 09:30 / 15:30 London windows, and only once per window."""
+    if os.environ.get("GITHUB_EVENT_NAME") != "schedule":   # manual run or local run
         return True
-    offset_h = int(dt.datetime.now(LONDON).utcoffset().total_seconds() // 3600)
-    gmt_cron = cron.startswith("30 9,15")
-    bst_cron = cron.startswith("30 8,14")
-    ok = (offset_h == 0 and gmt_cron) or (offset_h == 1 and bst_cron)
-    log(f"cron='{cron}' london_offset={offset_h} -> {'run' if ok else 'skip'}")
-    return ok
+    now = dt.datetime.now(LONDON)
+    mins = now.hour * 60 + now.minute
+    in_window = (9 * 60 + 25 <= mins <= 11 * 60) or (15 * 60 + 25 <= mins <= 17 * 60)
+    if not in_window:
+        log(f"london {now:%H:%M} outside 09:25-11:00 / 15:25-17:00 -> skip")
+        return False
+    try:
+        last = dt.datetime.fromisoformat(load("market.json", {}).get("generated"))
+        if (NOW - last).total_seconds() < 50 * 60:
+            log(f"already updated at {last:%H:%M} UTC -> skip")
+            return False
+    except Exception:
+        pass
+    log(f"london {now:%H:%M} -> run")
+    return True
 
 
 # ---------------------------------------------------------------------------
