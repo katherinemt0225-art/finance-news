@@ -1,6 +1,28 @@
 {
- "generated": "2026-12-10T12:25:04.218213+00:00",
+ "generated": "2026-12-10T12:37:24.313460+00:00",
  "items": [
+  {
+   "id": "55c9ed906309a49f",
+   "source": "CNBC Top News",
+   "tier": 2,
+   "category": "News",
+   "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
+   "link": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
+   "published": "2026-12-10T12:35:02+00:00",
+   "retrieved": "2026-12-10T12:37:24.313460+00:00",
+   "summary": "\"That machines have no say in these contexts is not a victory, it's a bare minimum of decency,\" Antonio Aloisi, assistant professor at IE University Law School said."
+  },
+  {
+   "id": "7fdb3f9792019566",
+   "source": "CNBC Top News",
+   "tier": 2,
+   "category": "News",
+   "title": "Retail sales growth hits 18-month low, but shoppers are spending for the holidays, CNBC/NRF Retail Monitor shows",
+   "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+   "published": "2026-12-10T12:30:35+00:00",
+   "retrieved": "2026-12-10T12:37:24.313460+00:00",
+   "summary": "U.S. retail sales rose 0.2% in November and 3.4% from a year earlier as holiday shopping began, according to the CNBC/NRF Retail Monitor."
+  },
   {
    "id": "44fbdb26d3cdd6be",
    "source": "CNBC Top News",
@@ -651,6 +673,17 @@
    "summary": "The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the application of the broker-dealer financial responsibility requirements to tokenized securities and non…"
   },
   {
+   "id": "609ca8f1b2f8b67b",
+   "source": "BLS",
+   "tier": 1,
+   "category": "Economic data",
+   "title": "Major Economic Indicators Latest Numbers",
+   "link": "https://www.bls.gov/bls/",
+   "published": "2026-12-08T13:30:12+00:00",
+   "retrieved": "2026-12-10T12:37:24.313460+00:00",
+   "summary": "Consumer Price Index (CPI): +0.4% in Oct 2026 News Release Historical Data Unemployment Rate: 4.0% in Nov 2026 News Release Historical Data Payroll Employment: -6,000(p) in Nov 2026 News Release Historical Data Average Hourly Earnings: +$0.08(p) in Nov 2026 News Release Historical Data Producer Price Index - Final Demand: +0.3%(p) in Oct 2026 News Release Historical Data Employment Cost Index (ECI): +0.8% in 3rd Qtr of 2026 News Release Historical Data Productivity: +4.9%(r) in 3rd Qtr of 2026 News Release Historical Data U.S. Import Price Index: +1.1% in Oct 2026 News Release Historical Data "
+  },
+  {
    "id": "9488e201e9e51af1",
    "source": "BEA",
    "tier": 1,
@@ -1246,11 +1279,6 @@
   }
  ],
  "errors": [
-  {
-   "source": "BLS",
-   "url": "https://www.bls.gov/feed/bls_latest.rss",
-   "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
-  },
   {
    "source": "36氪",
    "url": "https://36kr.com/feed",

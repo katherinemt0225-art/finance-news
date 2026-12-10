@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T12:25:04.218213+00:00",
+ "generated": "2026-12-10T12:37:24.313460+00:00",
  "generator": "pipeline · Yahoo Finance (delayed) + U.S. Treasury · 20 series ok, 0 errors",
  "status": "live",
  "items": [
@@ -5504,12 +5504,12 @@
    "id": "FTSE",
    "name": "FTSE 100",
    "symbol": "^FTSE",
-   "value": 10954.01,
+   "value": 10955.76,
    "unit": "pts",
    "source": "Yahoo Finance chart API · delayed",
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
-   "asof": "2026-12-10T12:10:05+00:00",
+   "asof": "2026-12-10T12:22:25+00:00",
    "prev": 10978.200195,
    "prev_asof": "2026-12-09",
    "history": [
@@ -7343,7 +7343,7 @@
     ],
     [
      "2026-12-10",
-     10954.009766
+     10955.759766
     ]
    ]
   },
@@ -7352,12 +7352,12 @@
    "id": "STOXX",
    "name": "STOXX Europe 600",
    "symbol": "^STOXX",
-   "value": 652.22,
+   "value": 652.36,
    "unit": "pts",
    "source": "Yahoo Finance chart API · delayed",
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
-   "asof": "2026-12-10T12:10:00+00:00",
+   "asof": "2026-12-10T12:22:15+00:00",
    "prev": 656.02002,
    "prev_asof": "2026-12-09",
    "history": [
@@ -9179,7 +9179,7 @@
     ],
     [
      "2026-12-10",
-     652.219971
+     652.359985
     ]
    ]
   },
@@ -18653,9 +18653,9 @@
    "id": "GBPUSD",
    "name": "GBP/USD",
    "symbol": "GBPUSD=X",
-   "value": 1.3026,
+   "value": 1.3022,
    "unit": "",
-   "asof": "2026-12-10T12:24:09+00:00",
+   "asof": "2026-12-10T12:37:10+00:00",
    "source": "Yahoo Finance chart API · delayed",
    "indicator": "gbpusd",
    "session": "Latest available (may be delayed or intraday)",
@@ -20544,7 +20544,7 @@
     ],
     [
      "2026-12-10",
-     1.302575
+     1.302219
     ]
    ]
   },
@@ -20553,12 +20553,12 @@
    "id": "EURUSD",
    "name": "EUR/USD",
    "symbol": "EURUSD=X",
-   "value": 1.0873,
+   "value": 1.0868,
    "source": "Yahoo Finance chart API · delayed",
    "unit": "",
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
-   "asof": "2026-12-10T12:24:09+00:00",
+   "asof": "2026-12-10T12:37:10+00:00",
    "prev": 1.086602,
    "prev_asof": "2026-12-09",
    "history": [
@@ -22444,7 +22444,7 @@
     ],
     [
      "2026-12-10",
-     1.087311
+     1.086838
     ]
    ]
   },
@@ -22453,12 +22453,12 @@
    "id": "USDJPY",
    "name": "USD/JPY",
    "symbol": "JPY=X",
-   "value": 161.156,
+   "value": 161.172,
    "source": "Yahoo Finance chart API · delayed",
    "unit": "",
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
-   "asof": "2026-12-10T12:25:08+00:00",
+   "asof": "2026-12-10T12:37:29+00:00",
    "prev": 160.733994,
    "prev_asof": "2026-12-09",
    "history": [
@@ -24344,7 +24344,7 @@
     ],
     [
      "2026-12-10",
-     161.156006
+     161.171997
     ]
    ]
   },
@@ -24353,12 +24353,12 @@
    "id": "USDCNY",
    "name": "USD/CNY",
    "symbol": "CNY=X",
-   "value": 6.6615,
+   "value": 6.6614,
    "source": "Yahoo Finance chart API · delayed",
    "unit": "",
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
-   "asof": "2026-12-10T12:20:18+00:00",
+   "asof": "2026-12-10T12:36:19+00:00",
    "prev": 6.6743,
    "prev_asof": "2026-12-09",
    "history": [
@@ -26244,7 +26244,7 @@
     ],
     [
      "2026-12-10",
-     6.6615
+     6.6614
     ]
    ]
   },
@@ -26253,12 +26253,12 @@
    "id": "DXY",
    "name": "US Dollar Index",
    "symbol": "DX-Y.NYB",
-   "value": 104.783,
+   "value": 104.782,
    "source": "Yahoo Finance chart API · delayed",
    "indicator": "dxy",
    "unit": "pts",
    "session": "Latest available (may be delayed or intraday)",
-   "asof": "2026-12-10T12:15:07+00:00",
+   "asof": "2026-12-10T12:27:29+00:00",
    "prev": 104.650002,
    "prev_asof": "2026-12-09",
    "history": [
@@ -28084,7 +28084,7 @@
     ],
     [
      "2026-12-10",
-     104.782997
+     104.781998
     ]
    ]
   },
@@ -28093,10 +28093,10 @@
    "id": "BRENT",
    "name": "Brent Crude",
    "symbol": "BZ=F",
-   "value": 90.27,
+   "value": 90.12,
    "prev": 89.699997,
    "unit": "USD/bbl",
-   "asof": "2026-12-10T12:15:00+00:00",
+   "asof": "2026-12-10T12:26:53+00:00",
    "prev_asof": "2026-12-09",
    "session": "Latest available (may be delayed or intraday)",
    "source": "Yahoo Finance chart API · delayed",
@@ -29924,7 +29924,7 @@
     ],
     [
      "2026-12-10",
-     90.269997
+     90.120003
     ]
    ]
   },
@@ -29933,10 +29933,10 @@
    "id": "WTI",
    "name": "WTI Crude",
    "symbol": "CL=F",
-   "value": 82.4,
+   "value": 82.31,
    "prev": 82.010002,
    "unit": "USD/bbl",
-   "asof": "2026-12-10T12:15:08+00:00",
+   "asof": "2026-12-10T12:27:31+00:00",
    "prev_asof": "2026-12-09",
    "session": "Latest available (may be delayed or intraday)",
    "source": "Yahoo Finance chart API · delayed",
@@ -31764,7 +31764,7 @@
     ],
     [
      "2026-12-10",
-     82.400002
+     82.309998
     ]
    ]
   },
@@ -31773,12 +31773,12 @@
    "id": "GOLD",
    "name": "Gold",
    "symbol": "GC=F",
-   "value": 3799.6,
+   "value": 3810.9,
    "source": "Yahoo Finance chart API · delayed",
    "unit": "USD/oz",
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
-   "asof": "2026-12-10T12:15:06+00:00",
+   "asof": "2026-12-10T12:27:29+00:00",
    "prev": 3801.800049,
    "prev_asof": "2026-12-09",
    "history": [
@@ -33604,7 +33604,7 @@
     ],
     [
      "2026-12-10",
-     3799.600098
+     3810.899902
     ]
    ]
   },
@@ -33613,12 +33613,12 @@
    "id": "COPPER",
    "name": "Copper",
    "symbol": "HG=F",
-   "value": 5.621,
+   "value": 5.6315,
    "source": "Yahoo Finance chart API · delayed",
    "unit": "USD/lb",
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
-   "asof": "2026-12-10T12:15:02+00:00",
+   "asof": "2026-12-10T12:27:31+00:00",
    "prev": 5.5785,
    "prev_asof": "2026-12-09",
    "history": [
@@ -35444,7 +35444,7 @@
     ],
     [
      "2026-12-10",
-     5.621
+     5.6315
     ]
    ]
   },
@@ -35469,12 +35469,12 @@
    "id": "VIX",
    "name": "VIX",
    "symbol": "^VIX",
-   "value": 21.55,
+   "value": 21.32,
    "source": "Yahoo Finance chart API · delayed",
    "indicator": "vix",
    "unit": "pts",
    "session": "Latest available (may be delayed or intraday)",
-   "asof": "2026-12-10T12:10:01+00:00",
+   "asof": "2026-12-10T12:22:31+00:00",
    "prev": 20.73,
    "prev_asof": "2026-12-09",
    "history": [
@@ -37308,7 +37308,7 @@
     ],
     [
      "2026-12-10",
-     21.549999
+     21.32
     ]
    ]
   }
