@@ -419,3 +419,5 @@ table.t th.n{text-align:right}
 .spin{display:inline-block;width:12px;height:12px;border:2px solid var(--line);border-top-color:var(--acc);border-radius:50%;animation:sp .8s linear infinite;vertical-align:-2px;margin-right:6px}
 @keyframes sp{to{transform:rotate(360deg)}}
 .spark{display:block}
+.modal.wide{width:min(980px,96vw);max-height:88vh;overflow:auto}
+.mstrip .m{cursor:pointer}
