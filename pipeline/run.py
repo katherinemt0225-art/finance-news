@@ -236,6 +236,8 @@ def update_feeds():
             r.raise_for_status()
             body = re.sub(rb"[\x00-\x08\x0b\x0c\x0e-\x1f]", b"", r.content)  # strip control chars some feeds (e.g. 36氪) contain
             parsed = feedparser.parse(body)
+            if parsed.bozo and not parsed.entries:  # retry once with bare "&" escaped (malformed XML, e.g. 36氪)
+                parsed = feedparser.parse(re.sub(rb"&(?!#?[A-Za-z0-9]+;)", b"&amp;", body))
             if parsed.bozo and not parsed.entries:
                 raise ValueError(f"unparseable feed: {parsed.bozo_exception}")
             for e in parsed.entries[: f.get("max", 25)]:

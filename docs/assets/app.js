@@ -284,11 +284,11 @@ function vbars(el, title, data, fmt){
 }
 function drawBriefCharts(root){
   const nfp = $('[data-chart="nfp"]', root);
-  if(nfp) vbars(nfp, '美国非农就业变化（人）', [{l:'9月（修订后）', v:3000, c:'#9fb3ab'}, {l:'10月（修订后）', v:144000, c:'#9fb3ab'}, {l:'11月 预期', v:90000, c:'#d4dcd8'}, {l:'11月 实际', v:-6000, c:'#b8392f'}], v => (v > 0 ? '+' : '') + (v / 1000) + 'k');
+  if(nfp) vbars(nfp, '美国非农就业变化（人）', [{l:'9月（修订后）', v:3000, c:'#a9b4c6'}, {l:'10月（修订后）', v:144000, c:'#a9b4c6'}, {l:'11月 预期', v:90000, c:'#d6dbe4'}, {l:'11月 实际', v:-6000, c:'#b8392f'}], v => (v > 0 ? '+' : '') + (v / 1000) + 'k');
   const ez = $('[data-chart="ez"]', root);
-  if(ez) ez.innerHTML = '<div class="ct">欧元区通胀 vs ECB 2% 目标</div>' + [['10月 整体', 4.0, '#3a6a9c'], ['11月 整体', 3.7, '#3a6a9c'], ['10月 核心', 2.6, '#b07a1a'], ['11月 核心', 2.4, '#b07a1a']].map(r => `<div class="hbar"><div>${r[0]}</div><div class="track"><span style="width:${r[1] / 6 * 100}%;background:${r[2]}"></span><i class="tgt" style="left:${2 / 6 * 100}%"></i></div><div class="num">${r[1].toFixed(1)}%</div></div>`).join('') + '<div class="legend" style="margin-top:8px"><span><i style="background:#3a6a9c"></i>Headline</span><span><i style="background:#b07a1a"></i>Core</span><span>红色虚线 = ECB 目标 2%</span></div>';
+  if(ez) ez.innerHTML = '<div class="ct">欧元区通胀 vs ECB 2% 目标</div>' + [['10月 整体', 4.0, '#2f5a96'], ['11月 整体', 3.7, '#2f5a96'], ['10月 核心', 2.6, '#b07a1a'], ['11月 核心', 2.4, '#b07a1a']].map(r => `<div class="hbar"><div>${r[0]}</div><div class="track"><span style="width:${r[1] / 6 * 100}%;background:${r[2]}"></span><i class="tgt" style="left:${2 / 6 * 100}%"></i></div><div class="num">${r[1].toFixed(1)}%</div></div>`).join('') + '<div class="legend" style="margin-top:8px"><span><i style="background:#3a6a9c"></i>Headline</span><span><i style="background:#b07a1a"></i>Core</span><span>红色虚线 = ECB 目标 2%</span></div>';
   const rt = $('[data-chart="retail"]', root);
-  if(rt) vbars(rt, '同比增长：整体零售 vs 网上促销（%）', [{l:'英国11月整体零售金额', v:0.6, c:'#b8392f'}, {l:'Cyber Weekend 网上', v:8.6, c:'#2f6b52'}, {l:'Black Friday 当天网上', v:9.1, c:'#3d8566'}], v => '+' + v + '%');
+  if(rt) vbars(rt, '同比增长：整体零售 vs 网上促销（%）', [{l:'英国11月整体零售金额', v:0.6, c:'#b8392f'}, {l:'Cyber Weekend 网上', v:8.6, c:'#1d3a6e'}, {l:'Black Friday 当天网上', v:9.1, c:'#4a72b5'}], v => '+' + v + '%');
 }
 
 /* ---------- calculators (generic, id-prefixed) ---------- */
@@ -569,7 +569,7 @@ PAGES.sellside = {crumb:'Sell-side Signals', render(){
 }};
 
 /* ---------- Market Calendar ---------- */
-const CAL_COL = {'Economic data':'#5b7db1', 'Central bank':'#b0695a', 'Earnings':'#3d8566', 'Policy':'#c19a4a', 'Capital / M&A':'#4a6fa5', 'Operating data':'#8a948f'};
+const CAL_COL = {'Economic data':'#5b7db1', 'Central bank':'#b0695a', 'Earnings':'#1d3a6e', 'Policy':'#c19a4a', 'Capital / M&A':'#4a6fa5', 'Operating data':'#8a948f'};
 PAGES.calendar = {crumb:'Market Calendar', render(){
   if(!S.calMonth) S.calMonth = S.asOf.slice(0, 7);
   const [y, m] = S.calMonth.split('-').map(Number);
@@ -583,7 +583,7 @@ PAGES.calendar = {crumb:'Market Calendar', render(){
   const selD = S.calSel;
   return pageHead('Market Calendar', '市场日历 · 未来 30 天 · Europe/London') + `
   <section class="card" style="padding:0;overflow:hidden">
-    <div style="padding:24px 28px;display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap"><div><div class="kv" style="margin:0">MARKET CALENDAR · MONTH VIEW</div><div style="font-size:34px;font-weight:600;color:var(--acc-ink);letter-spacing:-.6px">${monthName}</div><div class="small muted">${inMonth} 个已记录事件 · economic data、央行、政策、公司与资本市场统一呈现</div></div>
+    <div style="padding:24px 28px;display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap"><div><div class="kv" style="margin:0">MARKET CALENDAR · MONTH VIEW</div><div style="font-size:26px;font-weight:650;color:var(--ink);letter-spacing:-.4px">${monthName}</div><div class="small muted">${inMonth} 个已记录事件 · economic data、央行、政策、公司与资本市场统一呈现</div></div>
       <div style="margin-left:auto;display:flex;gap:8px"><button class="btn" data-mv="-1">‹</button><button class="btn" data-mv="0">Today</button><button class="btn" data-mv="1">›</button></div></div>
     <div style="padding:10px 28px;border-top:1px solid var(--line);display:flex"><div class="legend">${Object.entries(CAL_COL).map(([k, c]) => `<span><i style="background:${c}"></i>${k}</span>`).join('')}</div><span class="small muted" style="margin-left:auto">点击日期查看详情；点指标查看定义</span></div>
     <div class="cal" style="border-radius:0;border-left:0;border-right:0;border-bottom:0"><div class="cal-head">${['MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT', 'SUN'].map(d => `<div>${d}</div>`).join('')}</div>
