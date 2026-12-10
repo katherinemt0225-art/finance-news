@@ -101,8 +101,8 @@ const NAV = [
    Data
    ========================================================================= */
 async function loadData(bust){
-  const q = bust ? '?t=' + Date.now() : '';
-  const get = (f, d) => fetch('data/' + f + q, {cache: bust ? 'no-store' : 'default'}).then(r => r.ok ? r.json() : d).catch(() => d);
+  const q = '?t=' + (bust ? Date.now() : Math.floor(Date.now() / 300000));   // always fresh data (5-min bucket)
+  const get = (f, d) => fetch('data/' + f + q, {cache: 'no-store'}).then(r => r.ok ? r.json() : d).catch(() => d);
   const [events, indicators, market, calendar, themes, companies, sources, briefings, feeds] = await Promise.all([
     get('events.json', []), get('indicators.json', []), get('market.json', {items:[]}), get('calendar.json', []),
     get('themes.json', []), get('companies.json', []), get('sources.json', []), get('briefings/index.json', []), get('feeds.json', null)
@@ -284,7 +284,7 @@ PAGES.briefing = {crumb:'Daily Briefing', render(){
   $('#genBrief').onclick = () => openDrawer({mode:'free', preset:'今天我要知道什么？请按 Executive Summary 五件事的格式回答。'});
   const b = D.briefings.find(x => x.date === (S.briefDate || (latestBriefing() || {}).date));
   if(!b) return;
-  const html = await fetch('data/' + b.file).then(r => r.ok ? r.text() : '<div class="empty">简报文件缺失</div>').catch(() => '<div class="empty">无法载入简报</div>');
+  const html = await fetch('data/' + b.file + '?t=' + Math.floor(Date.now() / 300000), {cache: 'no-store'}).then(r => r.ok ? r.text() : '<div class="empty">简报文件缺失</div>').catch(() => '<div class="empty">无法载入简报</div>');
   const body = $('#briefBody'); if(!body) return;
   body.innerHTML = html;
   $('#btoc').innerHTML = '<div class="kv" style="margin-left:10px">目录</div>' + $$('.part', body).map(p => `<a href="javascript:void 0" data-sc="${p.id}">${esc((($('h2', p) || {}).innerText || '').replace(/^(Part\s*\d+)\s*/, '$1 · '))}</a>`).join('');
