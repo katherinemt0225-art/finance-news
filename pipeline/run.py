@@ -95,6 +95,31 @@ YAHOO = [
     ("GOLD", "Gold", "GC=F", "Commodities", "USD/oz", None, "INTL"),
     ("COPPER", "Copper", "HG=F", "Commodities", "USD/lb", None, "INTL"),
     ("VIX", "VIX", "^VIX", "Credit & Vol", "pts", "vix", "US"),
+    # banks
+    ("NWG", "NatWest Group", "NWG.L", "Banks", "GBp", None, "UK"),
+    ("LLOY", "Lloyds Banking Group", "LLOY.L", "Banks", "GBp", None, "UK"),
+    ("BARC", "Barclays", "BARC.L", "Banks", "GBp", None, "UK"),
+    ("HSBA", "HSBC Holdings", "HSBA.L", "Banks", "GBp", None, "UK"),
+    ("STAN", "Standard Chartered", "STAN.L", "Banks", "GBp", None, "UK"),
+    ("JPM", "JPMorgan Chase", "JPM", "Banks", "USD", None, "US"),
+    ("GS", "Goldman Sachs", "GS", "Banks", "USD", None, "US"),
+    ("MS", "Morgan Stanley", "MS", "Banks", "USD", None, "US"),
+    ("C", "Citigroup", "C", "Banks", "USD", None, "US"),
+    ("BAC", "Bank of America", "BAC", "Banks", "USD", None, "US"),
+    ("HK0005", "HSBC (HK)", "0005.HK", "Banks", "HKD", None, "HK"),
+    ("HK2388", "BOC Hong Kong", "2388.HK", "Banks", "HKD", None, "HK"),
+    ("ICBC", "ICBC (H)", "1398.HK", "Banks", "HKD", None, "CN"),
+    ("BOCH", "Bank of China (H)", "3988.HK", "Banks", "HKD", None, "CN"),
+    ("DBK", "Deutsche Bank", "DBK.DE", "Banks", "EUR", None, "INTL"),
+    ("UBSG", "UBS Group", "UBSG.SW", "Banks", "CHF", None, "INTL"),
+    ("BNP", "BNP Paribas", "BNP.PA", "Banks", "EUR", None, "INTL"),
+    # buy side (listed managers)
+    ("BLK", "BlackRock", "BLK", "Asset Managers", "USD", None, "US"),
+    ("BX", "Blackstone", "BX", "Asset Managers", "USD", None, "US"),
+    ("KKR", "KKR", "KKR", "Asset Managers", "USD", None, "US"),
+    ("APO", "Apollo Global", "APO", "Asset Managers", "USD", None, "US"),
+    ("ARES", "Ares Management", "ARES", "Asset Managers", "USD", None, "US"),
+    ("SDR", "Schroders", "SDR.L", "Asset Managers", "GBp", None, "UK"),
 ]
 
 
@@ -207,7 +232,7 @@ def update_market():
         except Exception as e:
             errors.append({"source": f"Yahoo watchlist {sym}", "error": str(e)[:200]})
         time.sleep(0.4)
-    order = ["Equities", "Rates", "FX", "Commodities", "Credit & Vol"]
+    order = ["Equities", "Rates", "FX", "Commodities", "Credit & Vol", "Banks", "Asset Managers"]
     out = {
         "generated": NOW.isoformat(),
         "generator": f"pipeline · Yahoo Finance (delayed) + U.S. Treasury{' + FRED' if fk else ''} · {ok} series ok, {len(errors)} errors",
@@ -269,7 +294,7 @@ def update_feeds():
                         title, source = m.group(1).strip(), m.group(2).strip() + " (via Google News)"
                     summary = ""  # Google News descriptions only repeat the headline
                 items[nid] = {"id": nid, "source": source, "feed": f["name"], "region": f.get("region", "INTL"), "tier": f.get("tier"),
-                              "category": f.get("category", "Official"), "title": title, "link": link, "published": published,
+                              "category": f.get("category", "Official"), "desk": f.get("desk"), "title": title, "link": link, "published": published,
                               "retrieved": NOW.isoformat(), "summary": summary}
                 seen_titles.add(norm(title))
         except Exception as e:

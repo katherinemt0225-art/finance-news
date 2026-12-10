@@ -41,7 +41,8 @@ const SECTORS = [
   ['Data Centres', '数据中心与数字基建', '算力、散热、光纤、电网接入'],
   ['Power & Utilities', '电力与公用事业', '发电、电网、受监管公用事业'],
   ['Consumer & Retail', '消费与零售', '食品、零售、电商、可选消费'],
-  ['FIG', '金融机构', '银行、保险、资管、私募信贷'],
+  ['Banks', '银行业', '零售 / 商业 / 投资银行：新产品、数字化、Tokenisation、业绩指引、监管'],
+  ['FIG', '其他金融机构', '保险、资管、支付、私募信贷'],
   ['Energy & Resources', '能源与资源', '油气、矿产、大宗商品'],
   ['Industrials & Manufacturing', '工业与制造业', '制造业、汽车、机械、物流、国防'],
   ['Healthcare', '医疗健康', '制药、器械、医疗服务'],
@@ -76,6 +77,8 @@ const P = {
   archive:'<path d="M4 4v16M8 4v16M13 4l4 16"/>',
   sources:'<ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
   settings:'<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1A2 2 0 1 1 4.3 17l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1A2 2 0 1 1 7 4.3l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1A2 2 0 1 1 19.7 7l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>',
+  bank:'<path d="M3 10 12 4l9 6"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/>',
+  case:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/>',
   globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
   bm:'<path d="M6 3h12v18l-6-4-6 4z"/>', arrow:'<path d="M7 17 17 7M8 7h9v9"/>', ext:'<path d="M14 4h6v6M10 14 20 4M19 14v6H4V5h6"/>',
   refresh:'<path d="M20 11a8 8 0 0 0-14.9-3M4 4v4h4M4 13a8 8 0 0 0 14.9 3M20 20v-4h-4"/>', plus:'<path d="M12 5v14M5 12h14"/>', search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>'
@@ -96,6 +99,8 @@ const NAV = [
   {id:'policy', en:'Policy Radar', zh:'政策追踪', icon:'policy'},
   {id:'ai', en:'AI & Tech Radar', zh:'技术与投资', icon:'ai'},
   {id:'sellside', en:'Sell-side Signals', zh:'机构观点', icon:'sell'},
+  {id:'banking', en:'Banking', zh:'银行业动态', icon:'bank'},
+  {id:'buyside', en:'Buy-side Signals', zh:'买方动向', icon:'case'},
   {id:'calendar', en:'Market Calendar', zh:'市场日历', icon:'cal'},
   {id:'news', en:'News Feed', zh:'新闻数据库', icon:'news', count:() => allEvents().length},
   {h:'KNOWLEDGE'},
@@ -164,7 +169,7 @@ function fmtVal(it){
   if(it.value == null) return it.text ? esc(it.text) : '未获取';
   const v = it.value;
   const d = it.unit === '%' ? 2 : (Math.abs(v) >= 1000 ? 2 : (Math.abs(v) < 10 ? 4 : 2));
-  return (it.approx ? '≈ ' : '') + (it.unit === 'USD/bbl' ? '$' : '') + v.toLocaleString('en-GB', {minimumFractionDigits: d, maximumFractionDigits: d}) + (it.unit === '%' ? '%' : '');
+  return (it.approx ? '≈ ' : '') + (it.unit === 'USD/bbl' ? '$' : '') + v.toLocaleString('en-GB', {minimumFractionDigits: d, maximumFractionDigits: d}) + (it.unit === '%' ? '%' : ['GBp', 'USD', 'HKD', 'EUR', 'CHF'].includes(it.unit) ? ' <span class="tiny muted">' + it.unit + '</span>' : '');
 }
 function chgOf(it){
   if(it.value == null || it.prev == null) return null;
@@ -645,6 +650,65 @@ PAGES.sellside = {crumb:'Sell-side Signals', render(){
   <div class="grid g3" style="margin-top:18px">${houses.map(h => { const xs = forHouse(h); return `<section class="card"><div style="display:flex;gap:12px;align-items:center"><div class="avatar" style="border-radius:10px;width:46px;height:46px;font-family:var(--mono);font-size:13px">${esc(h.replace(/[^A-Z]/g, '').slice(0, 3) || h.slice(0, 3))}</div><div><b style="font-size:16px">${esc(h)}</b><div class="tiny muted" style="letter-spacing:1.4px">PUBLIC RESEARCH & INSIGHTS</div></div></div>
     <div style="margin-top:12px">${xs.length ? xs.map(v => `<div class="list-row"><span class="dot" style="margin-top:8px"></span><div class="b small">${esc(v.e.title)}<div class="tiny muted">${esc(v.s.date || '')}</div></div></div>`).join('') : '<div class="small muted">本期未入库公开研究 · 只收录合法公开的 outlook、transcript 和研究摘要</div>'}</div></section>`; }).join('')}</div>`;
 }};
+
+/* ---------- headline desks (Banking / Buy-side) ---------- */
+const BANK_TOPICS = [
+  ['Tokenisation & digital assets', /tokeni[sz]|stablecoin|digital asset|blockchain|\bDLT\b|crypto|digital pound|CBDC|deposit token|on-chain/i],
+  ['Products & tech', /launch|\bapp\b|\bAI\b|platform|partner|feature|digital|payment|rolls out|introduc|unveil/i],
+  ['Results & guidance', /result|guidance|profit|earning|outlook|target|\bNII\b|margin|dividend|buyback|forecast/i],
+  ['Regulation & capital', /\bPRA\b|\bFCA\b|Basel|capital|regulat|fine[ds]?\b|stress test|CET1|ring-?fenc|supervis|probe|lawsuit/i],
+  ['Deals & strategy', /acqui|merger|takeover|sell|stake|deal|exit|branch|job cut|restructur|hire|appoint/i]];
+const BUY_SEGS = [
+  ['Asset managers', /BlackRock|Vanguard|PIMCO|Fidelity|Legal & General|Schroders|Amundi|asset manag|inflow|outflow|\bETF\b/i],
+  ['PE & private credit', /Blackstone|\bKKR\b|Apollo|Carlyle|\bCVC\b|\bEQT\b|Ares|private equity|buyout|private credit|fundrais/i],
+  ['Hedge funds, pensions & SWFs', /hedge fund|pension|sovereign wealth|Norges|\bGIC\b|Temasek|Abu Dhabi|Bridgewater|Citadel|Millennium|endowment/i]];
+const topicOf = (t, list) => (list.find(x => x[1].test(t)) || ['Other'])[0];
+function deskFeeds(desk){ return ((D.feeds && D.feeds.items) || []).filter(f => f.desk === desk || (desk === 'banking' && /Bank of England|FCA|ECB Banking/.test(f.feed || f.source) && /bank|tokeni|capital|deposit|payment|lend/i.test(f.title))); }
+function headlineRows(list, topics){
+  return list.length ? list.map(f => `<div class="list-row"><div class="d">${esc((f.published || '').slice(5, 16).replace('T', ' '))}</div><div class="b">${rgBadge(f.region || 'INTL')}<span class="tag">${esc(topicOf(f.title, topics))}</span>
+    <div style="margin-top:4px"><a href="${esc(f.link)}" target="_blank" rel="noopener" style="color:inherit;font-weight:500">${esc(f.title)}</a></div><div class="tiny muted">来源：${esc(f.source)}</div></div></div>`).join('') : '<div class="muted small" style="padding:10px 0">暂无匹配的标题。下一次自动更新（09:30 / 15:30）后会出现。</div>';
+}
+function quoteTable(group){
+  const its = (D.market.items || []).filter(i => i.group === group);
+  if(!its.length) return '<div class="muted small">股价将在下一次自动更新后出现。</div>';
+  return `<table class="t"><tr><th>Name</th><th class="n">Last</th><th class="n">1D</th></tr>${REGIONS.map(r => its.filter(i => i.region === r[0]).map(i => { const c = chgOf(i);
+    return `<tr data-chart="${esc(i.id)}" style="cursor:pointer" title="点击查看走势"><td>${rgBadge(i.region)}${esc(i.name)}</td><td class="n">${i.value != null ? fmtVal(i) : '—'}</td><td class="n ${c ? c.dir : ''}">${c ? c.txt : '—'}</td></tr>`; }).join('')).join('')}</table><div class="tiny muted" style="margin-top:6px">Yahoo Finance delayed · 点击查看一年走势</div>`;
+}
+
+/* ---------- Banking ---------- */
+PAGES.banking = {crumb:'Banking', render(){
+  const all = deskFeeds('banking'), T = S.bankTopic || 'All', R = S.bankRegion || '';
+  const list = all.filter(f => (T === 'All' || topicOf(f.title, BANK_TOPICS) === T) && (!R || f.region === R)).slice(0, 60);
+  const tok = all.filter(f => BANK_TOPICS[0][1].test(f.title));
+  const ev = allEvents().filter(e => sectorsOf(e).includes('Banks'));
+  return pageHead('Banking', '银行业动态 · 谁推出了什么、Tokenisation 走到哪、谁给了什么指引') + `
+  <div class="hero"><div><div class="ey">BANKING INTELLIGENCE</div><h2>Who is building what in banking.</h2><p>新产品与技术 · Tokenisation 与数字资产 · 业绩与指引 · 监管与资本 · 交易与战略。标题自动抓取，每条注明来源。</p></div></div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px"><div class="chips">${['All', ...BANK_TOPICS.map(t => t[0])].map(t => `<button class="chip ${T === t ? 'on' : ''}" data-bt="${esc(t)}">${t === 'All' ? '全部' : esc(t)}<span class="n">${t === 'All' ? all.length : all.filter(f => topicOf(f.title, BANK_TOPICS) === t).length}</span></button>`).join('')}</div>
+    <select class="inp" id="bkR" style="width:auto;margin-left:auto"><option value="">All markets</option>${REGIONS.map(r => `<option value="${r[0]}" ${R === r[0] ? 'selected' : ''}>${r[0]} · ${r[1]}</option>`).join('')}</select></div>
+  <div class="split"><section class="card"><div class="card-h"><div><h2>Bank headlines</h2><div class="cs">${list.length} 条 · 最近 14 天 · 原始标题，尚未人工分析</div></div></div>${headlineRows(list, BANK_TOPICS)}</section>
+    <div><section class="card"><h2>Tokenisation tracker</h2><div class="cs">银行与代币化存款、稳定币、DLT 相关标题</div><div class="stat" style="border:0;padding:12px 0 4px"><div class="v">${tok.length}</div><div class="l">最近 14 天相关标题</div></div>
+      ${tok.slice(0, 4).map(f => `<div class="list-row"><div class="b small"><a href="${esc(f.link)}" target="_blank" rel="noopener" style="color:inherit">${esc(f.title)}</a><div class="tiny muted">${esc(f.source)}</div></div></div>`).join('')}</section>
+    <section class="card"><h2>Bank share prices</h2><div class="cs">UK · US · HK · CN · Europe</div>${quoteTable('Banks')}</section>
+    ${ev.length ? `<section class="card"><h2>已分析事件</h2>${ev.map(e => `<div class="list-row"><div class="d">${esc(e.date)}</div><div class="b"><a href="#/news/${esc(e.id)}">${esc(e.title)}</a></div></div>`).join('')}</section>` : ''}</div></div>`;
+}, after(){
+  $$('[data-bt]').forEach(c => c.onclick = () => { S.bankTopic = c.dataset.bt; render(); });
+  $('#bkR').onchange = e => { S.bankRegion = e.target.value; render(); };
+}};
+
+/* ---------- Buy-side ---------- */
+PAGES.buyside = {crumb:'Buy-side Signals', render(){
+  const all = deskFeeds('buyside'), G = S.buySeg || 'All';
+  const list = all.filter(f => G === 'All' || topicOf(f.title, BUY_SEGS) === G).slice(0, 60);
+  const ev = allEvents().filter(e => (e.desks || []).includes('buyside'));
+  const outlooks = [['BlackRock Investment Institute', 'https://www.blackrock.com/'], ['PIMCO', 'https://www.pimco.com/'], ['Apollo Academy', 'https://www.apolloacademy.com/'], ['KKR', 'https://www.kkr.com/'], ['Blackstone', 'https://www.blackstone.com/'], ['Carlyle', 'https://www.carlyle.com/'], ['Norges Bank Investment Management', 'https://www.nbim.no/'], ['Bridgewater', 'https://www.bridgewater.com/']];
+  return pageHead('Buy-side Signals', '买方动向 · 资管、私募股权 / 私募信贷、对冲基金、养老金与主权基金') + `
+  <div class="hero"><div><div class="ey">BUY SIDE</div><h2>Where the real money is moving.</h2><p>卖方给观点，买方用钱投票。关注募资、资金流向、收购退出和资产配置的变化，对比 Sell-side Signals 一起看。</p></div></div>
+  <div class="chips" style="margin-bottom:18px">${['All', ...BUY_SEGS.map(x => x[0])].map(t => `<button class="chip ${G === t ? 'on' : ''}" data-bs="${esc(t)}">${t === 'All' ? '全部' : esc(t)}<span class="n">${t === 'All' ? all.length : all.filter(f => topicOf(f.title, BUY_SEGS) === t).length}</span></button>`).join('')}</div>
+  <div class="split"><div><section class="card"><div class="card-h"><div><h2>Buy-side headlines</h2><div class="cs">${list.length} 条 · 最近 14 天 · 原始标题</div></div></div>${headlineRows(list, BUY_SEGS)}</section>
+    ${ev.length ? `<div class="sec-t">与买方相关的已分析事件</div><div class="sec-s">PE 退出、私募信贷、AI 基建融资</div><div class="grid">${ev.map(e => evCard(e)).join('')}</div>` : ''}</div>
+    <div><section class="card"><h2>Listed managers</h2><div class="cs">上市资管 / 另类资管股价</div>${quoteTable('Asset Managers')}</section>
+      <section class="card"><h2>Public outlooks</h2><div class="cs">只收录公开发布的观点；链接到各机构官网</div>${outlooks.map(o => `<div class="list-row"><div class="b"><a href="${o[1]}" target="_blank" rel="noopener" style="color:inherit;font-weight:500">${esc(o[0])} ↗</a></div></div>`).join('')}</section></div></div>`;
+}, after(){ $$('[data-bs]').forEach(c => c.onclick = () => { S.buySeg = c.dataset.bs; render(); }); bindCards(); }};
 
 /* ---------- Market Calendar ---------- */
 const CAL_COL = {'Economic data':'#5b7db1', 'Central bank':'#b0695a', 'Earnings':'#1d3a6e', 'Policy':'#c19a4a', 'Capital / M&A':'#4a6fa5', 'Operating data':'#8a948f'};

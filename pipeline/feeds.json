@@ -168,5 +168,77 @@
   "category": "Credit",
   "region": "INTL",
   "max": 15
+ },
+ {
+  "name": "ECB Banking Supervision",
+  "url": "https://www.bankingsupervision.europa.eu/rss/press.html",
+  "tier": 1,
+  "category": "Banking",
+  "region": "INTL",
+  "desk": "banking",
+  "max": 10
+ },
+ {
+  "name": "Banks · tokenisation & digital assets (via Google News)",
+  "url": "https://news.google.com/rss/search?q=%28bank+OR+banks%29+%28tokenisation+OR+tokenization+OR+%22tokenised+deposits%22+OR+%22deposit+token%22+OR+stablecoin+OR+blockchain+OR+%22digital+assets%22%29+when%3A3d&hl=en-GB&gl=GB&ceid=GB%3Aen",
+  "tier": 2,
+  "category": "Banking",
+  "region": "INTL",
+  "desk": "banking",
+  "max": 20
+ },
+ {
+  "name": "UK banks (via Google News)",
+  "url": "https://news.google.com/rss/search?q=%28NatWest+OR+Lloyds+OR+Barclays+OR+HSBC+OR+%22Standard+Chartered%22+OR+%22Santander+UK%22+OR+Nationwide+OR+Monzo+OR+Revolut%29+when%3A3d&hl=en-GB&gl=GB&ceid=GB%3Aen",
+  "tier": 2,
+  "category": "Banking",
+  "region": "UK",
+  "desk": "banking",
+  "max": 25
+ },
+ {
+  "name": "US banks (via Google News)",
+  "url": "https://news.google.com/rss/search?q=%28JPMorgan+OR+%22Goldman+Sachs%22+OR+%22Morgan+Stanley%22+OR+Citigroup+OR+%22Bank+of+America%22+OR+%22Wells+Fargo%22%29+%28launch+OR+guidance+OR+outlook+OR+tokenization+OR+AI+OR+deal%29+when%3A3d&hl=en-US&gl=US&ceid=US%3Aen",
+  "tier": 2,
+  "category": "Banking",
+  "region": "US",
+  "desk": "banking",
+  "max": 20
+ },
+ {
+  "name": "HK & China banks (via Google News)",
+  "url": "https://news.google.com/rss/search?q=%28HSBC+OR+%22Bank+of+China%22+OR+ICBC+OR+%22Standard+Chartered%22+OR+HKMA+OR+%22China+Construction+Bank%22%29+%28Hong+Kong+OR+China%29+bank+when%3A3d&hl=en-HK&gl=HK&ceid=HK%3Aen",
+  "tier": 2,
+  "category": "Banking",
+  "region": "HK",
+  "desk": "banking",
+  "max": 20
+ },
+ {
+  "name": "Asset managers (via Google News)",
+  "url": "https://news.google.com/rss/search?q=%28BlackRock+OR+Vanguard+OR+PIMCO+OR+%22Fidelity+International%22+OR+%22Legal+%26+General%22+OR+Schroders+OR+Amundi%29+%28outlook+OR+inflows+OR+outflows+OR+launch+OR+stake%29+when%3A3d&hl=en-GB&gl=GB&ceid=GB%3Aen",
+  "tier": 4,
+  "category": "Buy-side",
+  "region": "INTL",
+  "desk": "buyside",
+  "max": 20
+ },
+ {
+  "name": "Private equity & private credit funds (via Google News)",
+  "url": "https://news.google.com/rss/search?q=%28Blackstone+OR+KKR+OR+Apollo+OR+Carlyle+OR+CVC+OR+EQT+OR+Ares+OR+%22private+equity%22%29+%28buyout+OR+fundraising+OR+acquires+OR+exit+OR+%22private+credit%22%29+when%3A3d&hl=en-GB&gl=GB&ceid=GB%3Aen",
+  "tier": 6,
+  "category": "Buy-side",
+  "region": "INTL",
+  "desk": "buyside",
+  "max": 20
+ },
+ {
+  "name": "Hedge funds, pensions & sovereign wealth (via Google News)",
+  "url": "https://news.google.com/rss/search?q=%28%22hedge+fund%22+OR+%22pension+fund%22+OR+%22sovereign+wealth+fund%22+OR+Norges+OR+GIC+OR+Temasek+OR+%22Abu+Dhabi+Investment%22+OR+Bridgewater+OR+Citadel%29+when%3A3d&hl=en-GB&gl=GB&ceid=GB%3Aen",
+  "tier": 4,
+  "category": "Buy-side",
+  "region": "INTL",
+  "desk": "buyside",
+  "max": 20
  }
 ]

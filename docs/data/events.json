@@ -648,6 +648,9 @@
   "regions": [
    "US",
    "INTL"
+  ],
+  "desks": [
+   "buyside"
   ]
  },
  {
@@ -706,6 +709,9 @@
   ],
   "regions": [
    "US"
+  ],
+  "desks": [
+   "buyside"
   ]
  },
  {
@@ -810,6 +816,9 @@
   ],
   "regions": [
    "US"
+  ],
+  "desks": [
+   "buyside"
   ]
  },
  {
