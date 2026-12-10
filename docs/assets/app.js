@@ -243,7 +243,7 @@ PAGES.home = {crumb:'Home', render(){
   <div class="five">${REGIONS.map(([r, zh]) => { const its = REGION_KEYS[r].map(id => (D.market.items || []).find(x => x.id === id)).filter(Boolean);
       const evs = recent.filter(e => regionsOf(e).includes(r)).sort((a, b) => b.importance - a.importance || b.date.localeCompare(a.date));
       const FIN = /market|stock|share|bank|HKMA|SFC|HKEX|economy|econom|financ|IPO|yuan|dollar|rate|bond|property|trade|invest|Hang Seng|inflation|GDP|tariff|PBOC|central bank|yield|IPO|fund|lend|credit/i;
-      const fdAll = ((D.feeds && D.feeds.items) || []).filter(f => f.region === r && !f.desk); const fd = fdAll.find(f => f.category !== 'Policy' && FIN.test(f.title)) || fdAll.find(f => FIN.test(f.title));
+      const fdAll = ((D.feeds && D.feeds.items) || []).filter(f => f.region === r && !f.desk && f.title.length > 25 && f.title.split(' ').length > 3); const fd = fdAll.find(f => f.category !== 'Policy' && FIN.test(f.title)) || fdAll.find(f => FIN.test(f.title));
       return `<a class="fv" href="#/regions/${r}"><div class="fh"><b>${r}</b><span>${zh}</span><span class="small muted" style="margin-left:auto">${evs.length} 事件</span></div>
         ${its.map(i => { const c = chgOf(i); return `<div class="fr"><span>${esc(i.name)}</span><span class="num">${i.value != null ? fmtVal(i) : '—'}</span><span class="num ${c ? c.dir : ''}">${c ? c.txt : ''}</span></div>`; }).join('')}
         <div class="fs">${evs[0] ? esc(evs[0].title) : fd ? `<span data-tz="${esc(fd.id)}">${esc(titleZh(fd) || fd.title)}</span><div class="tiny muted" style="margin-top:4px">最新标题 · ${esc(fd.source)}</div>` : '<span class="muted">今日暂无入库信息</span>'}</div></a>`; }).join('')}</div>

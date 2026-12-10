@@ -293,6 +293,8 @@ def update_feeds():
                     if m:
                         title, source = m.group(1).strip(), m.group(2).strip() + " (via Google News)"
                     summary = ""  # Google News descriptions only repeat the headline
+                    if len(title) < 25 or len(title.split()) < 4:  # section pages like "Stocks - Bloomberg.com"
+                        continue
                 items[nid] = {"id": nid, "source": source, "feed": f["name"], "region": f.get("region", "INTL"), "tier": f.get("tier"),
                               "category": f.get("category", "Official"), "desk": f.get("desk"), "title": title, "link": link, "published": published,
                               "retrieved": NOW.isoformat(), "summary": summary}
@@ -301,7 +303,8 @@ def update_feeds():
             errors.append({"source": f["name"], "url": f["url"], "error": str(e)[:200]})
         time.sleep(0.3)
     cutoff = (NOW - dt.timedelta(days=14)).isoformat()
-    keep = [i for i in items.values() if (i.get("published") or i["retrieved"]) >= cutoff]
+    keep = [i for i in items.values() if (i.get("published") or i["retrieved"]) >= cutoff
+            and not ("Google News" in i.get("source", "") and (len(i["title"]) < 25 or len(i["title"].split()) < 4))]
     keep.sort(key=lambda i: i.get("published") or i["retrieved"], reverse=True)
     keep = keep[:700]
     summarise(keep)
