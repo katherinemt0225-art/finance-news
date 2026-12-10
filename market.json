@@ -1,0 +1,31 @@
+{
+  "generated": "2026-12-08T09:11:00Z",
+  "generator": "seed: Market & AI Intelligence Report 2026-12-08（报告早间快照，非实时）",
+  "status": "stale",
+  "items": [
+    {"group":"Equities","id":"SPX","name":"S&P 500","symbol":"^GSPC","value":7222.54,"prev":7297.07,"unit":"pts","asof":"2026-12-07","prev_asof":"2026-12-04","session":"End-of-day close","source":"AP / market close data"},
+    {"group":"Equities","id":"IXIC","name":"Nasdaq Composite","symbol":"^IXIC","value":23826.04,"prev":24186.78,"unit":"pts","asof":"2026-12-07","prev_asof":"2026-12-04","session":"End-of-day close","source":"AP / market close data"},
+    {"group":"Equities","id":"DJI","name":"Dow Jones","symbol":"^DJI","value":50420.61,"prev":50760.79,"unit":"pts","asof":"2026-12-07","prev_asof":"2026-12-04","session":"End-of-day close","source":"AP / market close data"},
+    {"group":"Equities","id":"FTSE","name":"FTSE 100","symbol":"^FTSE","value":null,"unit":"pts","source":"未入库"},
+    {"group":"Equities","id":"STOXX","name":"STOXX Europe 600","symbol":"^STOXX","value":null,"unit":"pts","source":"未入库"},
+    {"group":"Equities","id":"N225","name":"Nikkei 225","symbol":"^N225","value":null,"unit":"pts","source":"未入库"},
+    {"group":"Equities","id":"HSI","name":"Hang Seng","symbol":"^HSI","value":null,"unit":"pts","source":"未入库"},
+    {"group":"Rates","id":"FFR","name":"Fed Funds Rate","value":null,"text":"3.75%–4.00%","unit":"%","asof":"2026-12-07","source":"Federal Reserve","note":"12月9日决议结果待入库","indicator":"fedfunds"},
+    {"group":"Rates","id":"BANKRATE","name":"BoE Bank Rate","value":4.00,"unit":"%","asof":"2026-12-07","source":"Bank of England","indicator":"bankrate"},
+    {"group":"Rates","id":"US2Y","name":"US 2Y Treasury","symbol":"^UST2Y","value":4.79,"approx":true,"unit":"%","asof":"2026-12-08","source":"报告早间快照","indicator":"ust2y"},
+    {"group":"Rates","id":"US10Y","name":"US 10Y Treasury","symbol":"^TNX","value":null,"text":"略低于 5.00%","unit":"%","asof":"2026-12-08","source":"报告早间快照（无精确值）","indicator":"ust10y"},
+    {"group":"Rates","id":"UK10Y","name":"UK 10Y Gilt","value":null,"unit":"%","source":"未入库"},
+    {"group":"FX","id":"GBPUSD","name":"GBP/USD","symbol":"GBPUSD=X","value":null,"text":"20个月低位附近","unit":"","asof":"2026-12-07","source":"Reuters（无报价）","indicator":"gbpusd"},
+    {"group":"FX","id":"EURUSD","name":"EUR/USD","symbol":"EURUSD=X","value":null,"source":"未入库"},
+    {"group":"FX","id":"USDJPY","name":"USD/JPY","symbol":"JPY=X","value":null,"source":"未入库"},
+    {"group":"FX","id":"USDCNY","name":"USD/CNY","symbol":"CNY=X","value":null,"source":"未入库"},
+    {"group":"FX","id":"DXY","name":"US Dollar Index","symbol":"DX-Y.NYB","value":null,"source":"未入库","indicator":"dxy"},
+    {"group":"Commodities","id":"BRENT","name":"Brent Crude","symbol":"BZ=F","value":89.49,"prev":89.89,"unit":"USD/bbl","asof":"2026-12-08 07:00 GMT","prev_asof":"2026-12-07 settle","session":"Intraday snapshot","source":"Reuters","indicator":"brent"},
+    {"group":"Commodities","id":"WTI","name":"WTI Crude","symbol":"CL=F","value":81.09,"prev":81.59,"unit":"USD/bbl","asof":"2026-12-08 07:00 GMT","prev_asof":"2026-12-07 settle","session":"Intraday snapshot","source":"Reuters","indicator":"wti"},
+    {"group":"Commodities","id":"GOLD","name":"Gold","symbol":"GC=F","value":null,"source":"未入库"},
+    {"group":"Commodities","id":"COPPER","name":"Copper","symbol":"HG=F","value":null,"source":"未入库"},
+    {"group":"Credit & Vol","id":"IG","name":"IG Credit Spread","value":null,"source":"未获取可靠收盘数据（需 FRED API key 或 ICE 授权）","indicator":"creditspread"},
+    {"group":"Credit & Vol","id":"HY","name":"HY Credit Spread","value":null,"source":"未获取可靠收盘数据","indicator":"creditspread"},
+    {"group":"Credit & Vol","id":"VIX","name":"VIX","symbol":"^VIX","value":null,"source":"未入库","indicator":"vix"}
+  ]
+}

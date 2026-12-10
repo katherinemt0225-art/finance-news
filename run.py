@@ -1,0 +1,292 @@
+"""
+Market Desk data pipeline.
+
+Runs on GitHub Actions at 09:30 and 15:30 Europe/London (Mon–Fri) and on manual
+"Run workflow". Writes:
+  data/market.json  – market snapshot + history (Yahoo Finance delayed, U.S. Treasury, optional FRED)
+  data/feeds.json   – raw items from official / permitted RSS feeds, de-duplicated,
+                      with optional GPT Chinese summaries kept separate from raw text
+
+Rules (from the project brief):
+  * never invent numbers – a source that fails is recorded in `errors`, the old value is kept and marked stale
+  * keep raw data separate from generated summaries
+  * API keys only come from environment variables (GitHub Secrets), never from the repo
+"""
+from __future__ import annotations
+
+import datetime as dt
+import hashlib
+import json
+import os
+import re
+import sys
+import time
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import requests
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "docs" / "data"
+LONDON = ZoneInfo("Europe/London")
+UA = {"User-Agent": "Mozilla/5.0 (MarketDesk personal research dashboard)"}
+NOW = dt.datetime.now(dt.timezone.utc)
+
+
+def log(*a):
+    print("[pipeline]", *a, flush=True)
+
+
+def load(name, default):
+    p = DATA / name
+    try:
+        return json.loads(p.read_text("utf-8"))
+    except Exception:
+        return default
+
+
+def dump(name, obj):
+    (DATA / name).write_text(json.dumps(obj, ensure_ascii=False, indent=1), "utf-8")
+
+
+# ---------------------------------------------------------------------------
+# schedule guard: two cron lines exist (one for GMT, one for BST); only the one
+# matching the current London offset does the work, so DST is handled and a
+# delayed GitHub run never causes a double update.
+# ---------------------------------------------------------------------------
+def should_run() -> bool:
+    cron = os.environ.get("CRON", "").strip()
+    if not cron:  # manual run or local run
+        return True
+    offset_h = int(dt.datetime.now(LONDON).utcoffset().total_seconds() // 3600)
+    gmt_cron = cron.startswith("30 9,15")
+    bst_cron = cron.startswith("30 8,14")
+    ok = (offset_h == 0 and gmt_cron) or (offset_h == 1 and bst_cron)
+    log(f"cron='{cron}' london_offset={offset_h} -> {'run' if ok else 'skip'}")
+    return ok
+
+
+# ---------------------------------------------------------------------------
+# market data
+# ---------------------------------------------------------------------------
+YAHOO = [
+    # id, name, symbol, group, unit, indicator
+    ("SPX", "S&P 500", "^GSPC", "Equities", "pts", None),
+    ("IXIC", "Nasdaq Composite", "^IXIC", "Equities", "pts", None),
+    ("DJI", "Dow Jones", "^DJI", "Equities", "pts", None),
+    ("FTSE", "FTSE 100", "^FTSE", "Equities", "pts", None),
+    ("STOXX", "STOXX Europe 600", "^STOXX", "Equities", "pts", None),
+    ("N225", "Nikkei 225", "^N225", "Equities", "pts", None),
+    ("HSI", "Hang Seng", "^HSI", "Equities", "pts", None),
+    ("GBPUSD", "GBP/USD", "GBPUSD=X", "FX", "", "gbpusd"),
+    ("EURUSD", "EUR/USD", "EURUSD=X", "FX", "", None),
+    ("USDJPY", "USD/JPY", "JPY=X", "FX", "", None),
+    ("USDCNY", "USD/CNY", "CNY=X", "FX", "", None),
+    ("DXY", "US Dollar Index", "DX-Y.NYB", "FX", "pts", "dxy"),
+    ("BRENT", "Brent Crude", "BZ=F", "Commodities", "USD/bbl", "brent"),
+    ("WTI", "WTI Crude", "CL=F", "Commodities", "USD/bbl", "wti"),
+    ("GOLD", "Gold", "GC=F", "Commodities", "USD/oz", None),
+    ("COPPER", "Copper", "HG=F", "Commodities", "USD/lb", None),
+    ("VIX", "VIX", "^VIX", "Credit & Vol", "pts", "vix"),
+]
+
+
+def yahoo(symbol: str):
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{requests.utils.quote(symbol)}"
+    r = requests.get(url, params={"range": "5y", "interval": "1d"}, headers=UA, timeout=20)
+    r.raise_for_status()
+    res = r.json()["chart"]["result"][0]
+    meta = res["meta"]
+    ts = res.get("timestamp") or []
+    closes = res["indicators"]["quote"][0].get("close") or []
+    tz = ZoneInfo(meta.get("exchangeTimezoneName") or "UTC")
+    hist = []
+    for t, c in zip(ts, closes):
+        if c is None:
+            continue
+        hist.append([dt.datetime.fromtimestamp(t, tz).date().isoformat(), round(float(c), 6)])
+    price = meta.get("regularMarketPrice")
+    ptime = meta.get("regularMarketTime")
+    pdate = dt.datetime.fromtimestamp(ptime, tz).date().isoformat() if ptime else (hist[-1][0] if hist else None)
+    prev = next((h for h in reversed(hist) if h[0] < pdate), None) if pdate else None
+    return {
+        "value": float(price) if price is not None else (hist[-1][1] if hist else None),
+        "asof": dt.datetime.fromtimestamp(ptime, dt.timezone.utc).isoformat() if ptime else pdate,
+        "prev": prev[1] if prev else None,
+        "prev_asof": prev[0] if prev else None,
+        "history": compress(hist),
+    }
+
+
+def compress(hist):
+    """Keep the last year daily and older points weekly, so market.json stays small."""
+    if not hist:
+        return []
+    cutoff = (NOW.date() - dt.timedelta(days=370)).isoformat()
+    old = [h for h in hist if h[0] < cutoff][::5]
+    return old + [h for h in hist if h[0] >= cutoff]
+
+
+def treasury_curve():
+    """Official U.S. Treasury daily par yield curve (2Y / 10Y / 30Y)."""
+    out = {}
+    rows = []
+    for year in (NOW.year - 1, NOW.year):
+        url = ("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
+               f"daily-treasury-rates.csv/{year}/all?type=daily_treasury_yield_curve&field_tdr_date_value={year}&page&_format=csv")
+        r = requests.get(url, headers=UA, timeout=25)
+        r.raise_for_status()
+        lines = r.text.strip().splitlines()
+        head = [h.strip('"') for h in lines[0].split(",")]
+        for ln in lines[1:]:
+            rows.append(dict(zip(head, [x.strip('"') for x in ln.split(",")])))
+    rows.sort(key=lambda r: dt.datetime.strptime(r["Date"], "%m/%d/%Y"))
+    for col, key, name in (("2 Yr", "US2Y", "US 2Y Treasury"), ("10 Yr", "US10Y", "US 10Y Treasury"), ("30 Yr", "US30Y", "US 30Y Treasury")):
+        hist = [[dt.datetime.strptime(r["Date"], "%m/%d/%Y").date().isoformat(), float(r[col])] for r in rows if r.get(col)]
+        if len(hist) >= 2:
+            out[key] = {"name": name, "value": hist[-1][1], "asof": hist[-1][0], "prev": hist[-2][1], "prev_asof": hist[-2][0],
+                        "history": hist, "unit": "%", "source": "U.S. Treasury · official daily par yield curve", "session": "End-of-day"}
+    return out
+
+
+def fred(series, key):
+    r = requests.get("https://api.stlouisfed.org/fred/series/observations",
+                     params={"series_id": series, "api_key": key, "file_type": "json",
+                             "observation_start": (NOW.date() - dt.timedelta(days=400)).isoformat()}, timeout=20)
+    r.raise_for_status()
+    obs = [[o["date"], float(o["value"])] for o in r.json()["observations"] if o["value"] not in (".", "")]
+    return obs
+
+
+def update_market():
+    old = load("market.json", {"items": []})
+    items = {i["id"]: i for i in old.get("items", [])}
+    errors, ok = [], 0
+    for id_, name, sym, group, unit, ind in YAHOO:
+        try:
+            q = yahoo(sym)
+            items[id_] = {**items.get(id_, {}), "group": group, "id": id_, "name": name, "symbol": sym, "unit": unit,
+                          "source": "Yahoo Finance chart API · delayed", "session": "Latest available (may be delayed or intraday)",
+                          "indicator": ind, **q}
+            items[id_].pop("text", None); items[id_].pop("approx", None); items[id_].pop("note", None)
+            ok += 1
+        except Exception as e:  # keep previous value, mark it
+            errors.append({"source": f"Yahoo {sym}", "error": str(e)[:200]})
+            if id_ in items:
+                items[id_]["stale"] = True
+        time.sleep(0.4)
+    try:
+        for key, v in treasury_curve().items():
+            items[key] = {**items.get(key, {}), "group": "Rates", "id": key, "indicator": {"US2Y": "ust2y", "US10Y": "ust10y"}.get(key), **v}
+            items[key].pop("text", None); items[key].pop("approx", None)
+            ok += 1
+    except Exception as e:
+        errors.append({"source": "U.S. Treasury yield curve", "error": str(e)[:200]})
+    fk = os.environ.get("FRED_API_KEY")
+    if fk:
+        for sid, key, name in (("BAMLC0A0CM", "IG", "IG Credit Spread (ICE BofA US Corp OAS)"), ("BAMLH0A0HYM2", "HY", "HY Credit Spread (ICE BofA US HY OAS)")):
+            try:
+                h = fred(sid, fk)
+                items[key] = {"group": "Credit & Vol", "id": key, "name": name, "unit": "%", "value": h[-1][1], "asof": h[-1][0],
+                              "prev": h[-2][1], "prev_asof": h[-2][0], "history": h, "source": "FRED · ICE BofA (OAS, %)", "indicator": "creditspread"}
+                ok += 1
+            except Exception as e:
+                errors.append({"source": f"FRED {sid}", "error": str(e)[:200]})
+    # watchlist quotes (tickers listed in data/watchlist.json)
+    watch = []
+    for sym in load("watchlist.json", []):
+        try:
+            q = yahoo(sym); q.pop("history", None); watch.append({"symbol": sym, **q})
+        except Exception as e:
+            errors.append({"source": f"Yahoo watchlist {sym}", "error": str(e)[:200]})
+        time.sleep(0.4)
+    order = ["Equities", "Rates", "FX", "Commodities", "Credit & Vol"]
+    out = {
+        "generated": NOW.isoformat(),
+        "generator": f"pipeline · Yahoo Finance (delayed) + U.S. Treasury{' + FRED' if fk else ''} · {ok} series ok, {len(errors)} errors",
+        "status": "live" if ok >= 10 else "stale",
+        "items": sorted(items.values(), key=lambda i: (order.index(i.get("group")) if i.get("group") in order else 9)),
+        "watch": watch,
+        "errors": errors,
+    }
+    dump("market.json", out)
+    log("market:", out["generator"])
+    return errors
+
+
+# ---------------------------------------------------------------------------
+# feeds
+# ---------------------------------------------------------------------------
+def norm(s):
+    return re.sub(r"[^a-z0-9一-鿿]+", "", (s or "").lower())
+
+
+def update_feeds():
+    import feedparser
+    cfg = json.loads((ROOT / "pipeline" / "feeds.json").read_text("utf-8"))
+    old = load("feeds.json", {"items": []})
+    items = {i["id"]: i for i in old.get("items", [])}
+    seen_titles = {norm(i["title"]) for i in items.values()}
+    errors = []
+    sec_ua = os.environ.get("SEC_USER_AGENT") or "MarketDesk personal research dashboard (set SEC_USER_AGENT secret with your email)"
+    for f in cfg:
+        try:
+            headers = {"User-Agent": sec_ua} if "sec.gov" in f["url"] else UA
+            r = requests.get(f["url"], headers=headers, timeout=25)
+            r.raise_for_status()
+            parsed = feedparser.parse(r.content)
+            if parsed.bozo and not parsed.entries:
+                raise ValueError(f"unparseable feed: {parsed.bozo_exception}")
+            for e in parsed.entries[: f.get("max", 25)]:
+                title = (e.get("title") or "").strip()
+                if not title:
+                    continue
+                link = e.get("link") or ""
+                nid = hashlib.sha1((link or title).encode()).hexdigest()[:16]
+                if nid in items or norm(title) in seen_titles:
+                    continue
+                pub = e.get("published_parsed") or e.get("updated_parsed")
+                published = dt.datetime(*pub[:6], tzinfo=dt.timezone.utc).isoformat() if pub else None
+                summary = re.sub("<[^>]+>", " ", e.get("summary") or "")
+                summary = re.sub(r"\s+", " ", summary).strip()[:600]
+                items[nid] = {"id": nid, "source": f["name"], "tier": f.get("tier"), "category": f.get("category", "Official"),
+                              "title": title, "link": link, "published": published, "retrieved": NOW.isoformat(), "summary": summary}
+                seen_titles.add(norm(title))
+        except Exception as e:
+            errors.append({"source": f["name"], "url": f["url"], "error": str(e)[:200]})
+        time.sleep(0.3)
+    cutoff = (NOW - dt.timedelta(days=21)).isoformat()
+    keep = [i for i in items.values() if (i.get("published") or i["retrieved"]) >= cutoff]
+    keep.sort(key=lambda i: i.get("published") or i["retrieved"], reverse=True)
+    keep = keep[:500]
+    summarise(keep)
+    dump("feeds.json", {"generated": NOW.isoformat(), "items": keep, "errors": errors})
+    log(f"feeds: {len(keep)} items, {len(errors)} errors")
+
+
+def summarise(items):
+    key = os.environ.get("OPENAI_API_KEY")
+    if not key:
+        return
+    model = os.environ.get("OPENAI_MODEL", "gpt-4o-mini")
+    todo = [i for i in items if not i.get("summary_zh")][:40]
+    for i in todo:
+        try:
+            r = requests.post("https://api.openai.com/v1/chat/completions", timeout=60,
+                              headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+                              json={"model": model, "temperature": 0.2, "messages": [
+                                  {"role": "system", "content": "用简体中文写1-2句摘要（≤80字），保留英文金融术语，只根据给出的标题和原文摘要，不补充任何未给出的数字或事实；信息不足就只翻译标题。"},
+                                  {"role": "user", "content": f"来源：{i['source']}\n标题：{i['title']}\n原文摘要：{i.get('summary','')}"}]})
+            r.raise_for_status()
+            i["summary_zh"] = r.json()["choices"][0]["message"]["content"].strip()
+            i["summary_model"] = model
+        except Exception as e:
+            log("summary failed:", str(e)[:120])
+            break
+
+
+if __name__ == "__main__":
+    if not should_run():
+        sys.exit(0)
+    update_market()
+    update_feeds()

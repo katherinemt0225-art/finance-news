@@ -1,0 +1,7 @@
+[
+ {"name":"Amazon / AWS","country":"US","founded":"1994（AWS 2006）","status":"Public","ticker":"NASDAQ: AMZN","role":"Hyperscaler / Cloud Service Provider","models":"Nova、Ergo","chips":"Trainium 系列","competitors":"Microsoft Azure、Google Cloud、Oracle Cloud","latest":"re:Invent 发布 Ergo、Trainium3SR、Bedrock Gateway、Greenlight；AI Factories 支持 Claude On-prem"},
+ {"name":"NVIDIA","country":"US","founded":"未入库","status":"Public","ticker":"NASDAQ: NVDA","role":"Semiconductor（GPU）","models":"—","chips":"GPU","competitors":"Hyperscaler 自研芯片、AMD","latest":"延迟提交 10-Q，披露 Material Weaknesses；12月10日 CEO 闭门听证"},
+ {"name":"Oracle","country":"US","founded":"1977","status":"Public","ticker":"NYSE: ORCL","role":"Cloud Service Provider（OCI）","models":"—","chips":"—","competitors":"AWS、Azure、Google Cloud","latest":"12月14日财报：Revenue ~$21.33bn、EPS ~$1.89（第三方预期）"},
+ {"name":"CoreWeave","country":"US","founded":"未入库","status":"未入库","ticker":"未入库","role":"GPU Cloud / Data Centre Operator","models":"—","chips":"使用 Nvidia GPU","competitors":"未入库","latest":"2027年底前避免进一步无抵押融资；以 GPU 抵押融资，收益率约7%–7.5%"},
+ {"name":"Anthropic","country":"US","founded":"未入库","status":"Private","ticker":"—","role":"AI Model Developer","models":"Claude","chips":"—","competitors":"OpenAI、Google DeepMind 等","latest":"Claude 可通过 AWS AI Factories 部署到企业自有数据中心"}
+]
