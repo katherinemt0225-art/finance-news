@@ -87,7 +87,6 @@ const NAV = [
   {id:'home', en:'Home', zh:'每日重点', icon:'home'},
   {id:'regions', en:'Market Monitor', zh:'五大市场 US · UK · HK · CN · INTL', icon:'globe'},
   {id:'briefing', en:'Daily Briefing', zh:'每日简报', icon:'brief'},
-  {id:'news', en:'News Feed', zh:'新闻数据库', icon:'news', count:() => allEvents().length},
   {id:'markets', en:'Markets', zh:'行情与利率', icon:'markets'},
   {id:'indicators', en:'Economic Indicators', zh:'经济指标库', icon:'ind'},
   {id:'sectors', en:'Sector & Themes', zh:'行业与叙事', icon:'sector'},
@@ -98,6 +97,7 @@ const NAV = [
   {id:'ai', en:'AI & Tech Radar', zh:'技术与投资', icon:'ai'},
   {id:'sellside', en:'Sell-side Signals', zh:'机构观点', icon:'sell'},
   {id:'calendar', en:'Market Calendar', zh:'市场日历', icon:'cal'},
+  {id:'news', en:'News Feed', zh:'新闻数据库', icon:'news', count:() => allEvents().length},
   {h:'KNOWLEDGE'},
   {id:'book', en:'My Finance Book', zh:'我的金融词汇本', icon:'book', count:() => S.book.length},
   {id:'archive', en:'Archive & Search', zh:'搜索与回顾', icon:'archive'},
@@ -197,9 +197,10 @@ function blocks(e){
 function evCard(e, open){
   const saved = S.saved.includes(e.id);
   return `<article class="ncard" data-id="${esc(e.id)}">
-    <div class="top">${regionsOf(e).map(rgBadge).join('')} ${esc(srcLine(e) || '—')} · ${esc(e.date)}<span style="margin-left:auto">${verTag(e.verification)}</span></div>
+    <div class="top">${regionsOf(e).map(rgBadge).join('')}<span>${esc(e.date)}</span><span style="margin-left:auto">${verTag(e.verification)}</span></div>
     <h3><span>${esc(e.title)}</span><button class="bm ${saved ? 'on' : ''}" data-bm="${esc(e.id)}" title="收藏">${ic('bm', 20, saved ? 'fill="currentColor"' : '')}</button></h3>
     <div class="sum">${esc(e.summary || '')}</div>
+    <div class="src-line"><span>来源</span>${(e.sources || []).map(x => x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>` : `<b>${esc(x.name)}</b>`).join(' · ') || '—'}</div>
     <div class="ex ${open ? '' : 'hidden'}">${blocks(e)}</div>
     <div class="foot"><span class="tag">${esc(e.category)}</span>${sectorsOf(e).map(x => `<span class="small muted">${esc(secZh(x))}</span>`).join(' · ')}${(e.companies || []).slice(0, 3).map(c => `<span class="tag grey">${esc(c)}</span>`).join('')}
       <span style="margin-left:auto"></span><button class="btn sm" data-toggle>${open ? '收起' : '展开分析'}</button><button class="btn sm" data-askev="${esc(e.id)}">问 GPT</button></div>
@@ -405,10 +406,14 @@ PAGES.news = {crumb:'News Feed', render(){
   <div class="chips" style="margin-bottom:14px"><button class="chip ${S.feedTab === 'curated' ? 'on' : ''}" data-tab="curated">已分析事件 <span class="n">${ev.length}</span></button><button class="chip ${S.feedTab === 'raw' ? 'on' : ''}" data-tab="raw">官方原始更新（pipeline）<span class="n">${feeds.length}</span></button></div>
   <section class="card ${S.feedTab === 'raw' ? 'hidden' : ''}">
     <div class="bigsearch">${ic('search', 20)}<input id="fq" placeholder="试试 NVIDIA / RCF / CPI / AI capex / 零售"></div>
-    <div class="filters">${sel('fSource', 'Source', [...new Set(ev.flatMap(e => (e.sources || []).map(s => s.name)))].sort())}<div><label>Market</label><select class="inp" id="fGeo"><option value="">All markets</option>${REGIONS.map(r => `<option value="${r[0]}">${r[0]} · ${r[1]}</option>`).join('')}</select></div>${sel('fMarket', 'Market type', opts('market'))}${sel('fSector', 'Sector', SECTORS.map(x => x[0]))}
-      ${sel('fCompany', 'Company', opts('companies', 1))}${sel('fTheme', 'Theme', opts('themes', 1))}<div><label>From</label><input type="date" class="inp" id="fFrom"></div><div><label>To</label><input type="date" class="inp" id="fTo"></div></div>
-    <div style="display:flex;gap:10px;align-items:center;margin-top:16px;padding-top:14px;border-top:1px solid var(--line);flex-wrap:wrap"><div class="chips">${signals.map(s => `<button class="chip ${S.newsSignal === s ? 'on' : ''}" data-sig="${s}">${s === 'All' ? 'All signals' : s}</button>`).join('')}</div>
-      <select class="inp" id="fVer" style="width:auto;margin-left:auto"><option value="">全部核实状态</option>${Object.entries(VER).map(([k, v]) => `<option value="${k}">${v[1]}</option>`).join('')}</select><button class="btn ghost" id="fReset">Reset filters</button></div>
+    <div class="filters" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+      <div><label>From · 开始日期</label><input type="date" class="inp" id="fFrom"></div><div><label>To · 结束日期</label><input type="date" class="inp" id="fTo"></div>
+      <div><label>Market · 地域</label><select class="inp" id="fGeo"><option value="">All markets</option>${REGIONS.map(r => `<option value="${r[0]}">${r[0]} · ${r[1]}</option>`).join('')}</select></div>
+      <div><label>Topic · 主题</label><select class="inp" id="fTopic"><option value="">All topics</option>
+        <optgroup label="类别">${signals.slice(1).map(x => `<option value="c:${x}">${x}</option>`).join('')}</optgroup>
+        <optgroup label="行业">${SECTORS.map(x => `<option value="s:${x[0]}">${x[0]} · ${x[1]}</option>`).join('')}</optgroup>
+        <optgroup label="长期主题">${D.themes.map(t => `<option value="t:${t.id}">${esc(t.name)} · ${esc(t.zh)}</option>`).join('')}</optgroup></select></div></div>
+    <div style="display:flex;justify-content:flex-end;margin-top:12px"><button class="btn ghost" id="fReset">Reset filters</button></div>
   </section>
   <div style="display:flex;align-items:center;gap:10px;margin:22px 0 12px" class="${S.feedTab === 'raw' ? 'hidden' : ''}"><span class="muted" id="fCount"></span><span style="margin-left:auto"></span><label class="btn"><input type="checkbox" id="fSaved" style="margin:0"> Saved only</label><button class="btn" id="fExport">${ic('ext', 16)}Export loaded data</button></div>
   <div class="grid g2 ${S.feedTab === 'raw' ? 'hidden' : ''}" id="feed"></div>
@@ -416,18 +421,16 @@ PAGES.news = {crumb:'News Feed', render(){
 }, after(){
   $$('[data-tab]').forEach(c => c.onclick = () => { S.feedTab = c.dataset.tab; render(); });
   $$('[data-rr]').forEach(c => c.onclick = () => { S.rawRegion = c.dataset.rr || null; render(); });
-  $$('[data-sig]').forEach(c => c.onclick = () => { S.newsSignal = c.dataset.sig; $$('[data-sig]').forEach(x => x.classList.toggle('on', x === c)); draw(); });
-  const ids = ['fq', 'fSource', 'fGeo', 'fMarket', 'fSector', 'fCompany', 'fTheme', 'fFrom', 'fTo', 'fVer', 'fSaved'];
+  const ids = ['fq', 'fGeo', 'fTopic', 'fFrom', 'fTo', 'fSaved'];
   ids.forEach(i => { const el = document.getElementById(i); if(el) el.oninput = el.onchange = draw; });
-  $('#fReset').onclick = () => { ids.forEach(i => { const el = document.getElementById(i); if(el){ if(el.type === 'checkbox') el.checked = false; else el.value = ''; } }); S.newsSignal = 'All'; $$('[data-sig]').forEach(x => x.classList.toggle('on', x.dataset.sig === 'All')); draw(); };
+  $('#fReset').onclick = () => { ids.forEach(i => { const el = document.getElementById(i); if(el){ if(el.type === 'checkbox') el.checked = false; else el.value = ''; } }); draw(); };
   let list = [];
   function draw(){
     const v = i => (document.getElementById(i) || {}).value || '';
     const q = v('fq').toLowerCase();
-    list = allEvents().filter(e => (S.newsSignal === 'All' || e.category === S.newsSignal || e.market === S.newsSignal)
-      && (!v('fSource') || (e.sources || []).some(s => s.name === v('fSource'))) && (!v('fGeo') || regionsOf(e).includes(v('fGeo'))) && (!v('fMarket') || e.market === v('fMarket'))
-      && (!v('fSector') || sectorsOf(e).includes(v('fSector'))) && (!v('fCompany') || (e.companies || []).includes(v('fCompany'))) && (!v('fTheme') || (e.themes || []).includes(v('fTheme')))
-      && (!v('fFrom') || e.date >= v('fFrom')) && (!v('fTo') || e.date <= v('fTo')) && (!v('fVer') || e.verification === v('fVer'))
+    const tp = v('fTopic'), tk = tp.slice(0, 1), tv = tp.slice(2);
+    list = allEvents().filter(e => (!tp || (tk === 'c' ? (e.category === tv || e.market === tv) : tk === 's' ? sectorsOf(e).includes(tv) : (e.themes || []).includes(tv)))
+      && (!v('fGeo') || regionsOf(e).includes(v('fGeo'))) && (!v('fFrom') || e.date >= v('fFrom')) && (!v('fTo') || e.date <= v('fTo'))
       && (!$('#fSaved').checked || S.saved.includes(e.id))
       && (!q || JSON.stringify([e.title, e.summary, e.facts, e.interpretation, e.companies, e.sector, e.themes, e.indicators]).toLowerCase().includes(q)));
     $('#fCount').textContent = list.length + ' 个主事件';
@@ -444,7 +447,7 @@ function rawFeedHTML(feedsAll){
   const chips = `<div class="chips" style="margin-bottom:12px"><button class="chip ${!S.rawRegion ? 'on' : ''}" data-rr="">All</button>${REGIONS.map(r => `<button class="chip ${S.rawRegion === r[0] ? 'on' : ''}" data-rr="${r[0]}">${r[0]} · ${r[1]}<span class="n">${feedsAll.filter(f => (f.region || 'INTL') === r[0]).length}</span></button>`).join('')}</div>`;
   if(!feedsAll.length) return `<div class="empty">还没有 pipeline 抓取的官方原始更新。<br>部署到 GitHub 并启用 Actions 后，每天 09:30 / 15:30（London）会自动抓取 Fed、BoE、ECB、BLS、ONS、SEC、BIS 等官方 RSS，写入 <code>data/feeds.json</code>。</div>`;
   return chips + `<div class="muted small" style="margin-bottom:10px">${esc(D.feeds.generated ? '抓取于 ' + fmtLondon(D.feeds.generated) : '')} · 原始条目，尚未经过人工核实分析。${D.feeds.errors && D.feeds.errors.length ? ' · ' + D.feeds.errors.length + ' 个来源抓取失败（见来源状态）' : ''}</div>
-  <div class="grid g2">${feeds.slice(0, 120).map(f => `<article class="ncard"><div class="top">${rgBadge(f.region || 'INTL')} ${esc(f.source)} · ${esc((f.published || '').slice(0, 16).replace('T', ' '))}<span style="margin-left:auto">${verTag('raw')}</span></div>
+  <div class="grid g2">${feeds.slice(0, 120).map(f => `<article class="ncard"><div class="top">${rgBadge(f.region || 'INTL')} <b style="color:var(--ink)">${esc(f.source)}</b> · ${esc((f.published || '').slice(0, 16).replace('T', ' '))}<span style="margin-left:auto">${verTag('raw')}</span></div>
     <h3><span>${esc(f.title)}</span></h3>${f.summary_zh ? `<div class="sum">${esc(f.summary_zh)}</div><div class="tiny muted">AI 摘要（${esc(f.summary_model || 'GPT')}）· 与原文分开存储</div>` : (f.summary ? `<div class="sum">${esc(f.summary.slice(0, 260))}</div>` : '')}
     <div class="foot"><span class="tag grey">${esc(f.category || 'Official')}</span><span style="margin-left:auto"></span>${f.link ? `<a class="btn sm" href="${esc(f.link)}" target="_blank" rel="noopener">原文 ↗</a>` : ''}</div></article>`).join('')}</div>`;
 }
@@ -520,7 +523,7 @@ PAGES.sectors = {crumb:'Sector & Themes', render(){
   </section>`;
 }, after(){
   $$('[data-th]').forEach(c => c.onclick = () => { S.theme = S.theme === c.dataset.th ? null : c.dataset.th; render(); });
-  $$('[data-sec]').forEach(c => c.onclick = () => { location.hash = '#/news'; setTimeout(() => { const s = $('#fSector'); if(s){ s.value = c.dataset.sec; s.dispatchEvent(new Event('change')); } }, 60); });
+  $$('[data-sec]').forEach(c => c.onclick = () => { location.hash = '#/news'; setTimeout(() => { const s = $('#fTopic'); if(s){ s.value = 's:' + c.dataset.sec; s.dispatchEvent(new Event('change')); } }, 60); });
   bindCards();
 }};
 function themeHTML(t){

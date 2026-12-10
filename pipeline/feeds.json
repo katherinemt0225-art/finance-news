@@ -130,26 +130,10 @@
   "region": "INTL"
  },
  {
-  "name": "IMF news",
-  "url": "https://www.imf.org/en/News/rss?language=eng",
-  "tier": 1,
-  "category": "Policy",
-  "region": "INTL",
-  "max": 15
- },
- {
   "name": "Financial Stability Board",
   "url": "https://www.fsb.org/feed/",
   "tier": 1,
   "category": "Regulation",
-  "region": "INTL",
-  "max": 10
- },
- {
-  "name": "Bank of Canada",
-  "url": "https://www.bankofcanada.ca/content_type/press-releases/feed/",
-  "tier": 1,
-  "category": "Central bank",
   "region": "INTL",
   "max": 10
  },

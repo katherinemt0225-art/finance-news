@@ -233,6 +233,9 @@ def update_feeds():
     cfg = json.loads((ROOT / "pipeline" / "feeds.json").read_text("utf-8"))
     old = load("feeds.json", {"items": []})
     items = {i["id"]: i for i in old.get("items", [])}
+    region_by_feed = {c["name"]: c.get("region", "INTL") for c in cfg}
+    for i in items.values():  # backfill region on items stored before regions existed
+        i.setdefault("region", region_by_feed.get(i.get("feed") or i.get("source"), "INTL"))
     seen_titles = {norm(i["title"]) for i in items.values()}
     errors = []
     sec_ua = os.environ.get("SEC_USER_AGENT") or "MarketDesk personal research dashboard (set SEC_USER_AGENT secret with your email)"
