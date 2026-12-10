@@ -12768,11 +12768,11 @@
    "id": "FFR",
    "name": "Fed Funds Rate",
    "value": null,
-   "text": "3.75%–4.00%",
+   "text": "4.00%–4.25%",
    "unit": "%",
-   "asof": "2026-12-07",
-   "source": "Federal Reserve",
-   "note": "12月9日决议结果待入库",
+   "asof": "2026-12-09",
+   "source": "Federal Reserve · FOMC statement",
+   "note": "12月9日加息 25bps（此前 3.75%–4.00%），投票 12-0",
    "indicator": "fedfunds"
   },
   {

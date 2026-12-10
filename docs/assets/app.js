@@ -147,6 +147,8 @@ function chgOf(it){
   const p = (it.value / it.prev - 1) * 100;
   return {txt: (p >= 0 ? '+' : '') + p.toFixed(2) + '%', dir: p > 0 ? 'up' : p < 0 ? 'down' : 'flat', abs: (it.value - it.prev)};
 }
+const fmtPrev = it => it.prev == null ? '—' : fmtVal(Object.assign({}, it, {value: it.prev, approx: false}));
+const fmtAsof = a => a ? (String(a).includes('T') ? fmtLondon(a) : String(a)) : '—';
 const chgPill = c => c ? `<span class="pill ${c.dir}">${c.dir === 'up' ? '▲' : c.dir === 'down' ? '▼' : '■'} ${c.txt}</span>` : '';
 
 /* ---------- shared event card ---------- */
@@ -192,7 +194,7 @@ PAGES.home = {crumb:'Home', render(){
   const ev = allEvents();
   const recent = ev.filter(e => daysBetween(e.date, S.asOf) <= 9);
   const top5 = recent.slice().sort((a, b) => b.importance - a.importance || b.date.localeCompare(a.date)).slice(0, 5);
-  const strip = (D.market.items || []).filter(i => ['SPX','IXIC','FTSE','US10Y','US2Y','BRENT','GOLD','GBPUSD'].includes(i.id));
+  const strip = (D.market.items || []).filter(i => ['SPX','IXIC','FTSE','US10Y','GBPUSD','BRENT','GOLD','US2Y'].includes(i.id));
   const stripShow = strip.filter(i => i.value != null || i.text).slice(0, 6);
   const missedSince = S.prevVisit ? ev.filter(e => (e.published || e.date) > S.prevVisit.slice(0, 10)) : [];
   const releases = D.indicators.filter(i => i.latest && i.latest.released && i.latest.actual && !/未获取/.test(i.latest.actual)).sort((a, b) => b.latest.released.localeCompare(a.latest.released)).slice(0, 6);
@@ -200,7 +202,7 @@ PAGES.home = {crumb:'Home', render(){
   return pageHead('What matters now.', '每日重点、市场逻辑与下一步。让新闻成为你的研究线索。') + `
   <div class="mstrip">${stripShow.map(i => { const c = chgOf(i); return `<div class="m" data-go="markets"><div class="mn">${esc(i.name)}<i>${esc(i.id)}</i></div>
       <div class="mv ${i.value == null ? 'na' : ''}">${fmtVal(i)} ${chgPill(c)}</div>
-      <div class="ms">${esc(i.source || '')} · ${esc(i.asof || '')}${i.prev != null ? `<br>比较值 ${i.prev.toLocaleString('en-GB')}（${esc(i.prev_asof || '')}）→ ${i.value.toLocaleString('en-GB')}（${esc(i.asof)}）` : ''}${i.note ? '<br>' + esc(i.note) : ''}</div></div>`; }).join('')}
+      <div class="ms">${esc((i.source || '').split(' · ')[0])} · ${esc(fmtAsof(i.asof))}${i.prev != null ? `<br>比较值 ${fmtPrev(i)}（${esc(i.prev_asof || '')}）` : ''}${i.note ? '<br>' + esc(i.note) : ''}</div></div>`; }).join('')}
     <a class="all" href="#/markets">${ic('arrow', 22)}<br>All markets</a></div>
 
   <div class="split" style="margin-top:22px">
@@ -383,8 +385,8 @@ PAGES.markets = {crumb:'Markets', render(){
     <span class="muted small" style="margin-left:auto">状态：<span class="dot ${D.market.status === 'live' ? '' : 'amber'}"></span> ${esc(D.market.generator || '')}</span></div>
   ${groups.map(g => `<section class="card"><div class="card-h"><h2>${esc(g)}</h2></div><div class="tbl-wrap"><table class="t"><tr><th>Indicator</th><th class="n">Latest</th><th class="n">Previous</th><th class="n">Change</th><th>History</th><th>As-of</th><th>Source</th><th>Status</th></tr>
     ${items.filter(i => i.group === g).map(i => { const c = chgOf(i); const st = i.value == null && !i.text ? ['grey', '未获取'] : (i.asof && daysBetween(String(i.asof).slice(0, 10), londonDate()) > 1 ? ['amber', 'Stale'] : ['', 'Fresh']);
-      return `<tr><td><b>${i.indicator ? `<span class="ind" data-ind="${i.indicator}">${esc(i.name)}</span>` : esc(i.name)}</b><div class="tiny muted">${esc(i.symbol || '')}</div></td><td class="n">${fmtVal(i)}</td><td class="n">${i.prev != null ? i.prev.toLocaleString('en-GB') : '—'}</td><td class="n">${c ? `<span class="${c.dir}">${c.txt}</span>` : '—'}</td>
-        <td>${spark(i.history)}</td><td class="small">${esc(i.asof || '—')}${i.prev_asof ? `<div class="tiny muted">vs ${esc(i.prev_asof)}</div>` : ''}</td><td class="small">${esc(i.source || '')}${i.session ? `<div class="tiny muted">${esc(i.session)}</div>` : ''}${i.note ? `<div class="tiny muted">${esc(i.note)}</div>` : ''}</td><td><span class="ver"><span class="dot ${st[0]}"></span>${st[1]}</span></td></tr>`; }).join('')}
+      return `<tr><td><b>${i.indicator ? `<span class="ind" data-ind="${i.indicator}">${esc(i.name)}</span>` : esc(i.name)}</b><div class="tiny muted">${esc(i.symbol || '')}</div></td><td class="n">${fmtVal(i)}</td><td class="n">${fmtPrev(i)}</td><td class="n">${c ? `<span class="${c.dir}">${c.txt}</span>` : '—'}</td>
+        <td>${spark(i.history)}</td><td class="small">${esc(fmtAsof(i.asof))}${i.prev_asof ? `<div class="tiny muted">vs ${esc(i.prev_asof)}</div>` : ''}</td><td class="small">${esc(i.source || '')}${i.session ? `<div class="tiny muted">${esc(i.session)}</div>` : ''}${i.note ? `<div class="tiny muted">${esc(i.note)}</div>` : ''}</td><td><span class="ver"><span class="dot ${st[0]}"></span>${st[1]}</span></td></tr>`; }).join('')}
   </table></div></section>`).join('')}
   <div class="grid g2" style="margin-top:18px">
     <div class="card"><h2>Policy Rate ≠ Bond Yield</h2><p>央行政策利率由央行决定；Bond Yield 由市场交易形成。所以 Fed Funds 3.75%–4.00% 时，US 10Y 接近 5% 并不矛盾：长期债券还包含未来利率预期、通胀风险和 <b>Term Premium（期限溢价）</b>。</p></div>

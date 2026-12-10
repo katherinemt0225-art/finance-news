@@ -231,10 +231,11 @@ def update_feeds():
     sec_ua = os.environ.get("SEC_USER_AGENT") or "MarketDesk personal research dashboard (set SEC_USER_AGENT secret with your email)"
     for f in cfg:
         try:
-            headers = {"User-Agent": sec_ua} if "sec.gov" in f["url"] else UA
+            headers = {"User-Agent": sec_ua, "Accept": "application/rss+xml, application/xml;q=0.9, */*;q=0.8"} if any(d in f["url"] for d in ("sec.gov", "bls.gov")) else UA
             r = requests.get(f["url"], headers=headers, timeout=25)
             r.raise_for_status()
-            parsed = feedparser.parse(r.content)
+            body = re.sub(rb"[\x00-\x08\x0b\x0c\x0e-\x1f]", b"", r.content)  # strip control chars some feeds (e.g. 36氪) contain
+            parsed = feedparser.parse(body)
             if parsed.bozo and not parsed.entries:
                 raise ValueError(f"unparseable feed: {parsed.bozo_exception}")
             for e in parsed.entries[: f.get("max", 25)]:
