@@ -421,3 +421,38 @@ table.t th.n{text-align:right}
 .spark{display:block}
 .modal.wide{width:min(980px,96vw);max-height:88vh;overflow:auto}
 .mstrip .m{cursor:pointer}
+
+/* ---------- minimal pass: monochrome, airy, fewer borders ---------- */
+:root{ --bg:#f7f7f8; --line:#ececef; --line2:#f2f2f4; --r:14px; --shadow:none; }
+[data-theme=dark]{ --bg:#0a0a0c; --panel:#111113; --panel2:#17171a; --line:#232326; --line2:#1b1b1e; }
+#view{padding:32px 40px 120px}
+.card,.ncard,.stat,.icard,.tc,.mstrip{border-color:var(--line);box-shadow:none}
+.card{padding:22px 24px}
+.btn{border-radius:999px;padding:7px 16px}
+.btn.pri{background:#0f172a;border-color:#0f172a}
+.btn.pri:hover{background:#1d3a6e;border-color:#1d3a6e}
+[data-theme=dark] .btn.pri{background:#e6eaf2;border-color:#e6eaf2;color:#0a0a0c}
+.chip{border-radius:999px;padding:4px 13px}
+.chip.on{background:#0f172a;border-color:#0f172a;color:#fff}
+[data-theme=dark] .chip.on{background:#e6eaf2;border-color:#e6eaf2;color:#0a0a0c}
+.tag{background:transparent;border:1px solid var(--line);color:var(--ink2);font-weight:500;border-radius:999px;padding:1px 9px}
+.tag.blue,.tag.grey{background:transparent;color:var(--muted)}
+.tag.warn{background:transparent;border-color:#ecdcb8;color:var(--warn)}
+.tag.red{background:transparent;border-color:#f0c9c5;color:var(--down)}
+.hero{border-left-width:1px;border-left-color:var(--line);background:transparent;padding:4px 0 18px;border:0;border-bottom:1px solid var(--line);border-radius:0}
+.hero .ey{color:var(--muted)}
+.status{border-bottom:0;margin:14px 0 26px}
+.mstrip .m{border-right-color:var(--line2)}
+.blk{background:transparent;border-left-width:2px;padding:6px 0 6px 14px;border-radius:0}
+.expand{background:transparent;padding:4px 0 0}
+.story{padding:20px 0}
+.story .rk{font-weight:200;color:#b8bec9}
+.ht{background:var(--panel)!important;border-color:var(--line)!important}
+.ht.l2 .hv{color:#5b6b86} .ht.l3 .hv{color:#2f4a78} .ht.l4 .hv{color:#0f172a}
+.ht.l4{border-color:#0f172a!important}
+[data-theme=dark] .ht.l4{border-color:#e6eaf2!important} [data-theme=dark] .ht.l4 .hv{color:#fff}
+.regime{background:#0f172a}
+.side{border-right:0}
+.nav a.on{background:#151b28}
+.search{border-radius:999px;background:var(--panel2);border-color:transparent}
+.datein{border-radius:999px;padding:6px 14px}
