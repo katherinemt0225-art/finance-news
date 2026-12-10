@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T13:47:35.808861+00:00",
+ "generated": "2026-12-10T15:51:23.328213+00:00",
  "generator": "pipeline · Yahoo Finance (delayed) + U.S. Treasury · 50 series ok, 0 errors",
  "status": "live",
  "items": [
@@ -8,11 +8,11 @@
    "id": "SPX",
    "name": "S&P 500",
    "symbol": "^GSPC",
-   "value": 7258.07,
-   "prev": 7257.080078,
+   "value": 7161.88,
+   "prev": 7258.069824,
    "unit": "pts",
-   "asof": "2026-12-09T21:52:42+00:00",
-   "prev_asof": "2026-12-08",
+   "asof": "2026-12-10T15:51:22+00:00",
+   "prev_asof": "2026-12-09",
    "session": "Latest available (may be delayed or intraday)",
    "source": "Yahoo Finance chart API · delayed",
    "indicator": null,
@@ -1832,6 +1832,10 @@
     [
      "2026-12-09",
      7258.069824
+    ],
+    [
+     "2026-12-10",
+     7161.879883
     ]
    ],
    "region": "US"
@@ -1841,11 +1845,11 @@
    "id": "IXIC",
    "name": "Nasdaq Composite",
    "symbol": "^IXIC",
-   "value": 24063.383,
-   "prev": 24026.109375,
+   "value": 23788.623,
+   "prev": 24063.380859,
    "unit": "pts",
-   "asof": "2026-12-09T22:15:59+00:00",
-   "prev_asof": "2026-12-08",
+   "asof": "2026-12-10T15:51:23+00:00",
+   "prev_asof": "2026-12-09",
    "session": "Latest available (may be delayed or intraday)",
    "source": "Yahoo Finance chart API · delayed",
    "indicator": null,
@@ -3665,6 +3669,10 @@
     [
      "2026-12-09",
      24063.380859
+    ],
+    [
+     "2026-12-10",
+     23788.623047
     ]
    ],
    "region": "US"
@@ -3674,11 +3682,11 @@
    "id": "DJI",
    "name": "Dow Jones",
    "symbol": "^DJI",
-   "value": 50735.17,
-   "prev": 50738.800781,
+   "value": 49814.54,
+   "prev": 50735.171875,
    "unit": "pts",
-   "asof": "2026-12-09T21:52:59+00:00",
-   "prev_asof": "2026-12-08",
+   "asof": "2026-12-10T15:51:23+00:00",
+   "prev_asof": "2026-12-09",
    "session": "Latest available (may be delayed or intraday)",
    "source": "Yahoo Finance chart API · delayed",
    "indicator": null,
@@ -5498,6 +5506,10 @@
     [
      "2026-12-09",
      50735.171875
+    ],
+    [
+     "2026-12-10",
+     49814.539062
     ]
    ],
    "region": "US"
@@ -5507,12 +5519,12 @@
    "id": "FTSE",
    "name": "FTSE 100",
    "symbol": "^FTSE",
-   "value": 10954.35,
+   "value": 10901.21,
    "unit": "pts",
    "source": "Yahoo Finance chart API · delayed",
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
-   "asof": "2026-12-10T13:32:36+00:00",
+   "asof": "2026-12-10T15:36:24+00:00",
    "prev": 10978.200195,
    "prev_asof": "2026-12-09",
    "history": [
@@ -7346,7 +7358,7 @@
     ],
     [
      "2026-12-10",
-     10954.349609
+     10901.209961
     ]
    ],
    "region": "UK"
@@ -7356,12 +7368,12 @@
    "id": "STOXX",
    "name": "STOXX Europe 600",
    "symbol": "^STOXX",
-   "value": 652.6,
+   "value": 649.77,
    "unit": "pts",
    "source": "Yahoo Finance chart API · delayed",
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
-   "asof": "2026-12-10T13:32:30+00:00",
+   "asof": "2026-12-10T15:36:00+00:00",
    "prev": 656.02002,
    "prev_asof": "2026-12-09",
    "history": [
@@ -9183,7 +9195,7 @@
     ],
     [
      "2026-12-10",
-     652.599976
+     649.77002
     ]
    ],
    "region": "INTL"
@@ -10961,10 +10973,6 @@
     [
      "2026-12-09",
      59354.988281
-    ],
-    [
-     "2026-12-10",
-     59814.039062
     ]
    ],
    "region": "INTL"
@@ -12780,8 +12788,8 @@
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
    "region": "UK",
-   "value": 24509.62,
-   "asof": "2026-12-10T13:32:38+00:00",
+   "value": 24355.12,
+   "asof": "2026-12-10T15:36:24+00:00",
    "prev": 24548.0,
    "prev_asof": "2026-12-09",
    "history": [
@@ -14615,7 +14623,7 @@
     ],
     [
      "2026-12-10",
-     24509.619141
+     24355.119141
     ]
    ]
   },
@@ -24114,9 +24122,9 @@
    "id": "GBPUSD",
    "name": "GBP/USD",
    "symbol": "GBPUSD=X",
-   "value": 1.3008,
+   "value": 1.2939,
    "unit": "",
-   "asof": "2026-12-10T13:47:11+00:00",
+   "asof": "2026-12-10T15:51:10+00:00",
    "source": "Yahoo Finance chart API · delayed",
    "indicator": "gbpusd",
    "session": "Latest available (may be delayed or intraday)",
@@ -26005,7 +26013,7 @@
     ],
     [
      "2026-12-10",
-     1.300813
+     1.293862
     ]
    ],
    "region": "UK"
@@ -26015,12 +26023,12 @@
    "id": "EURUSD",
    "name": "EUR/USD",
    "symbol": "EURUSD=X",
-   "value": 1.085,
+   "value": 1.079,
    "source": "Yahoo Finance chart API · delayed",
    "unit": "",
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
-   "asof": "2026-12-10T13:47:11+00:00",
+   "asof": "2026-12-10T15:51:10+00:00",
    "prev": 1.086602,
    "prev_asof": "2026-12-09",
    "history": [
@@ -27906,7 +27914,7 @@
     ],
     [
      "2026-12-10",
-     1.084952
+     1.078981
     ]
    ],
    "region": "INTL"
@@ -27916,12 +27924,12 @@
    "id": "USDJPY",
    "name": "USD/JPY",
    "symbol": "JPY=X",
-   "value": 161.189,
+   "value": 161.676,
    "source": "Yahoo Finance chart API · delayed",
    "unit": "",
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
-   "asof": "2026-12-10T13:47:47+00:00",
+   "asof": "2026-12-10T15:51:30+00:00",
    "prev": 160.733994,
    "prev_asof": "2026-12-09",
    "history": [
@@ -29807,7 +29815,7 @@
     ],
     [
      "2026-12-10",
-     161.188995
+     161.675995
     ]
    ],
    "region": "INTL"
@@ -29817,12 +29825,12 @@
    "id": "USDCNY",
    "name": "USD/CNY",
    "symbol": "CNY=X",
-   "value": 6.6639,
+   "value": 6.6671,
    "source": "Yahoo Finance chart API · delayed",
    "unit": "",
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
-   "asof": "2026-12-10T13:44:21+00:00",
+   "asof": "2026-12-10T15:48:47+00:00",
    "prev": 6.6743,
    "prev_asof": "2026-12-09",
    "history": [
@@ -31708,7 +31716,7 @@
     ],
     [
      "2026-12-10",
-     6.6639
+     6.6671
     ]
    ],
    "region": "CN"
@@ -31718,12 +31726,12 @@
    "id": "DXY",
    "name": "US Dollar Index",
    "symbol": "DX-Y.NYB",
-   "value": 104.979,
+   "value": 105.392,
    "source": "Yahoo Finance chart API · delayed",
    "indicator": "dxy",
    "unit": "pts",
    "session": "Latest available (may be delayed or intraday)",
-   "asof": "2026-12-10T13:37:46+00:00",
+   "asof": "2026-12-10T15:41:30+00:00",
    "prev": 104.650002,
    "prev_asof": "2026-12-09",
    "history": [
@@ -33549,7 +33557,7 @@
     ],
     [
      "2026-12-10",
-     104.978996
+     105.391998
     ]
    ],
    "region": "US"
@@ -33564,8 +33572,8 @@
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
    "region": "UK",
-   "value": 0.8339,
-   "asof": "2026-12-10T13:47:43+00:00",
+   "value": 0.8336,
+   "asof": "2026-12-10T15:51:29+00:00",
    "prev": 0.83474,
    "prev_asof": "2026-12-09",
    "history": [
@@ -35451,7 +35459,7 @@
     ],
     [
      "2026-12-10",
-     0.83386
+     0.83365
     ]
    ]
   },
@@ -35465,8 +35473,8 @@
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
    "region": "HK",
-   "value": 7.8322,
-   "asof": "2026-12-10T13:47:43+00:00",
+   "value": 7.8336,
+   "asof": "2026-12-10T15:51:28+00:00",
    "prev": 7.83107,
    "prev_asof": "2026-12-09",
    "history": [
@@ -37352,7 +37360,7 @@
     ],
     [
      "2026-12-10",
-     7.83216
+     7.83362
     ]
    ]
   },
@@ -37366,14 +37374,14 @@
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
    "region": "CN",
-   "value": 6.6761,
-   "asof": "2026-12-10T13:47:45+00:00",
+   "value": 6.6796,
+   "asof": "2026-12-10T15:51:30+00:00",
    "prev": null,
    "prev_asof": null,
    "history": [
     [
      "2026-12-10",
-     6.67606
+     6.67962
     ]
    ]
   },
@@ -37382,10 +37390,10 @@
    "id": "BRENT",
    "name": "Brent Crude",
    "symbol": "BZ=F",
-   "value": 90.49,
+   "value": 89.64,
    "prev": 89.699997,
    "unit": "USD/bbl",
-   "asof": "2026-12-10T13:37:46+00:00",
+   "asof": "2026-12-10T15:41:31+00:00",
    "prev_asof": "2026-12-09",
    "session": "Latest available (may be delayed or intraday)",
    "source": "Yahoo Finance chart API · delayed",
@@ -39213,7 +39221,7 @@
     ],
     [
      "2026-12-10",
-     90.489998
+     89.639999
     ]
    ],
    "region": "INTL"
@@ -39223,10 +39231,10 @@
    "id": "WTI",
    "name": "WTI Crude",
    "symbol": "CL=F",
-   "value": 82.83,
+   "value": 81.76,
    "prev": 82.010002,
    "unit": "USD/bbl",
-   "asof": "2026-12-10T13:37:47+00:00",
+   "asof": "2026-12-10T15:41:31+00:00",
    "prev_asof": "2026-12-09",
    "session": "Latest available (may be delayed or intraday)",
    "source": "Yahoo Finance chart API · delayed",
@@ -41054,7 +41062,7 @@
     ],
     [
      "2026-12-10",
-     82.830002
+     81.760002
     ]
    ],
    "region": "US"
@@ -41064,12 +41072,12 @@
    "id": "GOLD",
    "name": "Gold",
    "symbol": "GC=F",
-   "value": 3803.4,
+   "value": 3768.2,
    "source": "Yahoo Finance chart API · delayed",
    "unit": "USD/oz",
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
-   "asof": "2026-12-10T13:37:48+00:00",
+   "asof": "2026-12-10T15:41:32+00:00",
    "prev": 3801.800049,
    "prev_asof": "2026-12-09",
    "history": [
@@ -42895,7 +42903,7 @@
     ],
     [
      "2026-12-10",
-     3803.399902
+     3768.199951
     ]
    ],
    "region": "INTL"
@@ -42905,12 +42913,12 @@
    "id": "COPPER",
    "name": "Copper",
    "symbol": "HG=F",
-   "value": 5.626,
+   "value": 5.5665,
    "source": "Yahoo Finance chart API · delayed",
    "unit": "USD/lb",
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
-   "asof": "2026-12-10T13:37:47+00:00",
+   "asof": "2026-12-10T15:41:32+00:00",
    "prev": 5.5785,
    "prev_asof": "2026-12-09",
    "history": [
@@ -44736,7 +44744,7 @@
     ],
     [
      "2026-12-10",
-     5.626
+     5.5665
     ]
    ],
    "region": "INTL"
@@ -44764,12 +44772,12 @@
    "id": "VIX",
    "name": "VIX",
    "symbol": "^VIX",
-   "value": 21.63,
+   "value": 23.17,
    "source": "Yahoo Finance chart API · delayed",
    "indicator": "vix",
    "unit": "pts",
    "session": "Latest available (may be delayed or intraday)",
-   "asof": "2026-12-10T13:32:46+00:00",
+   "asof": "2026-12-10T15:36:31+00:00",
    "prev": 20.73,
    "prev_asof": "2026-12-09",
    "history": [
@@ -46603,7 +46611,7 @@
     ],
     [
      "2026-12-10",
-     21.629999
+     23.17
     ]
    ],
    "region": "US"
@@ -46618,8 +46626,8 @@
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
    "region": "UK",
-   "value": 588.2,
-   "asof": "2026-12-10T13:32:37+00:00",
+   "value": 587.2,
+   "asof": "2026-12-10T15:36:15+00:00",
    "prev": 595.0,
    "prev_asof": "2026-12-09",
    "history": [
@@ -48453,7 +48461,7 @@
     ],
     [
      "2026-12-10",
-     588.200012
+     587.200012
     ]
    ]
   },
@@ -48467,8 +48475,8 @@
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
    "region": "UK",
-   "value": 93.839,
-   "asof": "2026-12-10T13:32:51+00:00",
+   "value": 93.363,
+   "asof": "2026-12-10T15:36:34+00:00",
    "prev": 95.18,
    "prev_asof": "2026-12-09",
    "history": [
@@ -50302,7 +50310,7 @@
     ],
     [
      "2026-12-10",
-     93.838997
+     93.362999
     ]
    ]
   },
@@ -50316,8 +50324,8 @@
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
    "region": "UK",
-   "value": 411.8,
-   "asof": "2026-12-10T13:32:51+00:00",
+   "value": 412.0,
+   "asof": "2026-12-10T15:36:35+00:00",
    "prev": 417.600006,
    "prev_asof": "2026-12-09",
    "history": [
@@ -52151,7 +52159,7 @@
     ],
     [
      "2026-12-10",
-     411.799988
+     412.0
     ]
    ]
   },
@@ -52165,8 +52173,8 @@
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
    "region": "UK",
-   "value": 1248.0,
-   "asof": "2026-12-10T13:32:43+00:00",
+   "value": 1245.0,
+   "asof": "2026-12-10T15:36:31+00:00",
    "prev": 1253.400024,
    "prev_asof": "2026-12-09",
    "history": [
@@ -53996,7 +54004,7 @@
     ],
     [
      "2026-12-10",
-     1248.0
+     1245.0
     ]
    ]
   },
@@ -54010,8 +54018,8 @@
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
    "region": "UK",
-   "value": 1959.0,
-   "asof": "2026-12-10T13:32:34+00:00",
+   "value": 1957.0,
+   "asof": "2026-12-10T15:36:03+00:00",
    "prev": 1962.5,
    "prev_asof": "2026-12-09",
    "history": [
@@ -55845,7 +55853,7 @@
     ],
     [
      "2026-12-10",
-     1959.0
+     1957.0
     ]
    ]
   },
@@ -55859,10 +55867,10 @@
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
    "region": "US",
-   "value": 312.69,
-   "asof": "2026-12-09T21:00:02+00:00",
-   "prev": 311.529999,
-   "prev_asof": "2026-12-08",
+   "value": 308.47,
+   "asof": "2026-12-10T15:51:33+00:00",
+   "prev": 312.690002,
+   "prev_asof": "2026-12-09",
    "history": [
     [
      "2021-12-10",
@@ -57679,6 +57687,10 @@
     [
      "2026-12-09",
      312.690002
+    ],
+    [
+     "2026-12-10",
+     308.470001
     ]
    ]
   },
@@ -57692,10 +57704,10 @@
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
    "region": "US",
-   "value": 816.21,
-   "asof": "2026-12-09T21:00:02+00:00",
-   "prev": 806.22998,
-   "prev_asof": "2026-12-08",
+   "value": 804.805,
+   "asof": "2026-12-10T15:51:35+00:00",
+   "prev": 816.210022,
+   "prev_asof": "2026-12-09",
    "history": [
     [
      "2021-12-10",
@@ -59512,6 +59524,10 @@
     [
      "2026-12-09",
      816.210022
+    ],
+    [
+     "2026-12-10",
+     804.804993
     ]
    ]
   },
@@ -59525,10 +59541,10 @@
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
    "region": "US",
-   "value": 168.44,
-   "asof": "2026-12-09T21:03:09+00:00",
-   "prev": 168.5,
-   "prev_asof": "2026-12-08",
+   "value": 165.435,
+   "asof": "2026-12-10T15:51:37+00:00",
+   "prev": 168.440002,
+   "prev_asof": "2026-12-09",
    "history": [
     [
      "2021-12-10",
@@ -61345,6 +61361,10 @@
     [
      "2026-12-09",
      168.440002
+    ],
+    [
+     "2026-12-10",
+     165.434998
     ]
    ]
   },
@@ -61358,10 +61378,10 @@
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
    "region": "US",
-   "value": 112.55,
-   "asof": "2026-12-09T21:01:55+00:00",
-   "prev": 113.360001,
-   "prev_asof": "2026-12-08",
+   "value": 111.3,
+   "asof": "2026-12-10T15:51:35+00:00",
+   "prev": 112.550003,
+   "prev_asof": "2026-12-09",
    "history": [
     [
      "2021-12-10",
@@ -63178,6 +63198,10 @@
     [
      "2026-12-09",
      112.550003
+    ],
+    [
+     "2026-12-10",
+     111.300003
     ]
    ]
   },
@@ -63191,10 +63215,10 @@
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
    "region": "US",
-   "value": 46.44,
-   "asof": "2026-12-09T21:00:02+00:00",
-   "prev": 46.540001,
-   "prev_asof": "2026-12-08",
+   "value": 46.06,
+   "asof": "2026-12-10T15:51:38+00:00",
+   "prev": 46.439999,
+   "prev_asof": "2026-12-09",
    "history": [
     [
      "2021-12-10",
@@ -65011,6 +65035,10 @@
     [
      "2026-12-09",
      46.439999
+    ],
+    [
+     "2026-12-10",
+     46.0602
     ]
    ]
   },
@@ -72228,8 +72256,8 @@
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
    "region": "INTL",
-   "value": 30.495,
-   "asof": "2026-12-10T13:33:00+00:00",
+   "value": 30.385,
+   "asof": "2026-12-10T15:35:44+00:00",
    "prev": 30.82,
    "prev_asof": "2026-12-09",
    "history": [
@@ -74075,7 +74103,7 @@
     ],
     [
      "2026-12-10",
-     30.495001
+     30.385
     ]
    ]
   },
@@ -74089,8 +74117,8 @@
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
    "region": "INTL",
-   "value": 37.81,
-   "asof": "2026-12-10T13:33:00+00:00",
+   "value": 37.74,
+   "asof": "2026-12-10T15:36:41+00:00",
    "prev": 38.139999,
    "prev_asof": "2026-12-09",
    "history": [
@@ -75912,7 +75940,7 @@
     ],
     [
      "2026-12-10",
-     37.810001
+     37.740002
     ]
    ]
   },
@@ -75926,8 +75954,8 @@
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
    "region": "INTL",
-   "value": 93.83,
-   "asof": "2026-12-10T13:33:01+00:00",
+   "value": 93.55,
+   "asof": "2026-12-10T15:36:40+00:00",
    "prev": 94.790001,
    "prev_asof": "2026-12-09",
    "history": [
@@ -77785,7 +77813,7 @@
     ],
     [
      "2026-12-10",
-     93.830002
+     93.550003
     ]
    ]
   },
@@ -77799,10 +77827,10 @@
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
    "region": "US",
-   "value": 1139.51,
-   "asof": "2026-12-09T21:00:02+00:00",
-   "prev": 1135.079956,
-   "prev_asof": "2026-12-08",
+   "value": 1123.785,
+   "asof": "2026-12-10T15:51:35+00:00",
+   "prev": 1139.51001,
+   "prev_asof": "2026-12-09",
    "history": [
     [
      "2021-12-10",
@@ -79619,6 +79647,10 @@
     [
      "2026-12-09",
      1139.51001
+    ],
+    [
+     "2026-12-10",
+     1123.785034
     ]
    ]
   },
@@ -79632,10 +79664,10 @@
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
    "region": "US",
-   "value": 118.93,
-   "asof": "2026-12-09T21:00:15+00:00",
-   "prev": 120.230003,
-   "prev_asof": "2026-12-08",
+   "value": 114.387,
+   "asof": "2026-12-10T15:51:37+00:00",
+   "prev": 118.93,
+   "prev_asof": "2026-12-09",
    "history": [
     [
      "2021-12-10",
@@ -81452,6 +81484,10 @@
     [
      "2026-12-09",
      118.93
+    ],
+    [
+     "2026-12-10",
+     114.387299
     ]
    ]
   },
@@ -81465,10 +81501,10 @@
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
    "region": "US",
-   "value": 92.89,
-   "asof": "2026-12-09T21:00:02+00:00",
-   "prev": 93.139999,
-   "prev_asof": "2026-12-08",
+   "value": 90.42,
+   "asof": "2026-12-10T15:51:35+00:00",
+   "prev": 92.889999,
+   "prev_asof": "2026-12-09",
    "history": [
     [
      "2021-12-10",
@@ -83285,6 +83321,10 @@
     [
      "2026-12-09",
      92.889999
+    ],
+    [
+     "2026-12-10",
+     90.419998
     ]
    ]
   },
@@ -83298,10 +83338,10 @@
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
    "region": "US",
-   "value": 119.11,
-   "asof": "2026-12-09T21:00:03+00:00",
-   "prev": 118.290001,
-   "prev_asof": "2026-12-08",
+   "value": 116.425,
+   "asof": "2026-12-10T15:51:24+00:00",
+   "prev": 119.110001,
+   "prev_asof": "2026-12-09",
    "history": [
     [
      "2021-12-10",
@@ -85118,6 +85158,10 @@
     [
      "2026-12-09",
      119.110001
+    ],
+    [
+     "2026-12-10",
+     116.425003
     ]
    ]
   },
@@ -85131,10 +85175,10 @@
    "session": "Latest available (may be delayed or intraday)",
    "indicator": null,
    "region": "US",
-   "value": 134.47,
-   "asof": "2026-12-09T21:00:02+00:00",
-   "prev": 133.009995,
-   "prev_asof": "2026-12-08",
+   "value": 132.0,
+   "asof": "2026-12-10T15:50:57+00:00",
+   "prev": 134.470001,
+   "prev_asof": "2026-12-09",
    "history": [
     [
      "2021-12-10",
@@ -86951,6 +86995,10 @@
     [
      "2026-12-09",
      134.470001
+    ],
+    [
+     "2026-12-10",
+     132.0
     ]
    ]
   },
