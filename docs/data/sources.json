@@ -1,64 +1,547 @@
 [
- {"tier":1,"tierName":"Primary & Official","items":[
-  {"name":"Federal Reserve","use":"FOMC、利率","access":"RSS","status":"connector"},
-  {"name":"Bank of England","use":"Bank Rate、MPC、SONIA","access":"RSS","status":"connector"},
-  {"name":"European Central Bank","use":"货币政策","access":"RSS","status":"connector"},
-  {"name":"BLS","use":"CPI、PPI、NFP、JOLTS","access":"RSS","status":"connector"},
-  {"name":"BEA","use":"GDP、PCE","access":"RSS","status":"connector"},
-  {"name":"ONS","use":"英国经济数据","access":"RSS / API","status":"connector"},
-  {"name":"Eurostat","use":"欧元区数据","access":"RSS","status":"connector"},
-  {"name":"SEC EDGAR","use":"财报与监管披露","access":"RSS","status":"connector"},
-  {"name":"BIS","use":"金融稳定","access":"RSS","status":"connector"},
-  {"name":"UK Parliament / Hansard","use":"PMQs","access":"Manual","status":"manual"},
-  {"name":"HM Treasury / OBR / FCA / PRA","use":"财政与监管","access":"GOV.UK Atom","status":"connector"},
-  {"name":"London Stock Exchange RNS","use":"英国公司公告","access":"需授权","status":"credentials"}
- ]},
- {"tier":2,"tierName":"Financial News","items":[
-  {"name":"Reuters","use":"事实验证、全球新闻","access":"订阅 / 无公开 RSS","status":"manual"},
-  {"name":"Bloomberg","use":"实时市场","access":"Terminal / 订阅","status":"credentials"},
-  {"name":"Financial Times","use":"金融与政策","access":"订阅","status":"credentials"},
-  {"name":"The Economist","use":"长期趋势","access":"订阅","status":"manual"},
-  {"name":"WSJ","use":"美国市场","access":"订阅","status":"manual"},
-  {"name":"CNBC","use":"市场动态","access":"RSS","status":"connector"},
-  {"name":"AP","use":"政治与重大事件","access":"Web","status":"manual"}
- ]},
- {"tier":3,"tierName":"Newsletters & Signals","items":[
-  {"name":"Morning Brew","use":"每日商业新闻","access":"Email（可转发入库）","status":"manual"},
-  {"name":"Tech Brew","use":"科技与 AI","access":"Email","status":"manual"},
-  {"name":"BIWS","use":"IB、估值","access":"Web","status":"manual"},
-  {"name":"36氪","use":"中国科技与一级市场","access":"RSS","status":"connector"},
-  {"name":"Axios","use":"商业与政策","access":"Web","status":"manual"},
-  {"name":"The Information","use":"AI 公司深度","access":"订阅","status":"credentials"}
- ]},
- {"tier":4,"tierName":"Sell-side & Institutional","items":[
-  {"name":"J.P. Morgan","use":"Macro、Credit","access":"公开研究页","status":"manual"},
-  {"name":"Morgan Stanley","use":"Thoughts on the Market","access":"公开 transcript","status":"manual"},
-  {"name":"Goldman Sachs","use":"Macro、IB","access":"公开 insights","status":"manual"},
-  {"name":"Citi / BofA / UBS / Deutsche / Barclays / HSBC","use":"各类研究","access":"公开摘要","status":"manual"},
-  {"name":"BlackRock / Apollo / KKR","use":"资产配置、私募信贷","access":"公开 outlook","status":"manual"}
- ]},
- {"tier":5,"tierName":"Credit & Lending","items":[
-  {"name":"9fin","use":"LevFin、Private Credit","access":"订阅","status":"credentials"},
-  {"name":"S&P / Moody's / Fitch","use":"评级与违约","access":"部分公开","status":"manual"},
-  {"name":"LMA / LSTA","use":"贷款市场","access":"会员","status":"credentials"},
-  {"name":"PitchBook LCD / Debtwire","use":"杠杆贷款、重组","access":"订阅","status":"credentials"},
-  {"name":"UK Finance / British Business Bank / National Wealth Fund / AFME","use":"英国融资市场","access":"Web","status":"manual"}
- ]},
- {"tier":6,"tierName":"Primary Markets & Deals","items":[
-  {"name":"PitchBook / Mergermarket / Dealogic / Preqin","use":"Deals、PE、DCM/ECM","access":"订阅","status":"credentials"},
-  {"name":"Crunchbase","use":"创业融资","access":"API key","status":"credentials"},
-  {"name":"Companies House","use":"英国企业信息","access":"免费 API key","status":"credentials"}
- ]},
- {"tier":7,"tierName":"AI, Tech & TMT","items":[
-  {"name":"TechCrunch","use":"AI、VC","access":"RSS","status":"connector"},
-  {"name":"OpenAI / Anthropic / Google DeepMind","use":"官方公告","access":"RSS / Web","status":"connector"},
-  {"name":"Microsoft / NVIDIA / Meta / Oracle / Amazon IR","use":"财报、Capex","access":"SEC EDGAR","status":"connector"},
-  {"name":"Stanford AI Index / IEA","use":"长期趋势、电力","access":"Web","status":"manual"}
- ]},
- {"tier":8,"tierName":"Market Data","items":[
-  {"name":"Yahoo Finance chart API","use":"指数、FX、商品（delayed）","access":"公开接口","status":"connector"},
-  {"name":"FRED","use":"利差、宏观时间序列","access":"免费 API key","status":"credentials"},
-  {"name":"U.S. Treasury","use":"官方收益率曲线","access":"公开 XML","status":"connector"},
-  {"name":"CME FedWatch / ICE / MSCI / FTSE Russell","use":"利率预期、利差、指数","access":"授权","status":"credentials"}
- ]}
+ {
+  "tier": 1,
+  "tierName": "Primary & Official",
+  "items": [
+   {
+    "name": "Federal Reserve",
+    "use": "FOMC、利率",
+    "access": "RSS",
+    "status": "connector",
+    "region": "ALL"
+   },
+   {
+    "name": "Bank of England",
+    "use": "Bank Rate、MPC、SONIA",
+    "access": "RSS",
+    "status": "connector",
+    "region": "ALL"
+   },
+   {
+    "name": "European Central Bank",
+    "use": "货币政策",
+    "access": "RSS",
+    "status": "connector",
+    "region": "ALL"
+   },
+   {
+    "name": "BLS",
+    "use": "CPI、PPI、NFP、JOLTS",
+    "access": "RSS",
+    "status": "connector",
+    "region": "ALL"
+   },
+   {
+    "name": "BEA",
+    "use": "GDP、PCE",
+    "access": "RSS",
+    "status": "connector",
+    "region": "ALL"
+   },
+   {
+    "name": "ONS",
+    "use": "英国经济数据",
+    "access": "RSS / API",
+    "status": "connector",
+    "region": "ALL"
+   },
+   {
+    "name": "Eurostat",
+    "use": "欧元区数据",
+    "access": "RSS",
+    "status": "connector",
+    "region": "ALL"
+   },
+   {
+    "name": "SEC EDGAR",
+    "use": "财报与监管披露",
+    "access": "RSS",
+    "status": "connector",
+    "region": "ALL"
+   },
+   {
+    "name": "BIS",
+    "use": "金融稳定",
+    "access": "RSS",
+    "status": "connector",
+    "region": "ALL"
+   },
+   {
+    "name": "UK Parliament / Hansard",
+    "use": "PMQs",
+    "access": "Manual",
+    "status": "manual",
+    "region": "ALL"
+   },
+   {
+    "name": "HM Treasury / OBR / FCA / PRA",
+    "use": "财政与监管",
+    "access": "GOV.UK Atom",
+    "status": "connector",
+    "region": "ALL"
+   },
+   {
+    "name": "London Stock Exchange RNS",
+    "use": "英国公司公告",
+    "access": "需授权",
+    "status": "credentials",
+    "region": "ALL"
+   },
+   {
+    "name": "U.S. Census Bureau",
+    "use": "零售销售、住房等经济数据",
+    "access": "官网 / API",
+    "status": "manual",
+    "region": "US"
+   },
+   {
+    "name": "U.S. Treasury · daily yield curve / Fiscal Data",
+    "use": "官方收益率曲线、Monthly Treasury Statement",
+    "access": "公开 CSV / API",
+    "status": "connector",
+    "region": "US"
+   },
+   {
+    "name": "White House · Presidential Actions",
+    "use": "行政令、关税政策",
+    "access": "Web",
+    "status": "manual",
+    "region": "US"
+   },
+   {
+    "name": "ONS (GOV.UK)",
+    "use": "英国经济数据发布",
+    "access": "GOV.UK Atom",
+    "status": "connector",
+    "region": "UK"
+   },
+   {
+    "name": "UK Competition and Markets Authority",
+    "use": "并购审查",
+    "access": "GOV.UK Atom",
+    "status": "connector",
+    "region": "UK"
+   },
+   {
+    "name": "FCA",
+    "use": "英国金融监管",
+    "access": "RSS",
+    "status": "connector",
+    "region": "UK"
+   },
+   {
+    "name": "UK Gilts / DMO",
+    "use": "Gilt 收益率与发行",
+    "access": "Web",
+    "status": "manual",
+    "region": "UK"
+   },
+   {
+    "name": "HK Government (GovHK) press releases",
+    "use": "香港政府公告",
+    "access": "RSS",
+    "status": "connector",
+    "region": "HK"
+   },
+   {
+    "name": "HKMA / SFC / HKEX",
+    "use": "香港金融监管、上市与公告",
+    "access": "Web",
+    "status": "manual",
+    "region": "HK"
+   },
+   {
+    "name": "PBOC / ChinaMoney (CFETS) · LPR",
+    "use": "中国利率、LPR",
+    "access": "Web",
+    "status": "manual",
+    "region": "CN"
+   },
+   {
+    "name": "National Bureau of Statistics (NBS)",
+    "use": "中国经济数据",
+    "access": "Web",
+    "status": "manual",
+    "region": "CN"
+   },
+   {
+    "name": "MOFCOM / MOST",
+    "use": "出口管制、技术政策",
+    "access": "Web",
+    "status": "manual",
+    "region": "CN"
+   },
+   {
+    "name": "CNINFO · 巨潮资讯",
+    "use": "A 股公司公告",
+    "access": "Web",
+    "status": "manual",
+    "region": "CN"
+   },
+   {
+    "name": "IMF",
+    "use": "全球展望、IMFC",
+    "access": "RSS",
+    "status": "connector",
+    "region": "INTL"
+   },
+   {
+    "name": "Financial Stability Board",
+    "use": "金融稳定、AI 监管实践",
+    "access": "RSS",
+    "status": "connector",
+    "region": "INTL"
+   },
+   {
+    "name": "World Bank Group",
+    "use": "全球经济与项目",
+    "access": "Web",
+    "status": "manual",
+    "region": "INTL"
+   },
+   {
+    "name": "Bank of Canada / Statistics Canada",
+    "use": "加拿大利率与 CPI",
+    "access": "RSS / Web",
+    "status": "connector",
+    "region": "INTL"
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "tierName": "Financial News",
+  "items": [
+   {
+    "name": "Reuters",
+    "use": "事实验证、全球新闻",
+    "access": "订阅 / 无公开 RSS",
+    "status": "manual",
+    "region": "ALL"
+   },
+   {
+    "name": "Bloomberg",
+    "use": "实时市场",
+    "access": "Terminal / 订阅",
+    "status": "credentials",
+    "region": "ALL"
+   },
+   {
+    "name": "Financial Times",
+    "use": "金融与政策",
+    "access": "订阅",
+    "status": "credentials",
+    "region": "ALL"
+   },
+   {
+    "name": "The Economist",
+    "use": "长期趋势",
+    "access": "订阅",
+    "status": "manual",
+    "region": "ALL"
+   },
+   {
+    "name": "WSJ",
+    "use": "美国市场",
+    "access": "订阅",
+    "status": "manual",
+    "region": "ALL"
+   },
+   {
+    "name": "CNBC",
+    "use": "市场动态",
+    "access": "RSS",
+    "status": "connector",
+    "region": "ALL"
+   },
+   {
+    "name": "AP",
+    "use": "政治与重大事件",
+    "access": "Web",
+    "status": "manual",
+    "region": "ALL"
+   },
+   {
+    "name": "Reuters / FT / Bloomberg / WSJ headlines (via Google News)",
+    "use": "按市场分区的标题与链接（不抓全文）",
+    "access": "Google News RSS",
+    "status": "connector",
+    "region": "ALL"
+   },
+   {
+    "name": "Reuters · Morning Bid / Private Credit Roundup",
+    "use": "每日市场综述、私募信贷",
+    "access": "订阅 / Email",
+    "status": "manual",
+    "region": "INTL"
+   },
+   {
+    "name": "SCMP / Caixin Global",
+    "use": "香港与中国财经（标题经 Google News）",
+    "access": "Google News RSS",
+    "status": "connector",
+    "region": "HK"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "tierName": "Newsletters & Signals",
+  "items": [
+   {
+    "name": "Morning Brew",
+    "use": "每日商业新闻",
+    "access": "Email（可转发入库）",
+    "status": "manual",
+    "region": "ALL"
+   },
+   {
+    "name": "Tech Brew",
+    "use": "科技与 AI",
+    "access": "Email",
+    "status": "manual",
+    "region": "ALL"
+   },
+   {
+    "name": "BIWS",
+    "use": "IB、估值",
+    "access": "Web",
+    "status": "manual",
+    "region": "ALL"
+   },
+   {
+    "name": "36氪",
+    "use": "中国科技与一级市场",
+    "access": "RSS",
+    "status": "connector",
+    "region": "ALL"
+   },
+   {
+    "name": "Axios",
+    "use": "商业与政策",
+    "access": "Web",
+    "status": "manual",
+    "region": "ALL"
+   },
+   {
+    "name": "The Information",
+    "use": "AI 公司深度",
+    "access": "订阅",
+    "status": "credentials",
+    "region": "ALL"
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "tierName": "Sell-side & Institutional",
+  "items": [
+   {
+    "name": "J.P. Morgan",
+    "use": "Macro、Credit",
+    "access": "公开研究页",
+    "status": "manual",
+    "region": "ALL"
+   },
+   {
+    "name": "Morgan Stanley",
+    "use": "Thoughts on the Market",
+    "access": "公开 transcript",
+    "status": "manual",
+    "region": "ALL"
+   },
+   {
+    "name": "Goldman Sachs",
+    "use": "Macro、IB",
+    "access": "公开 insights",
+    "status": "manual",
+    "region": "ALL"
+   },
+   {
+    "name": "Citi / BofA / UBS / Deutsche / Barclays / HSBC",
+    "use": "各类研究",
+    "access": "公开摘要",
+    "status": "manual",
+    "region": "ALL"
+   },
+   {
+    "name": "BlackRock / Apollo / KKR",
+    "use": "资产配置、私募信贷",
+    "access": "公开 outlook",
+    "status": "manual",
+    "region": "ALL"
+   }
+  ]
+ },
+ {
+  "tier": 5,
+  "tierName": "Credit & Lending",
+  "items": [
+   {
+    "name": "9fin",
+    "use": "LevFin、Private Credit",
+    "access": "订阅",
+    "status": "credentials",
+    "region": "ALL"
+   },
+   {
+    "name": "S&P / Moody's / Fitch",
+    "use": "评级与违约",
+    "access": "部分公开",
+    "status": "manual",
+    "region": "ALL"
+   },
+   {
+    "name": "LMA / LSTA",
+    "use": "贷款市场",
+    "access": "会员",
+    "status": "credentials",
+    "region": "ALL"
+   },
+   {
+    "name": "PitchBook LCD / Debtwire",
+    "use": "杠杆贷款、重组",
+    "access": "订阅",
+    "status": "credentials",
+    "region": "ALL"
+   },
+   {
+    "name": "UK Finance / British Business Bank / National Wealth Fund / AFME",
+    "use": "英国融资市场",
+    "access": "Web",
+    "status": "manual",
+    "region": "ALL"
+   },
+   {
+    "name": "LSEG LPC / LSEG Lipper",
+    "use": "银团贷款、基金资金流",
+    "access": "订阅",
+    "status": "credentials",
+    "region": "ALL"
+   },
+   {
+    "name": "Arcmont / Private Credit Daily",
+    "use": "私募信贷",
+    "access": "Email",
+    "status": "manual",
+    "region": "INTL"
+   }
+  ]
+ },
+ {
+  "tier": 6,
+  "tierName": "Primary Markets & Deals",
+  "items": [
+   {
+    "name": "PitchBook / Mergermarket / Dealogic / Preqin",
+    "use": "Deals、PE、DCM/ECM",
+    "access": "订阅",
+    "status": "credentials",
+    "region": "ALL"
+   },
+   {
+    "name": "Crunchbase",
+    "use": "创业融资",
+    "access": "API key",
+    "status": "credentials",
+    "region": "ALL"
+   },
+   {
+    "name": "Companies House",
+    "use": "英国企业信息",
+    "access": "免费 API key",
+    "status": "credentials",
+    "region": "ALL"
+   }
+  ]
+ },
+ {
+  "tier": 7,
+  "tierName": "AI, Tech & TMT",
+  "items": [
+   {
+    "name": "TechCrunch",
+    "use": "AI、VC",
+    "access": "RSS",
+    "status": "connector",
+    "region": "ALL"
+   },
+   {
+    "name": "OpenAI / Anthropic / Google DeepMind",
+    "use": "官方公告",
+    "access": "RSS / Web",
+    "status": "connector",
+    "region": "ALL"
+   },
+   {
+    "name": "Microsoft / NVIDIA / Meta / Oracle / Amazon IR",
+    "use": "财报、Capex",
+    "access": "SEC EDGAR",
+    "status": "connector",
+    "region": "ALL"
+   },
+   {
+    "name": "Stanford AI Index / IEA",
+    "use": "长期趋势、电力",
+    "access": "Web",
+    "status": "manual",
+    "region": "ALL"
+   },
+   {
+    "name": "Company IR（TSMC、ASML、Samsung、Workday、IBM、Meta、Google Cloud…）",
+    "use": "财报、指引、产品与融资公告",
+    "access": "SEC EDGAR / 官网",
+    "status": "manual",
+    "region": "ALL"
+   }
+  ]
+ },
+ {
+  "tier": 8,
+  "tierName": "Market Data",
+  "items": [
+   {
+    "name": "Yahoo Finance chart API",
+    "use": "指数、FX、商品（delayed）",
+    "access": "公开接口",
+    "status": "connector",
+    "region": "ALL"
+   },
+   {
+    "name": "FRED",
+    "use": "利差、宏观时间序列",
+    "access": "免费 API key",
+    "status": "credentials",
+    "region": "ALL"
+   },
+   {
+    "name": "U.S. Treasury",
+    "use": "官方收益率曲线",
+    "access": "公开 XML",
+    "status": "connector",
+    "region": "ALL"
+   },
+   {
+    "name": "CME FedWatch / ICE / MSCI / FTSE Russell",
+    "use": "利率预期、利差、指数",
+    "access": "授权",
+    "status": "credentials",
+    "region": "ALL"
+   },
+   {
+    "name": "Nasdaq via ALFRED / St. Louis Fed",
+    "use": "历史版本数据",
+    "access": "API key",
+    "status": "credentials",
+    "region": "US"
+   },
+   {
+    "name": "STOXX / FTSE Russell official index pages",
+    "use": "指数官方数据",
+    "access": "Web",
+    "status": "manual",
+    "region": "INTL"
+   }
+  ]
+ }
 ]

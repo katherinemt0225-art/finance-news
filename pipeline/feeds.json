@@ -3,55 +3,186 @@
   "name": "Federal Reserve",
   "url": "https://www.federalreserve.gov/feeds/press_all.xml",
   "tier": 1,
-  "category": "Central bank"
- },
- {
-  "name": "Bank of England",
-  "url": "https://www.bankofengland.co.uk/rss/news",
-  "tier": 1,
-  "category": "Central bank"
- },
- {
-  "name": "European Central Bank",
-  "url": "https://www.ecb.europa.eu/rss/press.html",
-  "tier": 1,
-  "category": "Central bank"
+  "category": "Central bank",
+  "region": "US"
  },
  {
   "name": "BLS",
   "url": "https://www.bls.gov/feed/bls_latest.rss",
   "tier": 1,
-  "category": "Economic data"
+  "category": "Economic data",
+  "region": "US"
  },
  {
   "name": "BEA",
   "url": "https://apps.bea.gov/rss/rss.xml",
   "tier": 1,
-  "category": "Economic data"
- },
- {
-  "name": "HM Treasury (GOV.UK)",
-  "url": "https://www.gov.uk/government/organisations/hm-treasury.atom",
-  "tier": 1,
-  "category": "Policy"
+  "category": "Economic data",
+  "region": "US"
  },
  {
   "name": "SEC press releases",
   "url": "https://www.sec.gov/news/pressreleases.rss",
   "tier": 1,
-  "category": "Regulation"
+  "category": "Regulation",
+  "region": "US"
  },
  {
   "name": "CNBC Top News",
   "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
   "tier": 2,
-  "category": "News"
+  "category": "News",
+  "region": "US",
+  "max": 20
+ },
+ {
+  "name": "US markets · Reuters/FT/Bloomberg (via Google News)",
+  "url": "https://news.google.com/rss/search?q=%28Wall+Street+OR+%22Federal+Reserve%22+OR+Treasury+yields+OR+S%26P+500%29+%28site%3Areuters.com+OR+site%3Aft.com+OR+site%3Abloomberg.com+OR+site%3Awsj.com+OR+site%3Acnbc.com%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+  "tier": 2,
+  "category": "News",
+  "region": "US",
+  "max": 20
+ },
+ {
+  "name": "Bank of England",
+  "url": "https://www.bankofengland.co.uk/rss/news",
+  "tier": 1,
+  "category": "Central bank",
+  "region": "UK"
+ },
+ {
+  "name": "HM Treasury (GOV.UK)",
+  "url": "https://www.gov.uk/government/organisations/hm-treasury.atom",
+  "tier": 1,
+  "category": "Policy",
+  "region": "UK",
+  "max": 15
+ },
+ {
+  "name": "ONS (GOV.UK)",
+  "url": "https://www.gov.uk/government/organisations/office-for-national-statistics.atom",
+  "tier": 1,
+  "category": "Economic data",
+  "region": "UK",
+  "max": 15
+ },
+ {
+  "name": "UK Competition and Markets Authority",
+  "url": "https://www.gov.uk/government/organisations/competition-and-markets-authority.atom",
+  "tier": 1,
+  "category": "Regulation",
+  "region": "UK",
+  "max": 10
+ },
+ {
+  "name": "FCA",
+  "url": "https://www.fca.org.uk/news/rss.xml",
+  "tier": 1,
+  "category": "Regulation",
+  "region": "UK",
+  "max": 15
+ },
+ {
+  "name": "UK markets · Reuters/FT/Bloomberg (via Google News)",
+  "url": "https://news.google.com/rss/search?q=%28%22Bank+of+England%22+OR+FTSE+OR+gilts+OR+sterling+OR+%22UK+economy%22+OR+Reeves%29+%28site%3Areuters.com+OR+site%3Aft.com+OR+site%3Abloomberg.com+OR+site%3Awsj.com+OR+site%3Acnbc.com%29+when%3A2d&hl=en-GB&gl=GB&ceid=GB%3Aen",
+  "tier": 2,
+  "category": "News",
+  "region": "UK",
+  "max": 20
+ },
+ {
+  "name": "HK Government press releases",
+  "url": "https://www.info.gov.hk/gia/rss/general_en.xml",
+  "tier": 1,
+  "category": "Policy",
+  "region": "HK",
+  "max": 15
+ },
+ {
+  "name": "HK markets · Reuters/SCMP/Bloomberg (via Google News)",
+  "url": "https://news.google.com/rss/search?q=%28%22Hang+Seng%22+OR+HKEX+OR+HKMA+OR+%22Hong+Kong+stocks%22+OR+%22Hong+Kong+IPO%22%29+%28site%3Areuters.com+OR+site%3Ascmp.com+OR+site%3Abloomberg.com+OR+site%3Aft.com%29+when%3A2d&hl=en-HK&gl=HK&ceid=HK%3Aen",
+  "tier": 2,
+  "category": "News",
+  "region": "HK",
+  "max": 20
+ },
+ {
+  "name": "China markets · Reuters/Caixin/Bloomberg (via Google News)",
+  "url": "https://news.google.com/rss/search?q=%28PBOC+OR+yuan+OR+%22China+economy%22+OR+%22Chinese+stocks%22+OR+%22CSI+300%22+OR+NBS%29+%28site%3Areuters.com+OR+site%3Acaixinglobal.com+OR+site%3Abloomberg.com+OR+site%3Aft.com+OR+site%3Ascmp.com%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+  "tier": 2,
+  "category": "News",
+  "region": "CN",
+  "max": 20
+ },
+ {
+  "name": "中国财经 · 中文媒体 (via Google News)",
+  "url": "https://news.google.com/rss/search?q=%28%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C+OR+%E5%9B%BD%E5%AE%B6%E7%BB%9F%E8%AE%A1%E5%B1%80+OR+A%E8%82%A1+OR+%E4%BA%BA%E6%B0%91%E5%B8%81+OR+%E8%AF%81%E7%9B%91%E4%BC%9A%29+when%3A2d&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
+  "tier": 3,
+  "category": "News",
+  "region": "CN",
+  "max": 15
+ },
+ {
+  "name": "European Central Bank",
+  "url": "https://www.ecb.europa.eu/rss/press.html",
+  "tier": 1,
+  "category": "Central bank",
+  "region": "INTL"
+ },
+ {
+  "name": "IMF news",
+  "url": "https://www.imf.org/en/News/rss?language=eng",
+  "tier": 1,
+  "category": "Policy",
+  "region": "INTL",
+  "max": 15
+ },
+ {
+  "name": "Financial Stability Board",
+  "url": "https://www.fsb.org/feed/",
+  "tier": 1,
+  "category": "Regulation",
+  "region": "INTL",
+  "max": 10
+ },
+ {
+  "name": "Bank of Canada",
+  "url": "https://www.bankofcanada.ca/content_type/press-releases/feed/",
+  "tier": 1,
+  "category": "Central bank",
+  "region": "INTL",
+  "max": 10
+ },
+ {
+  "name": "Global markets · Reuters/FT/Bloomberg (via Google News)",
+  "url": "https://news.google.com/rss/search?q=%28%22global+markets%22+OR+oil+prices+OR+ECB+OR+%22Bank+of+Japan%22+OR+IMF+OR+OPEC%29+%28site%3Areuters.com+OR+site%3Aft.com+OR+site%3Abloomberg.com+OR+site%3Awsj.com+OR+site%3Acnbc.com%29+when%3A2d&hl=en-GB&gl=GB&ceid=GB%3Aen",
+  "tier": 2,
+  "category": "News",
+  "region": "INTL",
+  "max": 20
  },
  {
   "name": "TechCrunch",
   "url": "https://techcrunch.com/feed/",
   "tier": 7,
   "category": "AI / Tech",
+  "region": "US",
+  "max": 15
+ },
+ {
+  "name": "AI & TMT deals (via Google News)",
+  "url": "https://news.google.com/rss/search?q=%28%22data+center%22+financing+OR+hyperscaler+OR+%22AI+chip%22+OR+OpenAI+OR+Anthropic+OR+Nvidia%29+%28site%3Areuters.com+OR+site%3Aft.com+OR+site%3Abloomberg.com+OR+site%3Awsj.com+OR+site%3Acnbc.com%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+  "tier": 2,
+  "category": "AI / Tech",
+  "region": "US",
+  "max": 15
+ },
+ {
+  "name": "Private credit & leveraged finance (via Google News)",
+  "url": "https://news.google.com/rss/search?q=%28%22private+credit%22+OR+%22leveraged+loan%22+OR+%22syndicated+loan%22+OR+refinancing+OR+%22high+yield%22%29+%28site%3Areuters.com+OR+site%3Aft.com+OR+site%3Abloomberg.com+OR+site%3Awsj.com+OR+site%3Acnbc.com%29+when%3A2d&hl=en-GB&gl=GB&ceid=GB%3Aen",
+  "tier": 5,
+  "category": "Credit",
+  "region": "INTL",
   "max": 15
  }
 ]

@@ -70,24 +70,31 @@ def should_run() -> bool:
 # market data
 # ---------------------------------------------------------------------------
 YAHOO = [
-    # id, name, symbol, group, unit, indicator
-    ("SPX", "S&P 500", "^GSPC", "Equities", "pts", None),
-    ("IXIC", "Nasdaq Composite", "^IXIC", "Equities", "pts", None),
-    ("DJI", "Dow Jones", "^DJI", "Equities", "pts", None),
-    ("FTSE", "FTSE 100", "^FTSE", "Equities", "pts", None),
-    ("STOXX", "STOXX Europe 600", "^STOXX", "Equities", "pts", None),
-    ("N225", "Nikkei 225", "^N225", "Equities", "pts", None),
-    ("HSI", "Hang Seng", "^HSI", "Equities", "pts", None),
-    ("GBPUSD", "GBP/USD", "GBPUSD=X", "FX", "", "gbpusd"),
-    ("EURUSD", "EUR/USD", "EURUSD=X", "FX", "", None),
-    ("USDJPY", "USD/JPY", "JPY=X", "FX", "", None),
-    ("USDCNY", "USD/CNY", "CNY=X", "FX", "", None),
-    ("DXY", "US Dollar Index", "DX-Y.NYB", "FX", "pts", "dxy"),
-    ("BRENT", "Brent Crude", "BZ=F", "Commodities", "USD/bbl", "brent"),
-    ("WTI", "WTI Crude", "CL=F", "Commodities", "USD/bbl", "wti"),
-    ("GOLD", "Gold", "GC=F", "Commodities", "USD/oz", None),
-    ("COPPER", "Copper", "HG=F", "Commodities", "USD/lb", None),
-    ("VIX", "VIX", "^VIX", "Credit & Vol", "pts", "vix"),
+    # id, name, symbol, group, unit, indicator, region
+    ("SPX", "S&P 500", "^GSPC", "Equities", "pts", None, "US"),
+    ("IXIC", "Nasdaq Composite", "^IXIC", "Equities", "pts", None, "US"),
+    ("DJI", "Dow Jones", "^DJI", "Equities", "pts", None, "US"),
+    ("FTSE", "FTSE 100", "^FTSE", "Equities", "pts", None, "UK"),
+    ("FTMC", "FTSE 250", "^FTMC", "Equities", "pts", None, "UK"),
+    ("HSI", "Hang Seng", "^HSI", "Equities", "pts", None, "HK"),
+    ("HSCEI", "Hang Seng China Enterprises", "^HSCE", "Equities", "pts", None, "HK"),
+    ("SSEC", "Shanghai Composite", "000001.SS", "Equities", "pts", None, "CN"),
+    ("CSI300", "CSI 300", "000300.SS", "Equities", "pts", None, "CN"),
+    ("STOXX", "STOXX Europe 600", "^STOXX", "Equities", "pts", None, "INTL"),
+    ("N225", "Nikkei 225", "^N225", "Equities", "pts", None, "INTL"),
+    ("GBPUSD", "GBP/USD", "GBPUSD=X", "FX", "", "gbpusd", "UK"),
+    ("EURGBP", "EUR/GBP", "EURGBP=X", "FX", "", None, "UK"),
+    ("USDHKD", "USD/HKD", "HKD=X", "FX", "", None, "HK"),
+    ("USDCNY", "USD/CNY", "CNY=X", "FX", "", None, "CN"),
+    ("USDCNH", "USD/CNH (offshore)", "CNH=X", "FX", "", None, "CN"),
+    ("EURUSD", "EUR/USD", "EURUSD=X", "FX", "", None, "INTL"),
+    ("USDJPY", "USD/JPY", "JPY=X", "FX", "", None, "INTL"),
+    ("DXY", "US Dollar Index", "DX-Y.NYB", "FX", "pts", "dxy", "US"),
+    ("BRENT", "Brent Crude", "BZ=F", "Commodities", "USD/bbl", "brent", "INTL"),
+    ("WTI", "WTI Crude", "CL=F", "Commodities", "USD/bbl", "wti", "US"),
+    ("GOLD", "Gold", "GC=F", "Commodities", "USD/oz", None, "INTL"),
+    ("COPPER", "Copper", "HG=F", "Commodities", "USD/lb", None, "INTL"),
+    ("VIX", "VIX", "^VIX", "Credit & Vol", "pts", "vix", "US"),
 ]
 
 
@@ -162,12 +169,12 @@ def update_market():
     old = load("market.json", {"items": []})
     items = {i["id"]: i for i in old.get("items", [])}
     errors, ok = [], 0
-    for id_, name, sym, group, unit, ind in YAHOO:
+    for id_, name, sym, group, unit, ind, region in YAHOO:
         try:
             q = yahoo(sym)
             items[id_] = {**items.get(id_, {}), "group": group, "id": id_, "name": name, "symbol": sym, "unit": unit,
                           "source": "Yahoo Finance chart API · delayed", "session": "Latest available (may be delayed or intraday)",
-                          "indicator": ind, **q}
+                          "indicator": ind, "region": region, **q}
             items[id_].pop("text", None); items[id_].pop("approx", None); items[id_].pop("note", None)
             ok += 1
         except Exception as e:  # keep previous value, mark it
@@ -177,7 +184,7 @@ def update_market():
         time.sleep(0.4)
     try:
         for key, v in treasury_curve().items():
-            items[key] = {**items.get(key, {}), "group": "Rates", "id": key, "indicator": {"US2Y": "ust2y", "US10Y": "ust10y"}.get(key), **v}
+            items[key] = {**items.get(key, {}), "group": "Rates", "id": key, "region": "US", "indicator": {"US2Y": "ust2y", "US10Y": "ust10y"}.get(key), **v}
             items[key].pop("text", None); items[key].pop("approx", None)
             ok += 1
     except Exception as e:
@@ -187,7 +194,7 @@ def update_market():
         for sid, key, name in (("BAMLC0A0CM", "IG", "IG Credit Spread (ICE BofA US Corp OAS)"), ("BAMLH0A0HYM2", "HY", "HY Credit Spread (ICE BofA US HY OAS)")):
             try:
                 h = fred(sid, fk)
-                items[key] = {"group": "Credit & Vol", "id": key, "name": name, "unit": "%", "value": h[-1][1], "asof": h[-1][0],
+                items[key] = {"group": "Credit & Vol", "id": key, "region": "US", "name": name, "unit": "%", "value": h[-1][1], "asof": h[-1][0],
                               "prev": h[-2][1], "prev_asof": h[-2][0], "history": h, "source": "FRED · ICE BofA (OAS, %)", "indicator": "creditspread"}
                 ok += 1
             except Exception as e:
@@ -252,16 +259,23 @@ def update_feeds():
                 published = dt.datetime(*pub[:6], tzinfo=dt.timezone.utc).isoformat() if pub else None
                 summary = re.sub("<[^>]+>", " ", e.get("summary") or "")
                 summary = re.sub(r"\s+", " ", summary).strip()[:600]
-                items[nid] = {"id": nid, "source": f["name"], "tier": f.get("tier"), "category": f.get("category", "Official"),
-                              "title": title, "link": link, "published": published, "retrieved": NOW.isoformat(), "summary": summary}
+                source = f["name"]
+                if "news.google.com" in f["url"]:  # "Headline - Publisher": keep the real publisher as the source
+                    m = re.match(r"^(.*) - ([^-]{2,60})$", title)
+                    if m:
+                        title, source = m.group(1).strip(), m.group(2).strip() + " (via Google News)"
+                    summary = ""  # Google News descriptions only repeat the headline
+                items[nid] = {"id": nid, "source": source, "feed": f["name"], "region": f.get("region", "INTL"), "tier": f.get("tier"),
+                              "category": f.get("category", "Official"), "title": title, "link": link, "published": published,
+                              "retrieved": NOW.isoformat(), "summary": summary}
                 seen_titles.add(norm(title))
         except Exception as e:
             errors.append({"source": f["name"], "url": f["url"], "error": str(e)[:200]})
         time.sleep(0.3)
-    cutoff = (NOW - dt.timedelta(days=21)).isoformat()
+    cutoff = (NOW - dt.timedelta(days=14)).isoformat()
     keep = [i for i in items.values() if (i.get("published") or i["retrieved"]) >= cutoff]
     keep.sort(key=lambda i: i.get("published") or i["retrieved"], reverse=True)
-    keep = keep[:500]
+    keep = keep[:700]
     summarise(keep)
     dump("feeds.json", {"generated": NOW.isoformat(), "items": keep, "errors": errors})
     log(f"feeds: {len(keep)} items, {len(errors)} errors")

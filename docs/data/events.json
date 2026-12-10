@@ -47,7 +47,10 @@
    "unemployment",
    "ahe"
   ],
-  "sectors": []
+  "sectors": [],
+  "regions": [
+   "US"
+  ]
  },
  {
   "id": "e-2026-12-01-jolts",
@@ -84,7 +87,10 @@
    "jolts",
    "nfp"
   ],
-  "sectors": []
+  "sectors": [],
+  "regions": [
+   "US"
+  ]
  },
  {
   "id": "e-2026-12-09-fomc",
@@ -130,7 +136,10 @@
    "ust2y",
    "ust10y"
   ],
-  "sectors": []
+  "sectors": [],
+  "regions": [
+   "US"
+  ]
  },
  {
   "id": "e-2026-12-07-equities",
@@ -179,6 +188,9 @@
    "AI",
    "Semis & Memory",
    "Industrials & Manufacturing"
+  ],
+  "regions": [
+   "US"
   ]
  },
  {
@@ -238,6 +250,9 @@
   "sectors": [
    "AI",
    "Semis & Memory"
+  ],
+  "regions": [
+   "US"
   ]
  },
  {
@@ -282,6 +297,9 @@
   },
   "sectors": [
    "Industrials & Manufacturing"
+  ],
+  "regions": [
+   "US"
   ]
  },
  {
@@ -338,7 +356,10 @@
    "sonia",
    "ukcpi"
   ],
-  "sectors": []
+  "sectors": [],
+  "regions": [
+   "UK"
+  ]
  },
  {
   "id": "e-2026-12-07-gbp",
@@ -380,7 +401,10 @@
   "indicators": [
    "gbpusd"
   ],
-  "sectors": []
+  "sectors": [],
+  "regions": [
+   "UK"
+  ]
  },
  {
   "id": "e-2026-12-08-oil",
@@ -430,6 +454,9 @@
   ],
   "sectors": [
    "Energy & Resources"
+  ],
+  "regions": [
+   "INTL"
   ]
  },
  {
@@ -473,7 +500,10 @@
    "hicp",
    "ecbrate"
   ],
-  "sectors": []
+  "sectors": [],
+  "regions": [
+   "INTL"
+  ]
  },
  {
   "id": "e-2026-12-08-china",
@@ -516,6 +546,9 @@
   ],
   "sectors": [
    "Industrials & Manufacturing"
+  ],
+  "regions": [
+   "CN"
   ]
  },
  {
@@ -558,6 +591,9 @@
    "TMT",
    "Semis & Memory",
    "Data Centres"
+  ],
+  "regions": [
+   "US"
   ]
  },
  {
@@ -608,6 +644,10 @@
   "sectors": [
    "Data Centres",
    "AI"
+  ],
+  "regions": [
+   "US",
+   "INTL"
   ]
  },
  {
@@ -663,6 +703,9 @@
    "Data Centres",
    "AI",
    "Semis & Memory"
+  ],
+  "regions": [
+   "US"
   ]
  },
  {
@@ -702,6 +745,9 @@
   ],
   "sectors": [
    "FIG"
+  ],
+  "regions": [
+   "INTL"
   ]
  },
  {
@@ -761,6 +807,9 @@
   },
   "sectors": [
    "TMT"
+  ],
+  "regions": [
+   "US"
   ]
  },
  {
@@ -808,6 +857,9 @@
   "sectors": [
    "Data Centres",
    "Semis & Memory"
+  ],
+  "regions": [
+   "INTL"
   ]
  },
  {
@@ -852,6 +904,9 @@
   ],
   "sectors": [
    "Consumer & Retail"
+  ],
+  "regions": [
+   "UK"
   ]
  },
  {
@@ -889,6 +944,9 @@
   "indicators": [],
   "sectors": [
    "Consumer & Retail"
+  ],
+  "regions": [
+   "UK"
   ]
  },
  {
@@ -935,6 +993,9 @@
   },
   "sectors": [
    "Consumer & Retail"
+  ],
+  "regions": [
+   "UK"
   ]
  },
  {
@@ -978,6 +1039,9 @@
   "indicators": [],
   "sectors": [
    "AI"
+  ],
+  "regions": [
+   "UK"
   ]
  },
  {
@@ -1025,6 +1089,9 @@
    "TMT",
    "AI",
    "Data Centres"
+  ],
+  "regions": [
+   "US"
   ]
  }
 ]

@@ -47,6 +47,13 @@ const SECTORS = [
   ['Healthcare', '医疗健康', '制药、器械、医疗服务'],
   ['Real Estate & Infra', '地产与基础设施', '商业地产、交通与社会基础设施']
 ];
+const REGIONS = [['US', '美国', 'United States'], ['UK', '英国', 'United Kingdom'], ['HK', '香港', 'Hong Kong'], ['CN', '中国', 'China'], ['INTL', '国际', 'International']];
+const GEO2RG = {US:'US', UK:'UK', HK:'HK', 'Hong Kong':'HK', China:'CN', CN:'CN', Eurozone:'INTL', EU:'INTL', JP:'INTL', Global:'INTL', INTL:'INTL'};
+const regionsOf = e => e.regions || [GEO2RG[e.geography] || 'INTL'];
+const rgOfCountry = c => GEO2RG[c] || 'INTL';
+const rgZh = r => (REGIONS.find(x => x[0] === r) || [r, r])[1];
+const rgBadge = r => `<span class="rg" title="${esc(rgZh(r))}">${esc(r)}</span>`;
+const REGION_KEYS = {US:['SPX', 'US10Y'], UK:['FTSE', 'GBPUSD'], HK:['HSI', 'USDHKD'], CN:['CSI300', 'USDCNY'], INTL:['STOXX', 'BRENT']};
 const secZh = id => (SECTORS.find(x => x[0] === id) || [id, id])[1];
 const sectorsOf = e => e.sectors || (e.sector && e.sector !== 'Macro' ? [e.sector] : []);
 
@@ -69,6 +76,7 @@ const P = {
   archive:'<path d="M4 4v16M8 4v16M13 4l4 16"/>',
   sources:'<ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
   settings:'<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1A2 2 0 1 1 4.3 17l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1A2 2 0 1 1 7 4.3l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1A2 2 0 1 1 19.7 7l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>',
+  globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
   bm:'<path d="M6 3h12v18l-6-4-6 4z"/>', arrow:'<path d="M7 17 17 7M8 7h9v9"/>', ext:'<path d="M14 4h6v6M10 14 20 4M19 14v6H4V5h6"/>',
   refresh:'<path d="M20 11a8 8 0 0 0-14.9-3M4 4v4h4M4 13a8 8 0 0 0 14.9 3M20 20v-4h-4"/>', plus:'<path d="M12 5v14M5 12h14"/>', search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>'
 };
@@ -77,6 +85,7 @@ const ic = (k, s = 20, extra = '') => `<svg width="${s}" height="${s}" viewBox="
 const NAV = [
   {h:'YOUR RESEARCH TERMINAL'},
   {id:'home', en:'Home', zh:'每日重点', icon:'home'},
+  {id:'regions', en:'Market Monitor', zh:'五大市场 US · UK · HK · CN · INTL', icon:'globe'},
   {id:'briefing', en:'Daily Briefing', zh:'每日简报', icon:'brief'},
   {id:'news', en:'News Feed', zh:'新闻数据库', icon:'news', count:() => allEvents().length},
   {id:'markets', en:'Markets', zh:'行情与利率', icon:'markets'},
@@ -165,6 +174,9 @@ function chgOf(it){
 }
 const fmtPrev = it => it.prev == null ? '—' : fmtVal(Object.assign({}, it, {value: it.prev, approx: false}));
 const fmtAsof = a => a ? (String(a).includes('T') ? fmtLondon(a) : String(a)) : '—';
+function mTile(i){ const c = chgOf(i); return `<div class="m" data-chart="${esc(i.id)}" title="点击查看走势"><div class="mn">${esc(i.name)}<i>${esc(i.region || '')}</i></div>
+  <div class="mv ${i.value == null ? 'na' : ''}">${fmtVal(i)} ${chgPill(c)}</div>
+  <div class="ms">${esc((i.source || '').split(' · ')[0])} · ${esc(fmtAsof(i.asof))}${i.prev != null ? `<br>比较值 ${fmtPrev(i)}（${esc(i.prev_asof || '')}）` : ''}${i.note ? '<br>' + esc(i.note) : ''}</div></div>`; }
 const chgPill = c => c ? `<span class="pill ${c.dir}">${c.dir === 'up' ? '▲' : c.dir === 'down' ? '▼' : '■'} ${c.txt}</span>` : '';
 
 /* ---------- shared event card ---------- */
@@ -185,7 +197,7 @@ function blocks(e){
 function evCard(e, open){
   const saved = S.saved.includes(e.id);
   return `<article class="ncard" data-id="${esc(e.id)}">
-    <div class="top">${esc(srcLine(e) || '—')} · ${esc(e.date)}<span style="margin-left:auto">${verTag(e.verification)}</span></div>
+    <div class="top">${regionsOf(e).map(rgBadge).join('')} ${esc(srcLine(e) || '—')} · ${esc(e.date)}<span style="margin-left:auto">${verTag(e.verification)}</span></div>
     <h3><span>${esc(e.title)}</span><button class="bm ${saved ? 'on' : ''}" data-bm="${esc(e.id)}" title="收藏">${ic('bm', 20, saved ? 'fill="currentColor"' : '')}</button></h3>
     <div class="sum">${esc(e.summary || '')}</div>
     <div class="ex ${open ? '' : 'hidden'}">${blocks(e)}</div>
@@ -221,11 +233,19 @@ PAGES.home = {crumb:'Home', render(){
       <div class="ms">${esc((i.source || '').split(' · ')[0])} · ${esc(fmtAsof(i.asof))}${i.prev != null ? `<br>比较值 ${fmtPrev(i)}（${esc(i.prev_asof || '')}）` : ''}${i.note ? '<br>' + esc(i.note) : ''}</div></div>`; }).join('')}
     <a class="all" href="#/markets">${ic('arrow', 22)}<br>All markets</a></div>
 
+  <div class="sec-t">Five markets today</div><div class="sec-s">美国 · 英国 · 香港 · 中国 · 国际 —— 每个市场的关键价格与最重要的一条信息</div>
+  <div class="five">${REGIONS.map(([r, zh]) => { const its = REGION_KEYS[r].map(id => (D.market.items || []).find(x => x.id === id)).filter(Boolean);
+      const evs = recent.filter(e => regionsOf(e).includes(r)).sort((a, b) => b.importance - a.importance || b.date.localeCompare(a.date));
+      const fd = ((D.feeds && D.feeds.items) || []).filter(f => f.region === r)[0];
+      return `<a class="fv" href="#/regions/${r}"><div class="fh"><b>${r}</b><span>${zh}</span><span class="small muted" style="margin-left:auto">${evs.length} 事件</span></div>
+        ${its.map(i => { const c = chgOf(i); return `<div class="fr"><span>${esc(i.name)}</span><span class="num">${i.value != null ? fmtVal(i) : '—'}</span><span class="num ${c ? c.dir : ''}">${c ? c.txt : ''}</span></div>`; }).join('')}
+        <div class="fs">${evs[0] ? esc(evs[0].title) : fd ? esc(fd.title) + '<span class="tiny muted">（' + esc(fd.source) + '）</span>' : '<span class="muted">今日暂无入库信息</span>'}</div></a>`; }).join('')}</div>
+
   <div class="split" style="margin-top:22px">
     <section class="card">
       <div class="card-h"><div><h2>Today's Top 5</h2><div class="cs">${esc(S.asOf)} · 按市场影响、对银行业务的相关性、紧迫性和证据可靠性排序</div></div><a class="r" href="#/briefing" style="text-decoration:none">Daily briefing ${ic('arrow', 16)}</a></div>
       ${top5.length ? top5.map((e, i) => `<div class="story" data-id="${esc(e.id)}"><div class="rk">${String(i + 1).padStart(2, '0')}</div>
-        <div><div class="meta"><span class="tag">${esc(e.category)}</span>${esc(srcLine(e))} · ${esc(e.date)} ${verTag(e.verification)}</div>
+        <div><div class="meta">${regionsOf(e).map(rgBadge).join('')}<span class="tag">${esc(e.category)}</span>${esc(srcLine(e))} · ${esc(e.date)} ${verTag(e.verification)}</div>
         <h3>${esc(e.title)}</h3><div class="sum">${esc(e.summary)}</div>
         <div class="expand hidden">${blocks(e)}</div></div>
         <button class="go" title="展开">${ic('arrow', 20)}</button></div>`).join('') : '<div class="empty">所选日期附近没有入库事件</div>'}
@@ -272,15 +292,42 @@ function relCard(i){
     <div class="tiny muted" style="margin-top:6px">${esc(L.source)} · ${esc(L.released)}</div></div>`;
 }
 
+/* ---------- Market Monitor (5 regions) ---------- */
+PAGES.regions = {crumb:'Market Monitor', render(){
+  const R = (route().arg && REGIONS.some(r => r[0] === route().arg)) ? route().arg : (S.region || 'US'); S.region = R;
+  const zh = rgZh(R), en = REGIONS.find(r => r[0] === R)[2];
+  const ev = allEvents().filter(e => regionsOf(e).includes(R));
+  const tiles = (D.market.items || []).filter(i => i.region === R && (i.value != null || i.text));
+  const cal = D.calendar.filter(c => rgOfCountry(c.country) === R && c.date >= S.asOf && c.date <= addDays(S.asOf, 21));
+  const inds = D.indicators.filter(i => rgOfCountry(i.country) === R);
+  const feeds = ((D.feeds && D.feeds.items) || []).filter(f => (f.region || 'INTL') === R).slice(0, 14);
+  const counts = r => allEvents().filter(e => regionsOf(e).includes(r)).length;
+  return pageHead('Market Monitor', '五大市场：美国 · 英国 · 香港 · 中国 · 国际') + `
+  <div class="chips" style="margin-bottom:22px">${REGIONS.map(r => `<a class="chip ${r[0] === R ? 'on' : ''}" href="#/regions/${r[0]}" style="text-decoration:none">${r[0]} · ${r[1]}<span class="n">${counts(r[0])}</span></a>`).join('')}</div>
+  <div class="hero"><div><div class="ey">${esc(en.toUpperCase())}</div><h2>${esc(zh)}市场 · ${esc(S.asOf)}</h2><p>${ev.length} 条已分析事件 · ${feeds.length} 条最新标题 / 官方更新 · ${cal.length} 个未来 3 周事件</p></div></div>
+  ${tiles.length ? `<div class="mstrip auto">${tiles.map(mTile).join('')}</div>` : '<div class="empty">这个市场的行情数据将在下一次自动更新后出现。</div>'}
+  <div class="split" style="margin-top:22px"><div>
+    <div class="sec-t" style="margin-top:0">Key stories · 重要事件</div><div class="sec-s">按重要性与日期排序 · 已核实分析</div>
+    <div class="grid">${ev.length ? ev.sort((a, b) => b.importance - a.importance || b.date.localeCompare(a.date)).slice(0, 10).map(e => evCard(e)).join('') : '<div class="empty">暂无已分析事件。下方是自动抓取的最新标题，等待纳入每日简报。</div>'}</div>
+    <div class="sec-t">Latest headlines & official releases</div><div class="sec-s">自动抓取 · 原始标题，尚未人工分析 · 点击打开原文</div>
+    <section class="card">${feeds.length ? feeds.map(f => `<div class="list-row"><div class="d">${esc((f.published || '').slice(5, 16).replace('T', ' '))}</div><div class="b"><a href="${esc(f.link)}" target="_blank" rel="noopener" style="color:inherit;font-weight:500">${esc(f.title)}</a><div class="tiny muted">${esc(f.source)}</div></div></div>`).join('') : '<div class="muted small">下一次自动更新（09:30 / 15:30）后会出现。</div>'}</section>
+  </div><div>
+    <section class="card"><h2>Upcoming · 未来 3 周</h2><div class="cs">London time</div>${cal.length ? cal.map(c => `<div class="list-row"><div class="d">${esc(c.date.slice(5))} ${esc(c.time)}</div><div class="b">${c.indicator ? `<span class="ind" data-ind="${c.indicator}">${esc(c.event)}</span>` : `<b>${esc(c.event)}</b>`}<div class="small muted">${esc(c.why)}${c.consensus && c.consensus !== '—' ? ' · 预期 ' + esc(c.consensus) : ''}</div></div></div>`).join('') : '<div class="muted small" style="margin-top:10px">暂无记录事件</div>'}</section>
+    <section class="card"><h2>Key indicators · 关键指标</h2><div class="cs">点击查看中英文解释</div>${inds.length ? inds.map(i => `<div class="list-row"><div class="b"><span class="ind" data-ind="${i.id}">${esc(i.code)}</span> <span class="small muted">${esc(i.zh)} · ${esc(i.frequency.split('（')[0])}</span>${i.latest && i.latest.actual ? `<div class="small">最新：<b class="num">${esc(i.latest.actual)}</b> <span class="muted">（${esc(i.latest.period)}）</span></div>` : ''}${i.next ? `<div class="tiny muted">下次：${esc(i.next)}</div>` : ''}</div></div>`).join('') : '<div class="muted small" style="margin-top:10px">这个市场的指标还没收录进指标库</div>'}</section>
+  </div></div>`;
+}, after(){ bindCards(); }};
+
 /* ---------- Daily Briefing ---------- */
 PAGES.briefing = {crumb:'Daily Briefing', render(){
   const sel = S.briefDate || (latestBriefing() || {}).date;
   return pageHead('Daily Briefing', '每日简报 · Facts → Interpretation → So What → What to Watch') + `
     <div class="chips" style="margin-bottom:16px">${D.briefings.map(b => `<button class="chip ${b.date === sel ? 'on' : ''}" data-bd="${b.date}">${esc(b.date)}</button>`).join('')}
+      <span style="width:16px"></span><button class="chip ${!S.briefRegion ? 'on' : ''}" data-brg="">全部市场</button>${REGIONS.map(r => `<button class="chip ${S.briefRegion === r[0] ? 'on' : ''}" data-brg="${r[0]}">${r[0]} · ${r[1]}</button>`).join('')}
       <button class="chip" id="genBrief">✦ 用 GPT 生成“今天我要知道什么”</button></div>
     <div class="bwrap"><div class="brief" id="briefBody"><div class="muted"><span class="spin"></span>载入简报…</div></div><nav class="btoc" id="btoc"></nav></div>`;
 }, async after(){
   $$('[data-bd]').forEach(c => c.onclick = () => { S.briefDate = c.dataset.bd; render(); });
+  $$('[data-brg]').forEach(c => c.onclick = () => { S.briefRegion = c.dataset.brg || null; render(); });
   $('#genBrief').onclick = () => openDrawer({mode:'free', preset:'今天我要知道什么？请按 Executive Summary 五件事的格式回答。'});
   const b = D.briefings.find(x => x.date === (S.briefDate || (latestBriefing() || {}).date));
   if(!b) return;
@@ -290,6 +337,15 @@ PAGES.briefing = {crumb:'Daily Briefing', render(){
   $('#btoc').innerHTML = '<div class="kv" style="margin-left:10px">目录</div>' + $$('.part', body).map(p => `<a href="javascript:void 0" data-sc="${p.id}">${esc((($('h2', p) || {}).innerText || '').replace(/^(Part\s*\d+)\s*/, '$1 · '))}</a>`).join('');
   $$('[data-sc]').forEach(a => a.onclick = () => document.getElementById(a.dataset.sc).scrollIntoView({behavior:'smooth'}));
   drawBriefCharts(body); initLoanCalc('ln'); initRetailCalc('rt');
+  // market badges from data-rg, and optional market filter
+  $$('[data-rg]', body).forEach(el => { const b = el.dataset.rg.split(/\s+/).map(rgBadge).join(''); if(el.tagName === 'TR'){ const td = el.querySelector('td'); if(td) td.insertAdjacentHTML('beforeend', '<div style="margin-top:4px">' + b + '</div>'); } else el.insertAdjacentHTML('beforeend', ' ' + b); });
+  if(S.briefRegion){ const R = S.briefRegion;
+    $$('tr[data-rg]', body).forEach(tr => { if(!tr.dataset.rg.split(/\s+/).includes(R)) tr.style.display = 'none'; });
+    $$('.part', body).forEach(part => { let cur = null, any = false;
+      [...part.children].forEach(el => { if(el.tagName === 'H3') cur = el.dataset.rg || null; if(el.tagName === 'H3' || cur){ const show = !cur || cur.split(/\s+/).includes(R); el.style.display = show ? '' : 'none'; if(show && el.tagName === 'H3') any = true; } });
+      if(!any && $$('h3', part).length && !$$('tr[data-rg]', part).length) part.style.display = 'none'; });
+    body.insertAdjacentHTML('afterbegin', `<div class="note" style="margin-bottom:14px">只显示与 <b>${R} · ${rgZh(R)}</b> 相关的段落。<a href="javascript:void 0" id="brAll">显示全部</a></div>`);
+    const ba = $('#brAll'); if(ba) ba.onclick = () => { S.briefRegion = null; render(); }; }
   linkIndicators(body, '.part');
 }};
 function vbars(el, title, data, fmt){
@@ -349,7 +405,7 @@ PAGES.news = {crumb:'News Feed', render(){
   <div class="chips" style="margin-bottom:14px"><button class="chip ${S.feedTab === 'curated' ? 'on' : ''}" data-tab="curated">已分析事件 <span class="n">${ev.length}</span></button><button class="chip ${S.feedTab === 'raw' ? 'on' : ''}" data-tab="raw">官方原始更新（pipeline）<span class="n">${feeds.length}</span></button></div>
   <section class="card ${S.feedTab === 'raw' ? 'hidden' : ''}">
     <div class="bigsearch">${ic('search', 20)}<input id="fq" placeholder="试试 NVIDIA / RCF / CPI / AI capex / 零售"></div>
-    <div class="filters">${sel('fSource', 'Source', [...new Set(ev.flatMap(e => (e.sources || []).map(s => s.name)))].sort())}${sel('fGeo', 'Geography', opts('geography'))}${sel('fMarket', 'Market type', opts('market'))}${sel('fSector', 'Sector', SECTORS.map(x => x[0]))}
+    <div class="filters">${sel('fSource', 'Source', [...new Set(ev.flatMap(e => (e.sources || []).map(s => s.name)))].sort())}<div><label>Market</label><select class="inp" id="fGeo"><option value="">All markets</option>${REGIONS.map(r => `<option value="${r[0]}">${r[0]} · ${r[1]}</option>`).join('')}</select></div>${sel('fMarket', 'Market type', opts('market'))}${sel('fSector', 'Sector', SECTORS.map(x => x[0]))}
       ${sel('fCompany', 'Company', opts('companies', 1))}${sel('fTheme', 'Theme', opts('themes', 1))}<div><label>From</label><input type="date" class="inp" id="fFrom"></div><div><label>To</label><input type="date" class="inp" id="fTo"></div></div>
     <div style="display:flex;gap:10px;align-items:center;margin-top:16px;padding-top:14px;border-top:1px solid var(--line);flex-wrap:wrap"><div class="chips">${signals.map(s => `<button class="chip ${S.newsSignal === s ? 'on' : ''}" data-sig="${s}">${s === 'All' ? 'All signals' : s}</button>`).join('')}</div>
       <select class="inp" id="fVer" style="width:auto;margin-left:auto"><option value="">全部核实状态</option>${Object.entries(VER).map(([k, v]) => `<option value="${k}">${v[1]}</option>`).join('')}</select><button class="btn ghost" id="fReset">Reset filters</button></div>
@@ -359,6 +415,7 @@ PAGES.news = {crumb:'News Feed', render(){
   <div class="${S.feedTab === 'raw' ? '' : 'hidden'}">${rawFeedHTML(feeds)}</div>`;
 }, after(){
   $$('[data-tab]').forEach(c => c.onclick = () => { S.feedTab = c.dataset.tab; render(); });
+  $$('[data-rr]').forEach(c => c.onclick = () => { S.rawRegion = c.dataset.rr || null; render(); });
   $$('[data-sig]').forEach(c => c.onclick = () => { S.newsSignal = c.dataset.sig; $$('[data-sig]').forEach(x => x.classList.toggle('on', x === c)); draw(); });
   const ids = ['fq', 'fSource', 'fGeo', 'fMarket', 'fSector', 'fCompany', 'fTheme', 'fFrom', 'fTo', 'fVer', 'fSaved'];
   ids.forEach(i => { const el = document.getElementById(i); if(el) el.oninput = el.onchange = draw; });
@@ -368,7 +425,7 @@ PAGES.news = {crumb:'News Feed', render(){
     const v = i => (document.getElementById(i) || {}).value || '';
     const q = v('fq').toLowerCase();
     list = allEvents().filter(e => (S.newsSignal === 'All' || e.category === S.newsSignal || e.market === S.newsSignal)
-      && (!v('fSource') || (e.sources || []).some(s => s.name === v('fSource'))) && (!v('fGeo') || e.geography === v('fGeo')) && (!v('fMarket') || e.market === v('fMarket'))
+      && (!v('fSource') || (e.sources || []).some(s => s.name === v('fSource'))) && (!v('fGeo') || regionsOf(e).includes(v('fGeo'))) && (!v('fMarket') || e.market === v('fMarket'))
       && (!v('fSector') || sectorsOf(e).includes(v('fSector'))) && (!v('fCompany') || (e.companies || []).includes(v('fCompany'))) && (!v('fTheme') || (e.themes || []).includes(v('fTheme')))
       && (!v('fFrom') || e.date >= v('fFrom')) && (!v('fTo') || e.date <= v('fTo')) && (!v('fVer') || e.verification === v('fVer'))
       && (!$('#fSaved').checked || S.saved.includes(e.id))
@@ -382,10 +439,12 @@ PAGES.news = {crumb:'News Feed', render(){
   $('#fExport').onclick = () => download('market-desk-events-' + S.asOf + '.json', JSON.stringify(list, null, 2), 'application/json');
   draw();
 }};
-function rawFeedHTML(feeds){
-  if(!feeds.length) return `<div class="empty">还没有 pipeline 抓取的官方原始更新。<br>部署到 GitHub 并启用 Actions 后，每天 09:30 / 15:30（London）会自动抓取 Fed、BoE、ECB、BLS、ONS、SEC、BIS 等官方 RSS，写入 <code>data/feeds.json</code>。</div>`;
-  return `<div class="muted small" style="margin-bottom:10px">${esc(D.feeds.generated ? '抓取于 ' + fmtLondon(D.feeds.generated) : '')} · 原始条目，尚未经过人工核实分析。${D.feeds.errors && D.feeds.errors.length ? ' · ' + D.feeds.errors.length + ' 个来源抓取失败（见来源状态）' : ''}</div>
-  <div class="grid g2">${feeds.slice(0, 120).map(f => `<article class="ncard"><div class="top">${esc(f.source)} · ${esc((f.published || '').slice(0, 16).replace('T', ' '))}<span style="margin-left:auto">${verTag('raw')}</span></div>
+function rawFeedHTML(feedsAll){
+  const feeds = S.rawRegion ? feedsAll.filter(f => (f.region || 'INTL') === S.rawRegion) : feedsAll;
+  const chips = `<div class="chips" style="margin-bottom:12px"><button class="chip ${!S.rawRegion ? 'on' : ''}" data-rr="">All</button>${REGIONS.map(r => `<button class="chip ${S.rawRegion === r[0] ? 'on' : ''}" data-rr="${r[0]}">${r[0]} · ${r[1]}<span class="n">${feedsAll.filter(f => (f.region || 'INTL') === r[0]).length}</span></button>`).join('')}</div>`;
+  if(!feedsAll.length) return `<div class="empty">还没有 pipeline 抓取的官方原始更新。<br>部署到 GitHub 并启用 Actions 后，每天 09:30 / 15:30（London）会自动抓取 Fed、BoE、ECB、BLS、ONS、SEC、BIS 等官方 RSS，写入 <code>data/feeds.json</code>。</div>`;
+  return chips + `<div class="muted small" style="margin-bottom:10px">${esc(D.feeds.generated ? '抓取于 ' + fmtLondon(D.feeds.generated) : '')} · 原始条目，尚未经过人工核实分析。${D.feeds.errors && D.feeds.errors.length ? ' · ' + D.feeds.errors.length + ' 个来源抓取失败（见来源状态）' : ''}</div>
+  <div class="grid g2">${feeds.slice(0, 120).map(f => `<article class="ncard"><div class="top">${rgBadge(f.region || 'INTL')} ${esc(f.source)} · ${esc((f.published || '').slice(0, 16).replace('T', ' '))}<span style="margin-left:auto">${verTag('raw')}</span></div>
     <h3><span>${esc(f.title)}</span></h3>${f.summary_zh ? `<div class="sum">${esc(f.summary_zh)}</div><div class="tiny muted">AI 摘要（${esc(f.summary_model || 'GPT')}）· 与原文分开存储</div>` : (f.summary ? `<div class="sum">${esc(f.summary.slice(0, 260))}</div>` : '')}
     <div class="foot"><span class="tag grey">${esc(f.category || 'Official')}</span><span style="margin-left:auto"></span>${f.link ? `<a class="btn sm" href="${esc(f.link)}" target="_blank" rel="noopener">原文 ↗</a>` : ''}</div></article>`).join('')}</div>`;
 }
@@ -401,7 +460,7 @@ PAGES.markets = {crumb:'Markets', render(){
     <span class="muted small" style="margin-left:auto">状态：<span class="dot ${D.market.status === 'live' ? '' : 'amber'}"></span> ${esc(D.market.generator || '')}</span></div>
   ${groups.map(g => `<section class="card"><div class="card-h"><h2>${esc(g)}</h2></div><div class="tbl-wrap"><table class="t"><tr><th>Indicator</th><th class="n">Latest</th><th class="n">Previous</th><th class="n">Change</th><th>History</th><th>As-of</th><th>Source</th><th>Status</th></tr>
     ${items.filter(i => i.group === g).map(i => { const c = chgOf(i); const st = i.value == null && !i.text ? ['grey', '未获取'] : (i.asof && daysBetween(String(i.asof).slice(0, 10), londonDate()) > 1 ? ['amber', 'Stale'] : ['', 'Fresh']);
-      return `<tr data-chart="${esc(i.id)}" style="cursor:pointer" title="点击查看走势"><td><b>${i.indicator ? `<span class="ind" data-ind="${i.indicator}">${esc(i.name)}</span>` : esc(i.name)}</b><div class="tiny muted">${esc(i.symbol || '')}</div></td><td class="n">${fmtVal(i)}</td><td class="n">${fmtPrev(i)}</td><td class="n">${c ? `<span class="${c.dir}">${c.txt}</span>` : '—'}</td>
+      return `<tr data-chart="${esc(i.id)}" style="cursor:pointer" title="点击查看走势"><td><b>${i.indicator ? `<span class="ind" data-ind="${i.indicator}">${esc(i.name)}</span>` : esc(i.name)}</b><div class="tiny muted">${i.region ? rgBadge(i.region) + ' ' : ''}${esc(i.symbol || '')}</div></td><td class="n">${fmtVal(i)}</td><td class="n">${fmtPrev(i)}</td><td class="n">${c ? `<span class="${c.dir}">${c.txt}</span>` : '—'}</td>
         <td>${spark(i.history)}</td><td class="small">${esc(fmtAsof(i.asof))}${i.prev_asof ? `<div class="tiny muted">vs ${esc(i.prev_asof)}</div>` : ''}</td><td class="small">${esc(i.source || '')}${i.session ? `<div class="tiny muted">${esc(i.session)}</div>` : ''}${i.note ? `<div class="tiny muted">${esc(i.note)}</div>` : ''}</td><td><span class="ver"><span class="dot ${st[0]}"></span>${st[1]}</span></td></tr>`; }).join('')}
   </table></div></section>`).join('')}
   <div class="grid g2" style="margin-top:18px">
@@ -612,7 +671,7 @@ PAGES.calendar = {crumb:'Market Calendar', render(){
   $$('[data-mv]').forEach(b => b.onclick = () => { const v = +b.dataset.mv; if(!v){ S.calMonth = londonDate().slice(0, 7); } else { const [y, m] = S.calMonth.split('-').map(Number); const d = new Date(Date.UTC(y, m - 1 + v, 1)); S.calMonth = d.toISOString().slice(0, 7); } render(); });
   $$('[data-day]').forEach(c => c.onclick = () => { S.calSel = c.dataset.day; render(); setTimeout(() => { const s = $$('#view section.card')[1]; if(s) s.scrollIntoView({behavior:'smooth', block:'start'}); }, 30); });
 }};
-const calRows = list => list.length ? `<div class="tbl-wrap"><table class="t"><tr><th>Date / Time</th><th>Country</th><th>Event</th><th>Previous</th><th>Consensus</th><th>Why it matters</th><th>Status</th></tr>${list.map(c => `<tr><td class="small num">${esc(c.date)} ${esc(c.time)}</td><td>${esc(c.country)}</td><td><span style="display:inline-block;width:8px;height:8px;border-radius:2px;background:${CAL_COL[c.type] || '#999'};margin-right:6px"></span>${c.indicator ? `<span class="ind" data-ind="${c.indicator}">${esc(c.event)}</span>` : esc(c.event)}</td><td class="small">${esc(c.prev)}</td><td class="small">${esc(c.consensus)}</td><td class="small">${esc(c.why)}</td><td><span class="tag ${/已发生/.test(c.status) ? 'grey' : /待|预计/.test(c.status) ? 'warn' : ''}">${esc(c.status)}</span></td></tr>`).join('')}</table></div>` : '';
+const calRows = list => list.length ? `<div class="tbl-wrap"><table class="t"><tr><th>Date / Time</th><th>Market</th><th>Event</th><th>Previous</th><th>Consensus</th><th>Why it matters</th><th>Status</th></tr>${list.map(c => `<tr><td class="small num">${esc(c.date)} ${esc(c.time)}</td><td>${rgBadge(rgOfCountry(c.country))}</td><td><span style="display:inline-block;width:8px;height:8px;border-radius:2px;background:${CAL_COL[c.type] || '#999'};margin-right:6px"></span>${c.indicator ? `<span class="ind" data-ind="${c.indicator}">${esc(c.event)}</span>` : esc(c.event)}</td><td class="small">${esc(c.prev)}</td><td class="small">${esc(c.consensus)}</td><td class="small">${esc(c.why)}</td><td><span class="tag ${/已发生/.test(c.status) ? 'grey' : /待|预计/.test(c.status) ? 'warn' : ''}">${esc(c.status)}</span></td></tr>`).join('')}</table></div>` : '';
 
 /* ---------- My Finance Book ---------- */
 PAGES.book = {crumb:'My Finance Book', render(){
@@ -697,7 +756,7 @@ PAGES.sources = {crumb:'Sources & Updates', render(){
     <div class="stat"><div class="l">手动触发</div><div class="v txt">${S.settings.repo ? `<a href="https://github.com/${esc(S.settings.repo)}/actions/workflows/update.yml" target="_blank" rel="noopener">Run workflow ↗</a>` : '—'}</div><div class="small muted" style="margin-top:6px">${S.settings.repo ? esc(S.settings.repo) : '在设置里填写 GitHub 仓库名'}</div></div></div>
   ${f && f.errors && f.errors.length ? `<section class="card" style="margin-top:18px"><h2>抓取失败的来源</h2>${f.errors.map(e => `<div class="list-row"><span class="dot red" style="margin-top:8px"></span><div class="b"><b>${esc(e.source)}</b><div class="small muted">${esc(e.error)}</div></div></div>`).join('')}</section>` : ''}
   <section class="card" style="margin-top:18px"><h2>Implementation status</h2><div class="cs">什么已经能用、什么在等凭证、什么受数据授权限制</div><table class="t" style="margin-top:10px">${impl.map(r => `<tr><td>${esc(r[0])}</td><td><span class="tag ${r[2]}">${esc(r[1])}</span></td></tr>`).join('')}</table></section>
-  ${D.sources.map(t => `<section class="card"><div class="card-h"><h2>Tier ${t.tier} · ${esc(t.tierName)}</h2></div><table class="t"><tr><th>Source</th><th>用途</th><th>Access</th><th>Status</th></tr>${t.items.map(i => `<tr><td><b>${esc(i.name)}</b></td><td class="small">${esc(i.use)}</td><td class="small">${esc(i.access)}</td><td><span class="ver"><span class="dot ${i.status === 'connector' ? '' : i.status === 'credentials' ? 'red' : 'amber'}"></span>${esc(statusLabel(i.status))}</span></td></tr>`).join('')}</table></section>`).join('')}
+  ${D.sources.map(t => `<section class="card"><div class="card-h"><h2>Tier ${t.tier} · ${esc(t.tierName)}</h2></div><table class="t"><tr><th>Source</th><th>Market</th><th>用途</th><th>Access</th><th>Status</th></tr>${t.items.map(i => `<tr><td><b>${esc(i.name)}</b></td><td>${i.region && i.region !== 'ALL' ? rgBadge(i.region) : '<span class="tiny muted">ALL</span>'}</td><td class="small">${esc(i.use)}</td><td class="small">${esc(i.access)}</td><td><span class="ver"><span class="dot ${i.status === 'connector' ? '' : i.status === 'credentials' ? 'red' : 'amber'}"></span>${esc(statusLabel(i.status))}</span></td></tr>`).join('')}</table></section>`).join('')}
   <section class="card"><h2>核实规则</h2><p>重要数字都标来源、日期、比较口径；区分 Verified Facts / Market Expectations / Reported Views / Interpretation / Scenarios。Newsletter 只用于发现线索，关键事实需一手来源或独立可靠来源确认。拿不到的数据显示“未获取 / 未披露”，不补数字。</p></section>`;
 }};
 
@@ -938,7 +997,7 @@ function retrieve(q){
 function contextBlock(q){
   const evs = retrieve(q), inds = findIndicators(q).slice(0, 4).map(id => D.indById[id]), b = latestBriefing();
   return `【看板数据，截至 ${S.asOf}（London）】\n` + (b ? `最近简报：${b.date} ${b.title}；Regime：${b.regime ? b.regime.label : '—'}\n` : '') +
-    evs.map(e => `[${e.id}] ${e.date}｜${e.category}｜核实：${(VER[e.verification] || [0, e.verification])[1]}｜来源：${srcLine(e)}\n标题：${e.title}\nFacts：${e.facts || e.summary}\nInterpretation：${e.interpretation || ''}\nSo What：${e.so_what || ''}`).join('\n\n') +
+    evs.map(e => `[${e.id}] ${e.date}｜${regionsOf(e).join('/')}｜${e.category}｜核实：${(VER[e.verification] || [0, e.verification])[1]}｜来源：${srcLine(e)}\n标题：${e.title}\nFacts：${e.facts || e.summary}\nInterpretation：${e.interpretation || ''}\nSo What：${e.so_what || ''}`).join('\n\n') +
     (inds.length ? '\n\n【相关指标】\n' + inds.map(i => `${i.code}（${i.en}，${i.zh}）：${i.def_zh} 频率：${i.frequency}。最新：${i.latest ? i.latest.period + ' ' + i.latest.actual + '（预期 ' + i.latest.consensus + '，前值 ' + i.latest.previous + '）' : '未入库'}`).join('\n') : '') +
     '\n\n【未来 7 天日历】\n' + D.calendar.filter(c => c.date >= S.asOf && c.date <= addDays(S.asOf, 7)).map(c => `${c.date} ${c.time} ${c.event}（预期 ${c.consensus}）`).join('\n');
 }

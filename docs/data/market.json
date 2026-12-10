@@ -1833,7 +1833,8 @@
      "2026-12-09",
      7258.069824
     ]
-   ]
+   ],
+   "region": "US"
   },
   {
    "group": "Equities",
@@ -3665,7 +3666,8 @@
      "2026-12-09",
      24063.380859
     ]
-   ]
+   ],
+   "region": "US"
   },
   {
    "group": "Equities",
@@ -5497,7 +5499,8 @@
      "2026-12-09",
      50735.171875
     ]
-   ]
+   ],
+   "region": "US"
   },
   {
    "group": "Equities",
@@ -7345,7 +7348,8 @@
      "2026-12-10",
      10957.200195
     ]
-   ]
+   ],
+   "region": "UK"
   },
   {
    "group": "Equities",
@@ -9181,7 +9185,8 @@
      "2026-12-10",
      652.419983
     ]
-   ]
+   ],
+   "region": "INTL"
   },
   {
    "group": "Equities",
@@ -10961,7 +10966,8 @@
      "2026-12-10",
      59814.039062
     ]
-   ]
+   ],
+   "region": "INTL"
   },
   {
    "group": "Equities",
@@ -12761,7 +12767,8 @@
      "2026-12-10",
      22424.429688
     ]
-   ]
+   ],
+   "region": "HK"
   },
   {
    "group": "Rates",
@@ -12773,7 +12780,8 @@
    "asof": "2026-12-09",
    "source": "Federal Reserve · FOMC statement",
    "note": "12月9日加息 25bps（此前 3.75%–4.00%），投票 12-0",
-   "indicator": "fedfunds"
+   "indicator": "fedfunds",
+   "region": "US"
   },
   {
    "group": "Rates",
@@ -12783,7 +12791,8 @@
    "unit": "%",
    "asof": "2026-12-07",
    "source": "Bank of England",
-   "indicator": "bankrate"
+   "indicator": "bankrate",
+   "region": "UK"
   },
   {
    "group": "Rates",
@@ -14735,7 +14744,8 @@
      4.78
     ]
    ],
-   "session": "End-of-day"
+   "session": "End-of-day",
+   "region": "US"
   },
   {
    "group": "Rates",
@@ -16687,7 +16697,8 @@
      4.92
     ]
    ],
-   "session": "End-of-day"
+   "session": "End-of-day",
+   "region": "US"
   },
   {
    "group": "Rates",
@@ -16695,7 +16706,8 @@
    "name": "UK 10Y Gilt",
    "value": null,
    "unit": "%",
-   "source": "未入库"
+   "source": "未入库",
+   "region": "UK"
   },
   {
    "group": "Rates",
@@ -18646,7 +18658,8 @@
    ],
    "unit": "%",
    "source": "U.S. Treasury · official daily par yield curve",
-   "session": "End-of-day"
+   "session": "End-of-day",
+   "region": "US"
   },
   {
    "group": "FX",
@@ -20546,7 +20559,8 @@
      "2026-12-10",
      1.302185
     ]
-   ]
+   ],
+   "region": "UK"
   },
   {
    "group": "FX",
@@ -22446,7 +22460,8 @@
      "2026-12-10",
      1.086838
     ]
-   ]
+   ],
+   "region": "INTL"
   },
   {
    "group": "FX",
@@ -24346,7 +24361,8 @@
      "2026-12-10",
      161.167007
     ]
-   ]
+   ],
+   "region": "INTL"
   },
   {
    "group": "FX",
@@ -26246,7 +26262,8 @@
      "2026-12-10",
      6.6614
     ]
-   ]
+   ],
+   "region": "CN"
   },
   {
    "group": "FX",
@@ -28086,7 +28103,8 @@
      "2026-12-10",
      104.779999
     ]
-   ]
+   ],
+   "region": "US"
   },
   {
    "group": "Commodities",
@@ -29926,7 +29944,8 @@
      "2026-12-10",
      90.099998
     ]
-   ]
+   ],
+   "region": "INTL"
   },
   {
    "group": "Commodities",
@@ -31766,7 +31785,8 @@
      "2026-12-10",
      82.339996
     ]
-   ]
+   ],
+   "region": "US"
   },
   {
    "group": "Commodities",
@@ -33606,7 +33626,8 @@
      "2026-12-10",
      3812.699951
     ]
-   ]
+   ],
+   "region": "INTL"
   },
   {
    "group": "Commodities",
@@ -35446,7 +35467,8 @@
      "2026-12-10",
      5.631
     ]
-   ]
+   ],
+   "region": "INTL"
   },
   {
    "group": "Credit & Vol",
@@ -35454,7 +35476,8 @@
    "name": "IG Credit Spread",
    "value": null,
    "source": "未获取可靠收盘数据（需 FRED API key 或 ICE 授权）",
-   "indicator": "creditspread"
+   "indicator": "creditspread",
+   "region": "US"
   },
   {
    "group": "Credit & Vol",
@@ -35462,7 +35485,8 @@
    "name": "HY Credit Spread",
    "value": null,
    "source": "未获取可靠收盘数据",
-   "indicator": "creditspread"
+   "indicator": "creditspread",
+   "region": "US"
   },
   {
    "group": "Credit & Vol",
@@ -37310,7 +37334,8 @@
      "2026-12-10",
      21.309999
     ]
-   ]
+   ],
+   "region": "US"
   }
  ],
  "watch": [],
