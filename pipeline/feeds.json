@@ -1,0 +1,12 @@
+[
+ {"name":"Federal Reserve","url":"https://www.federalreserve.gov/feeds/press_all.xml","tier":1,"category":"Central bank"},
+ {"name":"Bank of England","url":"https://www.bankofengland.co.uk/rss/news","tier":1,"category":"Central bank"},
+ {"name":"European Central Bank","url":"https://www.ecb.europa.eu/rss/press.html","tier":1,"category":"Central bank"},
+ {"name":"BLS","url":"https://www.bls.gov/feed/bls_latest.rss","tier":1,"category":"Economic data"},
+ {"name":"BEA","url":"https://apps.bea.gov/rss/rss.xml","tier":1,"category":"Economic data"},
+ {"name":"HM Treasury (GOV.UK)","url":"https://www.gov.uk/government/organisations/hm-treasury.atom","tier":1,"category":"Policy"},
+ {"name":"SEC press releases","url":"https://www.sec.gov/news/pressreleases.rss","tier":1,"category":"Regulation"},
+ {"name":"CNBC Top News","url":"https://www.cnbc.com/id/100003114/device/rss/rss.html","tier":2,"category":"News"},
+ {"name":"TechCrunch","url":"https://techcrunch.com/feed/","tier":7,"category":"AI / Tech","max":15},
+ {"name":"36氪","url":"https://36kr.com/feed","tier":3,"category":"AI / Tech","max":15}
+]
