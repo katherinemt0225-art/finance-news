@@ -29,6 +29,8 @@ jobs:
       - name: Run pipeline
         env:
           CRON: ${{ github.event.schedule }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}

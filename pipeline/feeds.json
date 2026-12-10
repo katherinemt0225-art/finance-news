@@ -96,7 +96,8 @@
   "tier": 1,
   "category": "Policy",
   "region": "HK",
-  "max": 15
+  "max": 60,
+  "include": "(?i)financ|econom|monetary|HKMA|SFC|securities|stock|market|bank|insurance|fund|invest|IPO|listing|trade|export|import|GDP|inflation|CPI|unemploy|retail sales|property|land sale|budget|tax|bond|green bond|fintech|stablecoin|tokeni|RMB|renminbi|Treasury|Financial Secretary|Exchange Fund|interest rate|Chief Executive.*(economy|finance)"
  },
  {
   "name": "HK markets · Reuters/SCMP/Bloomberg (via Google News)",

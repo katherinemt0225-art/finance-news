@@ -22,7 +22,7 @@ const daysBetween = (a, b) => Math.round((new Date(b + 'T12:00:00Z') - new Date(
 
 /* ---------- state ---------- */
 const S = {
-  settings: Object.assign({key:'', model:'gpt-4o-mini', base:'https://api.openai.com/v1', level:'mix', theme:'light', name:'K', repo:''}, LS.get('md.settings', {})),
+  settings: Object.assign({provider:'claude', ckey:'', cmodel:'claude-sonnet-5-5', key:'', model:'gpt-4o-mini', base:'https://api.openai.com/v1', level:'mix', theme:'light', name:'K', repo:''}, LS.get('md.settings', {})),
   book: LS.get('md.book', LS.get('fnd.book', [])),       // migrate old v1 book
   watch: LS.get('md.watch', []),
   saved: LS.get('md.saved', []),
@@ -208,7 +208,7 @@ function evCard(e, open){
     <div class="src-line"><span>来源</span>${(e.sources || []).map(x => x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>` : `<b>${esc(x.name)}</b>`).join(' · ') || '—'}</div>
     <div class="ex ${open ? '' : 'hidden'}">${blocks(e)}</div>
     <div class="foot"><span class="tag">${esc(e.category)}</span>${sectorsOf(e).map(x => `<span class="small muted">${esc(secZh(x))}</span>`).join(' · ')}${(e.companies || []).slice(0, 3).map(c => `<span class="tag grey">${esc(c)}</span>`).join('')}
-      <span style="margin-left:auto"></span><button class="btn sm" data-toggle>${open ? '收起' : '展开分析'}</button><button class="btn sm" data-askev="${esc(e.id)}">问 GPT</button></div>
+      <span style="margin-left:auto"></span><button class="btn sm" data-toggle>${open ? '收起' : '展开分析'}</button><button class="btn sm" data-askev="${esc(e.id)}">问 AI</button></div>
   </article>`;
 }
 function bindCards(root = $('#view')){
@@ -330,7 +330,7 @@ PAGES.briefing = {crumb:'Daily Briefing', render(){
   return pageHead('Daily Briefing', '每日简报 · Facts → Interpretation → So What → What to Watch') + `
     <div class="chips" style="margin-bottom:16px">${D.briefings.map(b => `<button class="chip ${b.date === sel ? 'on' : ''}" data-bd="${b.date}">${esc(b.date)}</button>`).join('')}
       <span style="width:16px"></span><button class="chip ${!S.briefRegion ? 'on' : ''}" data-brg="">全部市场</button>${REGIONS.map(r => `<button class="chip ${S.briefRegion === r[0] ? 'on' : ''}" data-brg="${r[0]}">${r[0]} · ${r[1]}</button>`).join('')}
-      <button class="chip" id="genBrief">✦ 用 GPT 生成“今天我要知道什么”</button></div>
+      <button class="chip" id="genBrief">✦ 让 AI 回答“今天我要知道什么”</button></div>
     <div class="bwrap"><div class="brief" id="briefBody"><div class="muted"><span class="spin"></span>载入简报…</div></div><nav class="btoc" id="btoc"></nav></div>`;
 }, async after(){
   $$('[data-bd]').forEach(c => c.onclick = () => { S.briefDate = c.dataset.bd; render(); });
@@ -833,10 +833,16 @@ PAGES.sources = {crumb:'Sources & Updates', render(){
 PAGES.settings = {crumb:'Settings', render(){
   const s = S.settings;
   return pageHead('Settings', 'GPT 与偏好设置') + `
-  <div class="grid g2"><section class="card"><h2>GPT 设置</h2><p class="small muted">API Key 只保存在这台设备的浏览器里（localStorage），不会写进 GitHub 仓库，只发送给你填的 API 地址。仓库是公开的，千万不要把 key 写进代码。</p>
-    <label class="small muted">OpenAI API Key</label><input class="inp" id="sKey" type="password" value="${esc(s.key)}" placeholder="sk-..." autocomplete="off">
-    <label class="small muted" style="display:block;margin-top:12px">模型</label><input class="inp" id="sModel" value="${esc(s.model)}" list="mdl"><datalist id="mdl"><option value="gpt-4o-mini"><option value="gpt-4o"><option value="gpt-4.1-mini"><option value="gpt-4.1"></datalist>
-    <label class="small muted" style="display:block;margin-top:12px">API Base URL</label><input class="inp" id="sBase" value="${esc(s.base)}">
+  <div class="grid g2"><section class="card"><h2>AI 设置</h2><p class="small muted">问答、Finance Book 词条整理和标题翻译都用这里的模型。Key 只保存在这台设备的浏览器里，不会写进 GitHub 仓库。</p>
+    <label class="small muted">使用哪个模型</label><div class="seg" id="sProv"><button data-p="claude" class="${s.provider !== 'openai' ? 'on' : ''}">Claude（Anthropic）</button><button data-p="openai" class="${s.provider === 'openai' ? 'on' : ''}">GPT（OpenAI）</button></div>
+    <div id="pClaude" class="${s.provider === 'openai' ? 'hidden' : ''}">
+      <label class="small muted" style="display:block;margin-top:12px">Anthropic API Key</label><input class="inp" id="sCKey" type="password" value="${esc(s.ckey)}" placeholder="sk-ant-..." autocomplete="off">
+      <div class="tiny muted">在 console.anthropic.com → API Keys 创建。API 按用量计费，和 claude.ai 的订阅是分开的；建议在 Console 里设置每月花费上限。</div>
+      <label class="small muted" style="display:block;margin-top:12px">Claude 模型</label><select class="inp" id="sCModel"><option value="claude-sonnet-5-5">Claude Sonnet 5.5（推荐：质量和成本平衡）</option><option value="claude-haiku-5-5">Claude Haiku 5.5（最快最便宜）</option><option value="claude-opus-5-5">Claude Opus 5.5（最强，最贵）</option></select></div>
+    <div id="pOpenAI" class="${s.provider === 'openai' ? '' : 'hidden'}">
+      <label class="small muted" style="display:block;margin-top:12px">OpenAI API Key</label><input class="inp" id="sKey" type="password" value="${esc(s.key)}" placeholder="sk-..." autocomplete="off">
+      <label class="small muted" style="display:block;margin-top:12px">模型</label><input class="inp" id="sModel" value="${esc(s.model)}" list="mdl"><datalist id="mdl"><option value="gpt-4o-mini"><option value="gpt-4o"><option value="gpt-4.1-mini"><option value="gpt-4.1"></datalist>
+      <label class="small muted" style="display:block;margin-top:12px">API Base URL</label><input class="inp" id="sBase" value="${esc(s.base)}"></div>
     <label class="small muted" style="display:block;margin-top:12px">解释风格</label><select class="inp" id="sLevel"><option value="mix">中英混合（中文讲解 + 保留英文术语）</option><option value="zh">以中文为主</option><option value="en">以英文为主</option></select>
     <div style="display:flex;gap:10px;margin-top:16px;align-items:center"><button class="btn pri" id="sSave">保存</button><button class="btn" id="sTest">测试连接</button><span id="sOut" class="small"></span></div></section>
   <section class="card"><h2>偏好</h2>
@@ -848,15 +854,15 @@ PAGES.settings = {crumb:'Settings', render(){
     <h2 style="margin-top:24px">数据备份</h2><p class="small muted">Finance Book、收藏、Watchlist、研究笔记都存在浏览器里。换设备前导出，到新设备导入。</p>
     <div style="display:flex;gap:10px"><button class="btn" id="sExp">导出全部个人数据</button><label class="btn">导入<input type="file" id="sImp" accept=".json" hidden></label></div></section></div>`;
 }, after(){
-  $('#sLevel').value = S.settings.level;
-  const read = () => Object.assign(S.settings, {key: $('#sKey').value.trim(), model: $('#sModel').value.trim() || 'gpt-4o-mini', base: $('#sBase').value.trim() || 'https://api.openai.com/v1', level: $('#sLevel').value, name: $('#sName').value.trim() || 'K', repo: $('#sRepo').value.trim()});
+  $('#sLevel').value = S.settings.level; $('#sCModel').value = S.settings.cmodel || 'claude-sonnet-5-5';
+  $$('#sProv button').forEach(b => b.onclick = () => { $$('#sProv button').forEach(x => x.classList.toggle('on', x === b)); $('#pClaude').classList.toggle('hidden', b.dataset.p !== 'claude'); $('#pOpenAI').classList.toggle('hidden', b.dataset.p !== 'openai'); });
+  const read = () => Object.assign(S.settings, {provider: ($('#sProv .on') || {}).dataset ? $('#sProv .on').dataset.p : 'claude', ckey: $('#sCKey').value.trim(), cmodel: $('#sCModel').value, key: $('#sKey').value.trim(), model: $('#sModel').value.trim() || 'gpt-4o-mini', base: $('#sBase').value.trim() || 'https://api.openai.com/v1', level: $('#sLevel').value, name: $('#sName').value.trim() || 'K', repo: $('#sRepo').value.trim()});
   $('#sSave').onclick = () => { read(); save('settings'); applyProfile(); toast('已保存'); };
   $('#sTest').onclick = async () => { read(); const o = $('#sOut'); o.innerHTML = '<span class="spin"></span>测试中…';
-    try{ const r = await fetch(S.settings.base.replace(/\/$/, '') + '/chat/completions', {method:'POST', headers:{'Content-Type':'application/json', 'Authorization':'Bearer ' + S.settings.key}, body: JSON.stringify({model:S.settings.model, messages:[{role:'user', content:'Reply OK'}], max_tokens:5})});
-      if(!r.ok) throw new Error(await apiErr(r)); o.innerHTML = '<span class="up">✓ 连接成功</span>'; }catch(e){ o.innerHTML = '<span class="down">✗ ' + esc(e.message) + '</span>'; } };
+    try{ await llmJSON('回复 {"ok":true}', 'ping', 20); o.innerHTML = '<span class="up">✓ ' + aiName() + ' 连接成功</span>'; }catch(e){ o.innerHTML = '<span class="down">✗ ' + esc(e.message) + '</span>'; } };
   $$('#sGloss button').forEach(b => b.onclick = () => { S.settings.gloss = b.dataset.g === '1'; save('settings'); toast('已' + (S.settings.gloss ? '开启' : '关闭') + '中英对照'); });
   $$('#sTheme button').forEach(b => b.onclick = () => { setTheme(b.dataset.t); $$('#sTheme button').forEach(x => x.classList.toggle('on', x === b)); });
-  $('#sExp').onclick = () => download('market-desk-backup-' + londonDate() + '.json', JSON.stringify({book:S.book, saved:S.saved, watch:S.watch, notes:S.notes, settings:Object.assign({}, S.settings, {key:''})}, null, 2), 'application/json');
+  $('#sExp').onclick = () => download('market-desk-backup-' + londonDate() + '.json', JSON.stringify({book:S.book, saved:S.saved, watch:S.watch, notes:S.notes, settings:Object.assign({}, S.settings, {key:'', ckey:''})}, null, 2), 'application/json');
   $('#sImp').onchange = async e => { const f = e.target.files[0]; if(!f) return; try{ const d = JSON.parse(await f.text()); ['book', 'saved', 'watch', 'notes'].forEach(k => { if(Array.isArray(d[k])){ S[k] = d[k]; save(k); } }); toast('导入完成'); renderNav(); }catch(err){ toast('导入失败'); } };
 }};
 
@@ -942,16 +948,13 @@ function ttl(f, linkStyle){
 }
 let tzBusy = false;
 async function translateVisible(){
-  if(tzBusy || !S.settings.key) return;
-  const els = $$('[data-tz]').filter(a => !TZ[a.dataset.tz] && !/[一-鿿]/.test(a.textContent)).slice(0, 60);
+  if(tzBusy || !hasKey()) return;
+  const els = $$('[data-tz]').filter(a => !TZ[a.dataset.tz] && !/[\u4e00-\u9fff]/.test(a.textContent)).slice(0, 60);
   if(!els.length) return;
   tzBusy = true;
   try{
-    const titles = els.map(a => a.textContent);
-    const r = await fetch(S.settings.base.replace(/\/$/, '') + '/chat/completions', {method:'POST', headers:{'Content-Type':'application/json', 'Authorization':'Bearer ' + S.settings.key},
-      body: JSON.stringify({model: S.settings.model, temperature: .1, response_format:{type:'json_object'}, messages:[{role:'system', content:'把每条英文财经新闻标题翻译成简洁的简体中文，保留公司名、ticker 和常用英文金融术语。只输出 JSON：{"t":[按原顺序的译文]}，数量与输入一致。'}, {role:'user', content: JSON.stringify(titles)}]})});
-    if(r.ok){ const out = JSON.parse((await r.json()).choices[0].message.content).t || [];
-      if(out.length === els.length){ els.forEach((a, i) => { TZ[a.dataset.tz] = out[i]; const orig = a.textContent; a.textContent = out[i]; if(!a.nextElementSibling || !a.nextElementSibling.classList.contains('no-gloss')) a.insertAdjacentHTML('afterend', `<div class="tiny muted no-gloss" style="margin-top:2px">${esc(orig)}</div>`); }); LS.set('md.tz', TZ); } }
+    const out = (await llmJSON('把每条英文财经新闻标题翻译成简洁的简体中文，保留公司名、ticker 和常用英文金融术语。输出 JSON：{"t":[按原顺序的译文]}，数量与输入一致。', JSON.stringify(els.map(a => a.textContent)), 4000)).t || [];
+    if(out.length === els.length){ els.forEach((a, i) => { TZ[a.dataset.tz] = out[i]; const orig = a.textContent; a.textContent = out[i]; if(!a.nextElementSibling || !a.nextElementSibling.classList.contains('no-gloss')) a.insertAdjacentHTML('afterend', `<div class="tiny muted no-gloss" style="margin-top:2px">${esc(orig)}</div>`); }); LS.set('md.tz', TZ); }
   }catch(e){}
   tzBusy = false;
 }
@@ -1064,7 +1067,7 @@ function indPopHTML(i){
     ${i.next ? `<div class="row"><div class="kv">Next release</div><b class="num">${esc(i.next)}</b> <span class="small muted">London</span></div>` : ''}
     ${i.chain ? `<div class="row"><div class="kv">Transmission · 传导</div><div class="chain">${i.chain.map(c => `<span>${esc(c)}</span>`).join('<i>→</i>')}</div></div>` : ''}
     ${i.watch ? `<div class="row"><div class="kv">Read alongside · 一起看</div><div class="small">${i.watch.map(esc).join(' · ')}</div></div>` : ''}
-    <div class="acts"><button class="btn sm pri" id="ipBook">收藏到 Finance Book</button><button class="btn sm" id="ipAsk">问 GPT</button><a class="btn sm" href="#/indicators/${i.id}" id="ipLib">指标库</a></div>
+    <div class="acts"><button class="btn sm pri" id="ipBook">收藏到 Finance Book</button><button class="btn sm" id="ipAsk">问 AI</button><a class="btn sm" href="#/indicators/${i.id}" id="ipLib">指标库</a></div>
   </div>`;
 }
 function showIndPop(id, rect){
@@ -1138,7 +1141,7 @@ function openDrawer(o){
   $$('#quick .chip').forEach(c => c.onclick = () => ask(c.textContent));
   $('#thread').innerHTML = '';
   $('#drawer').classList.add('open'); $('#scrim').style.display = 'block';
-  if(!S.settings.key) addMsg('err', '还没有设置 OpenAI API Key。请先到左侧「Settings」页填写，再回来提问。（指标卡和看板内容不需要 key 也能看）');
+  if(!hasKey()) addMsg('err', '还没有设置 ' + aiName() + ' 的 API Key。请先到左侧「Settings」页填写，再回来提问。（指标卡和看板内容不需要 key 也能看）');
   if(o.preset) ask(o.preset); else setTimeout(() => $('#dInput').focus(), 200);
 }
 function closeDrawer(){ $('#drawer').classList.remove('open'); $('#scrim').style.display = 'none'; }
@@ -1182,7 +1185,7 @@ function systemPrompt(){
 }
 async function ask(question){
   if(!convo || convo.busy) return;
-  if(!S.settings.key){ addMsg('err', '请先在「Settings」页填写 OpenAI API Key。'); return; }
+  if(!hasKey()){ addMsg('err', '请先在「Settings」页填写 ' + aiName() + ' 的 API Key。'); return; }
   $('#dInput').value = ''; addMsg('user', esc(question));
   const first = convo.messages.length === 0;
   const ctx = contextBlock(question + ' ' + (convo.text || '') + ' ' + (convo.context || ''));
@@ -1191,7 +1194,7 @@ async function ask(question){
   const out = addMsg('ai', '<span class="spin"></span>思考中…');
   convo.busy = true; $('#dSend').disabled = true;
   let answer = '';
-  try{ answer = await chatStream([{role:'system', content: systemPrompt()}, ...convo.messages], t => { out.innerHTML = md(t); $('#dBody').scrollTop = $('#dBody').scrollHeight; }); convo.messages.push({role:'assistant', content: answer}); }
+  try{ answer = await llmStream(systemPrompt(), convo.messages, t => { out.innerHTML = md(t); $('#dBody').scrollTop = $('#dBody').scrollHeight; }); convo.messages.push({role:'assistant', content: answer}); }
   catch(err){ out.className = 'msg err'; out.textContent = '出错了：' + err.message; convo.messages.pop(); convo.busy = false; $('#dSend').disabled = false; return; }
   convo.busy = false; $('#dSend').disabled = false;
   // indicator cards for any indicator that came up in the conversation
@@ -1203,6 +1206,29 @@ async function ask(question){
   try{ const e = await summarise(question, answer); const t = upsertTerm(e, {q: e.question_summary || question, raw: question, a: answer, at: new Date().toISOString(), section: convo.section || 'Ask AI', selected: convo.text || ''}); note.innerHTML = `✓ 已计入 My Finance Book：<b>${esc(t.term)}</b>${t.zh ? '（' + esc(t.zh) + '）' : ''}`; }
   catch(err){ note.className = 'msg err'; note.textContent = '整理 Key Term 失败：' + err.message; }
 }
+/* ---------- LLM layer: Claude (default) or OpenAI ---------- */
+const hasKey = () => S.settings.provider === 'openai' ? !!S.settings.key : !!S.settings.ckey;
+const aiName = () => S.settings.provider === 'openai' ? 'GPT' : 'Claude';
+async function llmStream(system, messages, onDelta){
+  if(S.settings.provider === 'openai') return chatStream([{role:'system', content: system}, ...messages], onDelta);
+  const res = await fetch('https://api.anthropic.com/v1/messages', {method:'POST', headers: claudeHeaders(), body: JSON.stringify({model: S.settings.cmodel || 'claude-sonnet-5-5', max_tokens: 1800, system, messages, stream: true})});
+  if(!res.ok) throw new Error(await apiErr(res));
+  const rd = res.body.getReader(), dec = new TextDecoder(); let buf = '', text = '';
+  for(;;){ const {done, value} = await rd.read(); if(done) break; buf += dec.decode(value, {stream: true}); const lines = buf.split('\n'); buf = lines.pop();
+    for(const line of lines){ if(!line.startsWith('data:')) continue; try{ const d = JSON.parse(line.slice(5)); if(d.type === 'content_block_delta' && d.delta && d.delta.text){ text += d.delta.text; onDelta(text); } else if(d.type === 'error') throw new Error(d.error && d.error.message); }catch(e){ if(e.message && !/JSON/.test(e.message)) throw e; } } }
+  return text;
+}
+function claudeHeaders(){ return {'content-type':'application/json', 'x-api-key': S.settings.ckey, 'anthropic-version':'2023-06-01', 'anthropic-dangerous-direct-browser-access':'true'}; }
+async function llmJSON(system, user, maxTokens){
+  if(S.settings.provider === 'openai'){
+    const r = await fetch(S.settings.base.replace(/\/$/, '') + '/chat/completions', {method:'POST', headers:{'Content-Type':'application/json', 'Authorization':'Bearer ' + S.settings.key},
+      body: JSON.stringify({model: S.settings.model, temperature: .2, response_format:{type:'json_object'}, messages:[{role:'system', content: system}, {role:'user', content: user}]})});
+    if(!r.ok) throw new Error(await apiErr(r)); return JSON.parse((await r.json()).choices[0].message.content);
+  }
+  const r = await fetch('https://api.anthropic.com/v1/messages', {method:'POST', headers: claudeHeaders(), body: JSON.stringify({model: S.settings.cmodel || 'claude-sonnet-5-5', max_tokens: maxTokens || 1200, system: system + '\n只输出一个 JSON 对象，不要任何其他文字。', messages:[{role:'user', content: user}]})});
+  if(!r.ok) throw new Error(await apiErr(r));
+  const t = ((await r.json()).content || []).map(c => c.text || '').join(''); const m = t.match(/\{[\s\S]*\}/); if(!m) throw new Error('模型没有返回 JSON'); return JSON.parse(m[0]);
+}
 async function chatStream(messages, onDelta){
   const res = await fetch(S.settings.base.replace(/\/$/, '') + '/chat/completions', {method:'POST', headers:{'Content-Type':'application/json', 'Authorization':'Bearer ' + S.settings.key}, body: JSON.stringify({model: S.settings.model, messages, stream: true, temperature: .3})});
   if(!res.ok) throw new Error(await apiErr(res));
@@ -1211,15 +1237,11 @@ async function chatStream(messages, onDelta){
     for(const line of lines){ const l = line.trim(); if(!l.startsWith('data:')) continue; const d = l.slice(5).trim(); if(d === '[DONE]') continue; try{ const c = JSON.parse(d).choices?.[0]?.delta?.content; if(c){ text += c; onDelta(text); } }catch(e){} } }
   return text;
 }
-async function apiErr(res){ let m = res.status + ' ' + res.statusText; try{ const j = await res.json(); if(j.error?.message) m = j.error.message; }catch(e){} if(res.status === 401) m = 'API Key 无效或已过期（401）。请到 Settings 检查。'; if(res.status === 429) m = '请求过多或额度不足（429）：' + m; return m; }
+async function apiErr(res){ let m = res.status + ' ' + res.statusText; try{ const j = await res.json(); if(j.error?.message) m = j.error.message; }catch(e){} if(res.status === 401) m = 'API Key 无效或已过期（401）。请到 Settings 检查。'; if(res.status === 529) m = 'Claude 暂时繁忙（529），稍后再试。'; if(res.status === 429) m = '请求过多或额度不足（429）：' + m; return m; }
 async function summarise(question, answer){
   const known = S.book.map(t => t.term).slice(0, 200).join(' | ');
-  const res = await fetch(S.settings.base.replace(/\/$/, '') + '/chat/completions', {method:'POST', headers:{'Content-Type':'application/json', 'Authorization':'Bearer ' + S.settings.key},
-    body: JSON.stringify({model: S.settings.model, temperature: .2, response_format: {type:'json_object'}, messages: [
-      {role:'system', content:`把读者的一次提问整理成"金融词汇本"里的一个 Key Term。只输出 JSON：{"term":英文术语或核心概念（简短）,"full_name":缩写的英文全称或空,"zh":中文名,"category":从 ["Macro","Indicators","Rates & FX","Equities","Credit","Banking & Lending","Structured Finance","Accounting","TMT","AI & Tech","Consumer & Retail","Commodities","Policy","M&A & Capital Markets"] 选一,"definition":1-2句中英混合定义（≤70字）,"example":简短例子或公式（≤60字，可空）,"so_what":对 Corporate Banking 的意义一句话（≤50字）,"question_summary":把这次问题浓缩成一句（≤30字）}。如果与已有词条实质相同，term 必须与已有词条完全一致。已有词条：${known || '（无）'}`},
-      {role:'user', content:`选中/主题：${convo.text || '（自由提问）'}\n提问：${question}\n解答：${answer}`}]})});
-  if(!res.ok) throw new Error(await apiErr(res));
-  return JSON.parse((await res.json()).choices[0].message.content);
+  return llmJSON(`把读者的一次提问整理成"金融词汇本"里的一个 Key Term。只输出 JSON：{"term":英文术语或核心概念（简短）,"full_name":缩写的英文全称或空,"zh":中文名,"category":从 ["Macro","Indicators","Rates & FX","Equities","Credit","Banking & Lending","Structured Finance","Accounting","TMT","AI & Tech","Consumer & Retail","Commodities","Policy","M&A & Capital Markets"] 选一,"definition":1-2句中英混合定义（≤70字）,"example":简短例子或公式（≤60字，可空）,"so_what":对 Corporate Banking 的意义一句话（≤50字）,"question_summary":把这次问题浓缩成一句（≤30字）}。如果与已有词条实质相同，term 必须与已有词条完全一致。已有词条：${known || '（无）'}`,
+    `选中/主题：${convo.text || '（自由提问）'}\n提问：${question}\n解答：${answer}`);
 }
 function upsertTerm(e, qa, indicatorId){
   const now = new Date().toISOString();

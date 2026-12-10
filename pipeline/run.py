@@ -277,7 +277,7 @@ def update_feeds():
                 raise ValueError(f"unparseable feed: {parsed.bozo_exception}")
             for e in parsed.entries[: f.get("max", 25)]:
                 title = (e.get("title") or "").strip()
-                if not title:
+                if not title or (f.get("include") and not re.search(f["include"], title)):
                     continue
                 link = e.get("link") or ""
                 nid = hashlib.sha1((link or title).encode()).hexdigest()[:16]
@@ -312,19 +312,42 @@ def update_feeds():
     log(f"feeds: {len(keep)} items, {len(errors)} errors")
 
 
-def translate_titles(items, key, model):
+def llm(system, user, max_tokens=2000, as_json=False):
+    """Claude (ANTHROPIC_API_KEY) preferred, OpenAI (OPENAI_API_KEY) as fallback. Returns text or parsed JSON."""
+    ak, ok_ = os.environ.get("ANTHROPIC_API_KEY"), os.environ.get("OPENAI_API_KEY")
+    if ak:
+        r = requests.post("https://api.anthropic.com/v1/messages", timeout=120,
+                          headers={"x-api-key": ak, "anthropic-version": "2023-06-01", "content-type": "application/json"},
+                          json={"model": os.environ.get("ANTHROPIC_MODEL") or "claude-haiku-5-5", "max_tokens": max_tokens,
+                                "system": system + ("\n只输出一个 JSON 对象，不要任何其他文字。" if as_json else ""),
+                                "messages": [{"role": "user", "content": user}]})
+        r.raise_for_status()
+        text = "".join(c.get("text", "") for c in r.json().get("content", []))
+    elif ok_:
+        body = {"model": os.environ.get("OPENAI_MODEL") or "gpt-4o-mini", "temperature": 0.1,
+                "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
+        if as_json:
+            body["response_format"] = {"type": "json_object"}
+        r = requests.post("https://api.openai.com/v1/chat/completions", timeout=120,
+                          headers={"Authorization": f"Bearer {ok_}", "Content-Type": "application/json"}, json=body)
+        r.raise_for_status()
+        text = r.json()["choices"][0]["message"]["content"]
+    else:
+        return None
+    if as_json:
+        m = re.search(r"\{[\s\S]*\}", text)
+        return json.loads(m.group(0)) if m else None
+    return text.strip()
+
+
+def translate_titles(items):
     """Batch-translate headlines into Chinese (kept separately as title_zh; original title untouched)."""
     todo = [i for i in items if not i.get("title_zh") and not re.search(r"[\u4e00-\u9fff]", i["title"])][:200]
     for k in range(0, len(todo), 40):
         batch = todo[k:k + 40]
         try:
-            r = requests.post("https://api.openai.com/v1/chat/completions", timeout=90,
-                              headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
-                              json={"model": model, "temperature": 0.1, "response_format": {"type": "json_object"}, "messages": [
-                                  {"role": "system", "content": "把每条英文财经新闻标题翻译成简洁的简体中文，保留公司名、ticker 和常用英文金融术语（如 RCF、Private Credit、Tokenisation）。只输出 JSON：{\"t\": [译文按原顺序]}，数量必须与输入一致。"},
-                                  {"role": "user", "content": json.dumps([i["title"] for i in batch], ensure_ascii=False)}]})
-            r.raise_for_status()
-            out = json.loads(r.json()["choices"][0]["message"]["content"]).get("t", [])
+            out = (llm("把每条英文财经新闻标题翻译成简洁的简体中文，保留公司名、ticker 和常用英文金融术语（如 RCF、Private Credit、Tokenisation）。输出 JSON：{\"t\": [译文按原顺序]}，数量必须与输入一致。",
+                       json.dumps([i["title"] for i in batch], ensure_ascii=False), max_tokens=4000, as_json=True) or {}).get("t", [])
             if len(out) == len(batch):
                 for i, t in zip(batch, out):
                     i["title_zh"] = str(t).strip()
@@ -334,21 +357,15 @@ def translate_titles(items, key, model):
 
 
 def summarise(items):
-    key = os.environ.get("OPENAI_API_KEY")
-    if not key:
+    if not (os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("OPENAI_API_KEY")):
         return
-    model = os.environ.get("OPENAI_MODEL") or "gpt-4o-mini"
-    translate_titles(items, key, model)
-    todo = [i for i in items if not i.get("summary_zh")][:40]
+    translate_titles(items)
+    model = "Claude" if os.environ.get("ANTHROPIC_API_KEY") else "GPT"
+    todo = [i for i in items if not i.get("summary_zh") and len(i.get("summary", "")) > 80][:30]
     for i in todo:
         try:
-            r = requests.post("https://api.openai.com/v1/chat/completions", timeout=60,
-                              headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
-                              json={"model": model, "temperature": 0.2, "messages": [
-                                  {"role": "system", "content": "用简体中文写1-2句摘要（≤80字），保留英文金融术语，只根据给出的标题和原文摘要，不补充任何未给出的数字或事实；信息不足就只翻译标题。"},
-                                  {"role": "user", "content": f"来源：{i['source']}\n标题：{i['title']}\n原文摘要：{i.get('summary','')}"}]})
-            r.raise_for_status()
-            i["summary_zh"] = r.json()["choices"][0]["message"]["content"].strip()
+            i["summary_zh"] = llm("用简体中文写1-2句摘要（≤80字），保留英文金融术语，只根据给出的标题和原文摘要，不补充任何未给出的数字或事实。",
+                                  f"来源：{i['source']}\n标题：{i['title']}\n原文摘要：{i.get('summary','')}", max_tokens=300)
             i["summary_model"] = model
         except Exception as e:
             log("summary failed:", str(e)[:120])
