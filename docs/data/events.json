@@ -1,5 +1,943 @@
 [
  {
+  "id": "e-2026-12-09-dotplot",
+  "date": "2026-12-09",
+  "published": "2026-12-11",
+  "importance": 5,
+  "category": "Rates",
+  "market": "Secondary Market",
+  "geography": "US",
+  "sector": "Macro",
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "official",
+  "title": "Fed Dot Plot：2027 中位数 4.6%（9月 4.1%），17/18 位官员预计 2027 年至少再加息两次",
+  "summary": "真正的鹰派信号来自点阵图与长期利率上调（3.2%→3.4%），而非 25bps 本身。",
+  "facts": "SEP：2027 联邦基金利率中位数 4.6%，2028 4.1%，Longer-run 3.4%（此前 3.2%）。Core PCE 2027 2.7%（此前 2.5%）；GDP 2026 2.9%（此前 2.3%）、2027 2.5%；明年失业率 4.2%（此前 4.1%）。8 位官员预计 2027 加息三次。Warsh：“further action was needed”；“we don’t believe we are behind the curve”。决议后期货定价 1 月再加息概率约 67%。下次 FOMC 1月26–27日。",
+  "interpretation": "中性利率上调意味着长期利率“锚”上移，2027 年降息假设基本失效。",
+  "so_what": "美元浮动利率借款成本可能再升 50bps：每 $100m 未对冲债务每年约多 $0.5m 利息；长期项目贴现率上升。",
+  "watch": [
+   "1月26–27日 FOMC",
+   "12月15日 US PPI",
+   "2027年1月13日 US CPI"
+  ],
+  "chain": [
+   "点阵图上移",
+   "2027 降息预期消失",
+   "长期贴现率上升",
+   "长期资产估值与偿债覆盖承压"
+  ],
+  "sources": [
+   {
+    "name": "Federal Reserve · FOMC statement",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "date": "2026-12-09",
+    "type": "official"
+   },
+   {
+    "name": "J.P. Morgan Chase（转述 SEP）",
+    "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points",
+    "date": "2026-12-09",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "dotplot",
+   "fedfunds",
+   "pce"
+  ],
+  "sectors": [],
+  "regions": [
+   "US"
+  ]
+ },
+ {
+  "id": "e-2026-12-10-cpi",
+  "date": "2026-12-10",
+  "published": "2026-12-11",
+  "importance": 5,
+  "category": "Macro Data",
+  "market": "Secondary Market",
+  "geography": "US",
+  "sector": "Macro",
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle",
+   "consumer-spending"
+  ],
+  "verification": "official",
+  "title": "美国11月 CPI 3.7% y/y、−0.1% m/m；Core 2.9% y/y、+0.2% m/m，均符合预期",
+  "summary": "汽油 −8.6% 拉低整体，但核心同比从 2.6% 升至 2.9%，没有给 Fed 停手理由。",
+  "facts": "BLS 12月10日发布：Headline −0.1% m/m（10月 +0.4%），3.7% y/y（9月 3.7%）；Core +0.2% m/m（10月 +0.3%），2.9% y/y（9月 2.6%）。汽油 −8.6% m/m；Shelter +0.4% m/m、3.7% y/y；Food +0.5% m/m。媒体称均符合预期，具体一致预期数值未核实。",
+  "interpretation": "月度降温、年度升温：媒体分别称 “sticky” 与 “in line”，两者都对。",
+  "so_what": "数据公布后市场强化 2027 年加息预期；对美元融资客户而言，利率对冲的窗口在收窄。",
+  "watch": [
+   "12月15日 PPI",
+   "2027年1月13日 12月 CPI",
+   "Core services ex-shelter"
+  ],
+  "chain": [
+   "核心通胀同比上升",
+   "Fed 加息预期巩固",
+   "2Y yield 高位",
+   "风险资产承压"
+  ],
+  "sources": [
+   {
+    "name": "BLS（经 US Inflation Calculator 转述）",
+    "url": "https://www.usinflationcalculator.com/inflation/us-cpi-nov-2026-prices-fall-as-inflation-holds-at-3-7/100073434/",
+    "date": "2026-12-10",
+    "type": "media"
+   },
+   {
+    "name": "BLS CPI",
+    "url": "https://www.bls.gov/cpi/",
+    "date": "2026-12-10",
+    "type": "official"
+   }
+  ],
+  "indicators": [
+   "cpi"
+  ],
+  "sectors": [],
+  "regions": [
+   "US"
+  ]
+ },
+ {
+  "id": "e-2026-12-10-selloff",
+  "date": "2026-12-10",
+  "published": "2026-12-11",
+  "importance": 5,
+  "category": "Equities",
+  "market": "Secondary Market",
+  "geography": "US",
+  "sector": "AI",
+  "companies": [
+   "NVIDIA",
+   "Broadcom",
+   "Caterpillar",
+   "Applied Materials",
+   "AMD",
+   "Intel"
+  ],
+  "themes": [
+   "ai-infrastructure-financing",
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "美股大跌：S&P 500 −2.91% 至 7,046.57，Nasdaq −3.03%，Dow −1,586 点，SOX −4.69%，VIX 26.23",
+  "summary": "CPI、鹰派点阵图与 AI 融资担忧（Nscale）叠加；S&P 距高点约 10%。",
+  "facts": "12月10日收盘：S&P 500 7,046.57（−211.50，−2.91%）；Nasdaq 23,334.34（−3.03%）；Dow 49,148.59（−1,586.58，−3.13%）；Russell 2000 2,653.03（−2.99%）；SOX 8,794.95（−4.69%）；VIX 26.23（+5.50）。Applied Materials −8.92%，Caterpillar −7.77%，Intel −7.42%，AMD −6.94%，Nvidia −5.46%；Broadcom +1.99%。AP 称约 95% 成分股下跌。",
+  "interpretation": "抛售主要来自风险溢价上升而非利率本身：2Y 基本不变、10Y 约 4.92%–4.93%。AI 风险已从芯片传导到工业设备（Caterpillar）。",
+  "so_what": "AI 产业链（芯片、设备、电力）客户的估值与再融资条件同步收紧。",
+  "watch": [
+   "亚洲及欧洲开盘",
+   "Oracle 12月14日财报",
+   "VIX 是否回落"
+  ],
+  "chain": [
+   "加息 + AI 融资担忧",
+   "风险溢价上升",
+   "AI 产业链估值下调",
+   "融资条件收紧"
+  ],
+  "sources": [
+   {
+    "name": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/",
+    "date": "2026-12-10",
+    "type": "media"
+   },
+   {
+    "name": "CEO Economy",
+    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-10",
+    "date": "2026-12-10",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "vix",
+   "ust10y",
+   "ust2y"
+  ],
+  "sectors": [
+   "AI",
+   "Semis & Memory",
+   "Industrials & Manufacturing",
+   "Banks"
+  ],
+  "regions": [
+   "US"
+  ],
+  "mover": {
+   "ticker": "NVDA",
+   "move": "−5.46%",
+   "period": "2026-12-10 收盘 vs 前一交易日",
+   "catalyst": "10-Q 披露 SEC / DOJ / 商务部调查；Nscale 融资事件；板块抛售",
+   "fundamentals": "Broadcom 同日指引强劲，AI 需求本身未见转弱",
+   "valuation": "风险溢价上升",
+   "type": "板块性抛售叠加公司特有因素"
+  }
+ },
+ {
+  "id": "e-2026-12-10-nscale",
+  "date": "2026-12-10",
+  "published": "2026-12-11",
+  "importance": 5,
+  "category": "AI / Tech",
+  "market": "Private Market",
+  "geography": "US",
+  "sector": "Data Centres",
+  "companies": [
+   "Nscale",
+   "Anthropic",
+   "NVIDIA",
+   "Anyscale",
+   "Caterpillar"
+  ],
+  "themes": [
+   "ai-infrastructure-financing",
+   "private-credit",
+   "digital-infrastructure"
+  ],
+  "verification": "media",
+  "title": "Nscale 因融资紧张暂停为 Anthropic 建设的 West Virginia 数据中心；此前取消 $1.65bn 收购 Anyscale",
+  "summary": "AI 数据中心融资链条的第一个具体“断点”：大客户合同 ≠ 可融资项目。",
+  "facts": "Reuters、FT、Bloomberg、WSJ 12月10日报道 Nscale 暂停/放缓（“managed ramp-down”）West Virginia 站点工作。TechCrunch（10月30日）：Anthropic 为首栋 460MW 建筑签约约 $446 亿；Nvidia 曾讨论提供残值担保。12月9日 Nscale 与 Anyscale 终止 $1.65bn 全股票收购；FT：截至9月九个月净亏损近 $17 亿、收入 $3.07 亿；IPO 推迟至 2027 年，信用支持谈判未完成。",
+  "interpretation": "Neocloud 依赖外部融资，在高利率与风险溢价上升时最先受压。",
+  "so_what": "数据中心贷款需重点看建设期是否 fully funded、电力接入、担保方信用；GPU / 设备抵押的 Advance Rate 应更保守。",
+  "watch": [
+   "Nvidia 信用支持是否落地",
+   "Anthropic 替代方案",
+   "CoreWeave / Nebius 融资"
+  ],
+  "chain": [
+   "利率上升 + 风险溢价",
+   "Neocloud 融资受阻",
+   "项目延期",
+   "设备供应商订单与贷款人建设风险"
+  ],
+  "sources": [
+   {
+    "name": "Reuters / FT / Bloomberg / WSJ 标题（via feeds）",
+    "date": "2026-12-10",
+    "type": "media"
+   },
+   {
+    "name": "Dealroom",
+    "url": "https://dealroom.co/news/180422-nscale-scraps-1-65b-anyscale-deal-amid-cash-crunch/",
+    "date": "2026-12-09",
+    "type": "media"
+   },
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/",
+    "date": "2026-10-30",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "sectors": [
+   "Data Centres",
+   "AI",
+   "Power & Utilities"
+  ],
+  "regions": [
+   "US",
+   "UK"
+  ],
+  "desks": [
+   "buyside"
+  ]
+ },
+ {
+  "id": "e-2026-12-09-nvda-10q",
+  "date": "2026-12-09",
+  "published": "2026-12-11",
+  "importance": 4,
+  "category": "AI / Tech",
+  "market": "Secondary Market",
+  "geography": "US",
+  "sector": "AI",
+  "companies": [
+   "NVIDIA"
+  ],
+  "themes": [
+   "ai-regulation",
+   "ai-infrastructure-financing"
+  ],
+  "verification": "media",
+  "title": "Nvidia 提交延迟 10-Q：披露 SEC、DOJ 及商务部调查；CEO 薪酬降至 $1",
+  "summary": "风险从财务报告可靠性扩展到监管/法律风险与关键人物风险。",
+  "facts": "CNBC（12月9日）：10-Q 披露 SEC、DOJ 与美国商务部正在调查与 Megaspeed 等相关事项。Reuters / TechCrunch：Huang 薪酬降至 $1。Vista：10-Q 将失去 Huang 列为风险因素。CNBC 评论称提交 10-Q 排除了“最坏情况”。",
+  "interpretation": "按时补交降低了披露违约风险，但调查结果不确定。",
+  "so_what": "Nvidia 对客户的信用支持（例如残值担保）的价值需要重新评估。",
+  "watch": [
+   "调查进展",
+   "国会听证后续",
+   "12月17日 Micron"
+  ],
+  "chain": [],
+  "sources": [
+   {
+    "name": "CNBC 标题（via feeds）",
+    "date": "2026-12-09",
+    "type": "media"
+   },
+   {
+    "name": "Reuters 标题（via feeds）",
+    "date": "2026-12-10",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "sectors": [
+   "AI",
+   "Semis & Memory"
+  ],
+  "regions": [
+   "US"
+  ]
+ },
+ {
+  "id": "e-2026-12-11-ukgdp",
+  "date": "2026-12-11",
+  "published": "2026-12-11",
+  "importance": 5,
+  "category": "Macro Data",
+  "market": "Secondary Market",
+  "geography": "UK",
+  "sector": "Macro",
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle",
+   "uk-fiscal"
+  ],
+  "verification": "official",
+  "title": "英国10月 GDP 0.0% m/m，服务业 −0.1%；三个月增长 0.6%",
+  "summary": "动能减弱但未衰退；“零增长 + 可能加息”对浮动利率借款人最不利。",
+  "facts": "ONS 12月11日 07:00：10月 GDP 0.0% m/m（9月 +0.2%，8月 0.0%）；3m/3m +0.6%（截至9月 +0.7%）；三个月同比 +2.1%。Services −0.1%，Production +0.3%，Construction +0.7%。私人住宅新工程三个月 −6.2%。一致预期未核实。建筑业数据错误将于12月22日修订。",
+  "interpretation": "服务业下滑比建筑业反弹更有信号意义。",
+  "so_what": "SONIA 借款的中型企业面临收入停滞与利息上升同时发生。",
+  "watch": [
+   "12月15日劳动力市场",
+   "12月16日 CPI",
+   "12月17日 BoE"
+  ],
+  "chain": [
+   "增长停滞",
+   "BoE 仍关注通胀可信度",
+   "加息",
+   "Interest Cover 承压"
+  ],
+  "sources": [
+   {
+    "name": "ONS release page",
+    "url": "https://www.ons.gov.uk/releases/gdpmonthlyestimateukoctober2026",
+    "date": "2026-12-11",
+    "type": "official"
+   },
+   {
+    "name": "The Intermediary",
+    "url": "https://theintermediary.co.uk/2026/12/uk-economy-grows-by-0-6-in-three-months-to-october-despite-construction-downturn/",
+    "date": "2026-12-11",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "ukgdp"
+  ],
+  "sectors": [],
+  "regions": [
+   "UK"
+  ]
+ },
+ {
+  "id": "e-2026-12-10-boe-stanchart",
+  "date": "2026-12-10",
+  "published": "2026-12-11",
+  "importance": 4,
+  "category": "Rates",
+  "market": "Secondary Market",
+  "geography": "UK",
+  "sector": "Macro",
+  "companies": [
+   "Standard Chartered"
+  ],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "expectation",
+  "title": "Standard Chartered 把 BoE 加息预测提前至12月17日，预计 6:3 投票",
+  "summary": "继 UBS 后又一家机构转向12月加息；理由是维护政策可信度。",
+  "facts": "12月10日 StanChart（Christopher Graham）：预计 BoE 12月17日加息 25bps（此前预测2月），投票 6:3；之后谨慎按兵不动，风险偏向 2–3 月再加息。",
+  "interpretation": "GDP 零增长未改变加息预期，关键在12月16日 CPI。",
+  "so_what": "英国客户的利率对冲与 RCF 定价讨论应提前。",
+  "watch": [
+   "12月16日 UK CPI",
+   "12月17日 BoE 投票分布"
+  ],
+  "chain": [],
+  "sources": [
+   {
+    "name": "FXStreet",
+    "url": "https://www.fxstreet.com/news/bank-of-england-december-hike-to-protect-credibility-standard-chartered-202612101718",
+    "date": "2026-12-10",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "bankrate",
+   "sonia"
+  ],
+  "sectors": [
+   "Banks"
+  ],
+  "regions": [
+   "UK"
+  ]
+ },
+ {
+  "id": "e-2026-12-11-asia",
+  "date": "2026-12-11",
+  "published": "2026-12-11",
+  "importance": 4,
+  "category": "Equities",
+  "market": "Secondary Market",
+  "geography": "Asia",
+  "sector": "Semis & Memory",
+  "companies": [
+   "SK Hynix",
+   "Samsung Electronics",
+   "TSMC"
+  ],
+  "themes": [
+   "ai-infrastructure-financing"
+  ],
+  "verification": "media",
+  "title": "亚洲早盘大跌：Kospi −5.4%，Taiex −5.3%，Nikkei −3.8%，Hang Seng −1%",
+  "summary": "AI 硬件链集中的韩台受冲击最大；港股和 A 股跌幅较小。",
+  "facts": "AP（约07:49 UTC）：Nikkei 57,564.61（−3.8%）；Kospi 5,064.32（−5.4%）；ASX 200 8,874.80（−2.4%）；Hang Seng 22,211.11（−1%）；Shanghai 3,629.10（−0.7%）；Taiex −5.3%。SK Hynix −8.1%，Samsung −5.9%，TSMC −4.7%（Al Jazeera）。Brent $86.95（−3.6%）。盘中快照。",
+  "interpretation": "这是 AI 硬件风险而非亚洲整体风险。",
+  "so_what": "存储与晶圆代工链客户的估值与融资条件受压；关注12月17日 Micron。",
+  "watch": [
+   "欧洲开盘",
+   "Micron 财报"
+  ],
+  "chain": [],
+  "sources": [
+   {
+    "name": "AP",
+    "url": "https://www.click2houston.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/",
+    "date": "2026-12-11",
+    "type": "media"
+   },
+   {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
+    "date": "2026-12-11",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "brent"
+  ],
+  "sectors": [
+   "Semis & Memory",
+   "AI"
+  ],
+  "regions": [
+   "INTL",
+   "HK",
+   "CN"
+  ]
+ },
+ {
+  "id": "e-2026-12-10-hkma",
+  "date": "2026-12-10",
+  "published": "2026-12-11",
+  "importance": 4,
+  "category": "Rates",
+  "market": "Secondary Market",
+  "geography": "HK",
+  "sector": "Macro",
+  "companies": [
+   "HKMA",
+   "HSBC"
+  ],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "reported",
+  "title": "HKMA 跟随 Fed 上调 Base Rate（媒体报道至 4.50%）；香港主要银行2023年来首次上调 Prime Rate",
+  "summary": "联系汇率下港元利率被动跟随美国；按揭和企业贷款成本上升。",
+  "facts": "HKMA 12月10日发布“Adjustment of Base Rate”。SCMP、Reuters、Bloomberg、The Standard 报道 Base Rate 升至 4.50%（9月17日为 4.25%），HSBC 等主要银行上调 Prime。公式：Fed 区间下限 +50bps 或 HIBOR 均值取高者。Prime 调整幅度未核实。",
+  "interpretation": "香港在本地经济偏弱时承受输入性紧缩；HKMA 提示 carry trade 对港元的压力（媒体报道）。",
+  "so_what": "银行净息差或受益，但商业地产与中小企资产质量压力上升。",
+  "watch": [
+   "HIBOR 走势",
+   "港元弱方兑换保证",
+   "楼市成交"
+  ],
+  "chain": [
+   "Fed 加息",
+   "Base Rate 上调",
+   "Prime / HIBOR 上升",
+   "按揭与企业融资成本上升"
+  ],
+  "sources": [
+   {
+    "name": "HKMA Base Rate 新闻稿列表",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/base-rate/",
+    "date": "2026-12-10",
+    "type": "official"
+   },
+   {
+    "name": "SCMP / Reuters / The Standard 标题（via feeds）",
+    "date": "2026-12-10",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "fedfunds"
+  ],
+  "sectors": [
+   "Banks",
+   "Real Estate & Infra"
+  ],
+  "regions": [
+   "HK"
+  ]
+ },
+ {
+  "id": "e-2026-12-10-cewc",
+  "date": "2026-12-10",
+  "published": "2026-12-11",
+  "importance": 5,
+  "category": "Policy",
+  "market": "Secondary Market",
+  "geography": "CN",
+  "sector": "Macro",
+  "companies": [],
+  "themes": [
+   "global-trade"
+  ],
+  "verification": "official",
+  "title": "中国中央经济工作会议：2027 年财政“更加积极有为”、货币“适度宽松”，扩大内需列首位",
+  "summary": "与美国收紧形成反差；无具体数字目标，等待3月政府工作报告。",
+  "facts": "12月9–10日北京召开。新华社：more proactive and effective fiscal policy；appropriately accommodative monetary policy，运用降准降息等工具；扩大内需与就业优先；推进 AI Plus 并建立 AI 治理与风险防范体系；稳妥化解地方政府债务；完善稳定资本市场机制；适度扩大进口；构建房地产发展新模式。未公布 GDP、赤字率等数字。",
+  "interpretation": "中美政策方向相反，利差扩大但贸易顺差支撑人民币。",
+  "so_what": "中国消费、内需相关行业及基建融资可能受益；关注出口导向企业的贸易摩擦风险。",
+  "watch": [
+   "降准降息时点",
+   "3月政府工作报告数字",
+   "房地产政策细则"
+  ],
+  "chain": [
+   "财政扩张 + 货币宽松",
+   "内需与投资企稳",
+   "人民币利率下行"
+  ],
+  "sources": [
+   {
+    "name": "Xinhua",
+    "url": "https://english.news.cn/20261210/222d4ac877ca4e90a9715a1b0fd13659/c.html",
+    "date": "2026-12-10",
+    "type": "official"
+   }
+  ],
+  "indicators": [
+   "lpr"
+  ],
+  "sectors": [],
+  "regions": [
+   "CN"
+  ]
+ },
+ {
+  "id": "e-2026-12-10-deepseek",
+  "date": "2026-12-10",
+  "published": "2026-12-11",
+  "importance": 3,
+  "category": "Primary Market",
+  "market": "Primary Market",
+  "geography": "CN",
+  "sector": "AI",
+  "companies": [
+   "DeepSeek"
+  ],
+  "themes": [
+   "ai-infrastructure-financing"
+  ],
+  "verification": "reported",
+  "title": "据报道 DeepSeek 考虑以约 $2,500 亿估值 IPO，最早2月初申报",
+  "summary": "Reuters 独家，属于“据报道”；SCMP 称拟在上海上市。",
+  "facts": "Reuters 12月10日：DeepSeek weighs $250 billion IPO valuation, filing by early February（消息人士）。条款与承销商未披露。",
+  "interpretation": "在美国 AI 股承压时，中国 AI 一级市场估值反向抬升，反映资本向本土 AI 资产集中。",
+  "so_what": "A 股/港股 IPO 承销与 ECM 业务可能受益；对估值保持谨慎。",
+  "watch": [
+   "官方确认",
+   "上市地点与时间"
+  ],
+  "chain": [],
+  "sources": [
+   {
+    "name": "Reuters 标题（via feeds）",
+    "date": "2026-12-10",
+    "type": "media"
+   },
+   {
+    "name": "SCMP 标题（via feeds）",
+    "date": "2026-12-10",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "sectors": [
+   "AI",
+   "TMT"
+  ],
+  "regions": [
+   "CN"
+  ],
+  "deal": {
+   "type": "IPO",
+   "target": "DeepSeek",
+   "value": "约 $250bn 估值（据报道）",
+   "status": "Rumoured",
+   "financing": "Not disclosed"
+  },
+  "desks": [
+   "buyside"
+  ]
+ },
+ {
+  "id": "e-2026-12-07-tokenisation",
+  "date": "2026-12-07",
+  "published": "2026-12-11",
+  "importance": 4,
+  "category": "Banking",
+  "market": "Market Infrastructure",
+  "geography": "UK",
+  "sector": "Banks",
+  "companies": [
+   "FCA",
+   "Bank of England",
+   "PRA"
+  ],
+  "themes": [
+   "ai-regulation"
+  ],
+  "verification": "official",
+  "title": "FCA/BoE Tokenisation Roadmap：2028年中前建立代币化证券永久发行与结算制度",
+  "summary": "18 项承诺；2028 年起通过 Synchronisation Service 与央行货币整合。",
+  "facts": "FCA、BoE、PRA 12月7日发布联合路线图：permanent regime for issuing and settling tokenised securities by mid-2028；2028 年通过 BoE Synchronisation Service 实现与央行货币全面整合；DSS 内与 18 家机构推进实际发行结算；未来一年在审慎、safeguarding、抵押品、结算方面推进。FCA 引 PwC/Barclays：至 2035 年每年最多增加 £330 亿 GDP。",
+  "interpretation": "时间表具体化，推动银行在托管、回购、抵押品管理及债券发行上投入系统改造。同期 Qivalis EURqi、BoJ 代币化存款测试、BlackRock BUIDL 上 ADI Chain。",
+  "so_what": "银行托管、结算、FX 与抵押品业务面临基础设施升级与新竞争者。",
+  "watch": [
+   "DSS 里程碑",
+   "BoE 永久结算制度路径",
+   "代币化存款监管处理"
+  ],
+  "chain": [
+   "监管时间表明确",
+   "银行系统投资",
+   "代币化发行/结算规模化"
+  ],
+  "sources": [
+   {
+    "name": "FCA press release",
+    "url": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
+    "date": "2026-12-07",
+    "type": "official"
+   }
+  ],
+  "indicators": [],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "regions": [
+   "UK",
+   "INTL"
+  ]
+ },
+ {
+  "id": "e-2026-12-09-broadcom",
+  "date": "2026-12-09",
+  "published": "2026-12-11",
+  "importance": 4,
+  "category": "Earnings",
+  "market": "Secondary Market",
+  "geography": "US",
+  "sector": "Semis & Memory",
+  "companies": [
+   "Broadcom"
+  ],
+  "themes": [
+   "ai-infrastructure-financing"
+  ],
+  "verification": "media",
+  "title": "Broadcom FY26 Q4 业绩与指引超预期，AI 芯片收入大幅增长；周四逆市 +1.99%",
+  "summary": "AI 需求未退：Hyperscaler 自研 ASIC 由现金流充裕的巨头支付。",
+  "facts": "CNBC：Broadcom beats on earnings and issues strong guidance as AI chip sales soar（标题称 +245%，另一来源称 +254%，口径不一）。stockanalysis 标题：下季营收指引约 $38.7bn。12月10日收于 $322.66（+1.99%，CEO Economy）。",
+  "interpretation": "AI 产业正分化为“有现金流的买家”和“靠融资的买家”。",
+  "so_what": "对 AI 产业链授信应区分终端客户的资金来源。",
+  "watch": [
+   "Micron 12月17日",
+   "Hyperscaler Capex 指引"
+  ],
+  "chain": [],
+  "sources": [
+   {
+    "name": "Broadcom IR",
+    "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026",
+    "date": "2026-12-09",
+    "type": "official"
+   },
+   {
+    "name": "CNBC 标题（via feeds）",
+    "date": "2026-12-09",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "sectors": [
+   "Semis & Memory",
+   "AI"
+  ],
+  "regions": [
+   "US"
+  ],
+  "mover": {
+   "ticker": "AVGO",
+   "move": "+1.99%",
+   "period": "2026-12-10 收盘",
+   "catalyst": "FY26 Q4 业绩与指引超预期",
+   "fundamentals": "AI 芯片收入大幅增长",
+   "valuation": "逆市上涨",
+   "type": "公司特有因素"
+  }
+ },
+ {
+  "id": "e-2026-12-10-creditai",
+  "date": "2026-12-10",
+  "published": "2026-12-11",
+  "importance": 4,
+  "category": "Credit",
+  "market": "Secondary Market",
+  "geography": "US",
+  "sector": "Credit",
+  "companies": [
+   "Oracle",
+   "Blue Owl",
+   "Apollo",
+   "Citadel Securities"
+  ],
+  "themes": [
+   "credit-cycle",
+   "ai-infrastructure-financing",
+   "private-credit"
+  ],
+  "verification": "media",
+  "title": "信用市场为 AI 重新定价：Oracle CDS 高于平均垃圾债利差；Blue Owl 搁置 $25bn 数据中心出售（据报道）",
+  "summary": "投资级、已建成数据中心仍受欢迎；建设期、高杠杆项目失去资金。",
+  "facts": "Vista 引 Bloomberg 数据：为 Oracle 债务购买违约保护的成本高于平均垃圾债的额外收益率。Bloomberg（12月10日）：Blue Owl 搁置约 $25bn Stack Data Centers 出售。KBRA：AI 到 2029 年带来约 $1.9tn 债务。Apollo：投资级数据中心需求仍高。Citadel Securities 警告信用 “regime shift”。",
+  "interpretation": "信用风险分化正在加速，Oracle 财报（12月14日）将是检验。",
+  "so_what": "贷款定价需体现 AI 客户之间的风险分层。",
+  "watch": [
+   "Oracle 12月14日财报",
+   "HY 利差",
+   "数据中心 ABS 发行"
+  ],
+  "chain": [
+   "AI Capex 依赖债务",
+   "CDS / 利差扩大",
+   "再融资成本上升"
+  ],
+  "sources": [
+   {
+    "name": "Vista Partners（引 Bloomberg）",
+    "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
+    "date": "2026-12-10",
+    "type": "media"
+   },
+   {
+    "name": "Bloomberg 标题（via feeds）",
+    "date": "2026-12-10",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "creditspread"
+  ],
+  "sectors": [
+   "Data Centres",
+   "TMT",
+   "Banks"
+  ],
+  "regions": [
+   "US",
+   "INTL"
+  ],
+  "desks": [
+   "buyside"
+  ]
+ },
+ {
+  "id": "e-2026-12-10-bt-talktalk",
+  "date": "2026-12-10",
+  "published": "2026-12-11",
+  "importance": 3,
+  "category": "Primary Market",
+  "market": "Primary Market",
+  "geography": "UK",
+  "sector": "TMT",
+  "companies": [
+   "BT",
+   "TalkTalk"
+  ],
+  "themes": [
+   "digital-infrastructure"
+  ],
+  "verification": "official",
+  "title": "CMA 启动 BT / TalkTalk 并购调查",
+  "summary": "英国宽带整合进入监管审查阶段；交易条款本看板未核实。",
+  "facts": "CMA 12月10日发布 “BT / TalkTalk merger inquiry” 页面。交易金额、结构未核实。",
+  "interpretation": "电信行业整合延续（参考 Verizon / Fidium）。",
+  "so_what": "可能涉及 Acquisition Finance；审批时间影响融资安排。",
+  "watch": [
+   "CMA Phase 1 决定时间",
+   "交易条款"
+  ],
+  "chain": [],
+  "sources": [
+   {
+    "name": "CMA",
+    "date": "2026-12-10",
+    "type": "official"
+   }
+  ],
+  "indicators": [],
+  "sectors": [
+   "TMT"
+  ],
+  "regions": [
+   "UK"
+  ],
+  "deal": {
+   "type": "M&A",
+   "acquirer": "BT",
+   "target": "TalkTalk",
+   "value": "Not disclosed / 未核实",
+   "status": "Under regulatory review",
+   "financing": "Not disclosed"
+  }
+ },
+ {
+  "id": "e-2026-12-10-banking-products",
+  "date": "2026-12-10",
+  "published": "2026-12-11",
+  "importance": 3,
+  "category": "Banking",
+  "market": "Secondary Market",
+  "geography": "UK",
+  "sector": "Banks",
+  "companies": [
+   "NatWest",
+   "Standard Chartered",
+   "HSBC",
+   "Wells Fargo",
+   "JPMorgan"
+  ],
+  "themes": [
+   "credit-cycle"
+  ],
+  "verification": "media",
+  "title": "银行动态：NatWest 推出转型贷款、RBSI 更名 NatWest International；JPMorgan 建 AI 基础模型实验室；Wells Fargo 计划裁员",
+  "summary": "AI 提效与运营韧性风险并存。",
+  "facts": "NatWest 为难以减排行业推出 Transition Loans（Business Matters）；RBS International 更名 NatWest International（FF News）。StanChart 完成 LCH RepoClear Guaranteed Clearing 首批交易。HSBC UK 下调按揭利率最多 0.12 个百分点。JPMorgan 建 AI 实验室训练市场基础模型（Bloomberg）。Wells Fargo CEO 称圣诞后裁员（SF Business Times）。Dimon 称 JPMorgan 系统中断是自身失误（Fortune）。",
+  "interpretation": "银行一边用 AI 降本，一边面临系统中断与网络事件的监管关注。",
+  "so_what": "对 FIG 客户关注运营韧性与成本指引。",
+  "watch": [
+   "银行2027指引",
+   "BoE 运营韧性监管"
+  ],
+  "chain": [],
+  "sources": [
+   {
+    "name": "Business Matters / FF News / Bloomberg 标题（via feeds）",
+    "date": "2026-12-10",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "regions": [
+   "UK",
+   "US"
+  ]
+ },
+ {
+  "id": "e-2026-12-10-retail",
+  "date": "2026-12-10",
+  "published": "2026-12-11",
+  "importance": 3,
+  "category": "Consumer",
+  "market": "Secondary Market",
+  "geography": "US",
+  "sector": "Consumer & Retail",
+  "companies": [
+   "Birkenstock",
+   "Frasers Group",
+   "Brompton"
+  ],
+  "themes": [
+   "consumer-spending"
+  ],
+  "verification": "media",
+  "title": "消费放缓：美国零售增速18个月低点，Birkenstock −23%；Frasers 计划分拆零售地产",
+  "summary": "美英消费端压力继续显现。",
+  "facts": "CNBC/NRF Retail Monitor：零售销售增长降至18个月低点（12月10日）。Birkenstock 因指引疲弱 −23.05%（Fool）。FT：Frasers Group 计划数十亿英镑零售地产分拆；Brompton 录得史上最大亏损。",
+  "interpretation": "零售商分离物业常为释放资产价值或售后回租准备，改变资产负债表结构。",
+  "so_what": "ABL 客户需关注可抵押资产减少与租赁负债上升。",
+  "watch": [
+   "12月18日 UK Retail Sales",
+   "节日销售数据"
+  ],
+  "chain": [],
+  "sources": [
+   {
+    "name": "CNBC / FT 标题（via feeds）",
+    "date": "2026-12-10",
+    "type": "media"
+   },
+   {
+    "name": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/",
+    "date": "2026-12-10",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "ukretail"
+  ],
+  "sectors": [
+   "Consumer & Retail",
+   "Real Estate & Infra"
+  ],
+  "regions": [
+   "US",
+   "UK"
+  ]
+ },
+ {
   "id": "e-2026-12-04-nfp",
   "date": "2026-12-04",
   "published": "2026-12-04",
@@ -108,12 +1046,12 @@
   "verification": "official",
   "title": "FOMC 加息 25bps 至 4.00%–4.25%，投票 12-0；声明称通胀仍然偏高",
   "summary": "结果符合市场预期。声明没有给出未来加息路径的明确指引，因此 Dot Plot 与 12月10日 CPI 成为下一步关键。",
-  "facts": "12月9日 FOMC 将联邦基金利率目标区间上调 25bps 至 4.00%–4.25%（此前 3.75%–4.00%），投票 12-0、无异议。声明称通胀仍然偏高（elevated），此次行动旨在支持通胀及时回到 2% 目标；就业增长与劳动力增长基本同步、失业率变化不大。声明未给出明确的未来利率指引。同日发布经济预测（含 Dot Plot），本看板尚未入库点阵图数字。",
+  "facts": "12月9日 FOMC 将联邦基金利率目标区间上调 25bps 至 4.00%–4.25%（此前 3.75%–4.00%），投票 12-0、无异议。声明称通胀仍然偏高（elevated），此次行动旨在支持通胀及时回到 2% 目标；就业增长与劳动力增长基本同步、失业率变化不大。声明未给出明确的未来利率指引。同日发布经济预测：Dot Plot 2027 中位数 4.6%（9月 4.1%），2028 4.1%，Longer-run 3.4%；17/18 位官员预计 2027 年至少再加两次（见 e-2026-12-09-dotplot）。",
   "interpretation": "加息本身已被市场充分定价；在 NFP 转负之后仍一致投票加息，说明委员会当前更重视通胀。没有明确前瞻指引，意味着后续路径更依赖数据。",
   "so_what": "美元浮动利率借款成本再上一档：未对冲的每 $100m 浮动债务每年约多 $0.25m 利息。高杠杆、美元融资的客户 Interest Cover 继续承压；利率对冲需求可能上升。",
   "watch": [
-   "12月10日 US CPI",
-   "Dot Plot 中位数（Fed 经济预测原文）",
+   "1月26–27日 FOMC",
+   "12月15日 US PPI",
    "12月17日 BoE / ECB"
   ],
   "chain": [
@@ -838,13 +1776,14 @@
    "ai-infrastructure-financing"
   ],
   "verification": "reported",
-  "title": "据报道 Samsung 深入洽谈约 $15bn 数据中心散热企业收购",
+  "title": "Samsung 以约 $14.5bn 收购 Modexus，推进数据中心业务（Bloomberg 报道；此前为洽谈传闻）",
   "summary": "Reuters 援引 Bloomberg 消息，仍属媒体报道，不视为已完成交易。",
-  "facts": "Samsung Electronics 正深入讨论一笔约 $15bn 的数据中心散热（Liquid Cooling）企业收购。目标名称与条款本看板未入库。",
+  "facts": "Samsung Electronics 正深入讨论一笔约 $15bn 的数据中心散热（Liquid Cooling）企业收购。目标名称与条款本看板未入库。 更新（12月9日）：Bloomberg 报道 Samsung to Buy Modexus for $14.5 Billion in Data Center Push。官方公告本看板未直接核实。",
   "interpretation": "AI 芯片功率上升推高散热与电力基础设施需求。",
   "so_what": "TMT 融资机会扩展到工程承包商、电力设备、冷却设备供应商等数据中心配套企业。",
   "watch": [
-   "官方确认"
+   "Samsung 官方披露",
+   "融资结构"
   ],
   "chain": [],
   "sources": [
@@ -858,9 +1797,9 @@
   "deal": {
    "type": "M&A",
    "acquirer": "Samsung Electronics",
-   "target": "数据中心散热企业（未入库）",
-   "value": "约 $15bn（据报道）",
-   "status": "Rumoured",
+   "target": "Modexus",
+   "value": "约 $14.5bn（Bloomberg）",
+   "status": "Announced（据 Bloomberg）",
    "financing": "Not disclosed"
   },
   "sectors": [
@@ -1078,7 +2017,8 @@
    "RPO",
    "Capex",
    "债务与融资计划",
-   "OCI 增速"
+   "OCI 增速",
+   "CDS 与信用利差（已高于平均垃圾债利差，据 Bloomberg 数据）"
   ],
   "chain": [],
   "sources": [

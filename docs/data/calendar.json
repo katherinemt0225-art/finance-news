@@ -1,6 +1,18 @@
 [
  {
   "date": "2026-12-09",
+  "time": "",
+  "country": "US",
+  "type": "Earnings",
+  "event": "Nvidia 延迟 10-Q 申报节点",
+  "importance": "High",
+  "prev": "—",
+  "consensus": "—",
+  "why": "内部控制及财务报告",
+  "status": "已公布：12月9日提交 10-Q，披露 SEC / DOJ / 商务部调查"
+ },
+ {
+  "date": "2026-12-09",
   "time": "12:00",
   "country": "UK",
   "type": "Policy",
@@ -34,33 +46,8 @@
   "prev": "—",
   "consensus": "—",
   "why": "2027 年加息路径",
-  "status": "已发生",
+  "status": "已发生：Dot Plot 2027 中位数 4.6%",
   "indicator": "dotplot"
- },
- {
-  "date": "2026-12-09",
-  "time": "",
-  "country": "US",
-  "type": "Earnings",
-  "event": "Nvidia 延迟 10-Q 申报节点",
-  "importance": "High",
-  "prev": "—",
-  "consensus": "—",
-  "why": "内部控制及财务报告",
-  "status": "待核实"
- },
- {
-  "date": "2026-12-10",
-  "time": "13:30",
-  "country": "US",
-  "type": "Economic data",
-  "event": "US CPI（11月）",
-  "importance": "High",
-  "prev": "未入库",
-  "consensus": "未入库",
-  "why": "Fed 决议后第二天公布，决定 2027 年加息定价",
-  "status": "Confirmed",
-  "indicator": "cpi"
  },
  {
   "date": "2026-12-10",
@@ -72,7 +59,44 @@
   "prev": "—",
   "consensus": "—",
   "why": "出口管制及监管风险",
-  "status": "预计"
+  "status": "已过日期：听证内容未核实"
+ },
+ {
+  "date": "2026-12-10",
+  "time": "",
+  "country": "CN",
+  "type": "Policy",
+  "event": "中国中央经济工作会议（12月9–10日）",
+  "importance": "High",
+  "prev": "—",
+  "consensus": "—",
+  "why": "2027 年财政、货币及内需政策定调",
+  "status": "已发生：财政更积极、货币适度宽松、扩大内需优先"
+ },
+ {
+  "date": "2026-12-10",
+  "time": "",
+  "country": "HK",
+  "type": "Central bank",
+  "event": "HKMA 调整 Base Rate（跟随 Fed）",
+  "importance": "High",
+  "prev": "4.25%",
+  "consensus": "4.50%（公式）",
+  "why": "港元利率、按揭及企业贷款成本",
+  "status": "已公布：媒体报道升至 4.50%，主要银行上调 Prime"
+ },
+ {
+  "date": "2026-12-10",
+  "time": "13:30",
+  "country": "US",
+  "type": "Economic data",
+  "event": "US CPI（11月）",
+  "importance": "High",
+  "prev": "3.7% y/y（9月）",
+  "consensus": "未入库",
+  "why": "Fed 决议后第二天公布，决定 2027 年加息定价",
+  "status": "已公布：3.7% y/y，−0.1% m/m；Core 2.9% y/y（均符合预期）",
+  "indicator": "cpi"
  },
  {
   "date": "2026-12-11",
@@ -81,10 +105,10 @@
   "type": "Economic data",
   "event": "UK GDP（10月）",
   "importance": "High",
-  "prev": "未入库",
+  "prev": "+0.2% m/m（9月）",
   "consensus": "未入库",
   "why": "英国经济增长",
-  "status": "Confirmed",
+  "status": "已公布：0.0% m/m；3m/3m +0.6%",
   "indicator": "ukgdp"
  },
  {
@@ -108,21 +132,8 @@
   "importance": "High",
   "prev": "—",
   "consensus": "Revenue ~$21.33bn；EPS ~$1.89",
-  "why": "AI 云、RPO、债务、Capex",
+  "why": "AI 云、RPO、债务、Capex；Oracle CDS 已高于平均垃圾债利差",
   "status": "Confirmed"
- },
- {
-  "date": "2026-12-15",
-  "time": "07:00",
-  "country": "UK",
-  "type": "Economic data",
-  "event": "UK Labour Market",
-  "importance": "High",
-  "prev": "未入库",
-  "consensus": "未入库",
-  "why": "工资、失业率、就业",
-  "status": "Confirmed",
-  "indicator": "uklabour"
  },
  {
   "date": "2026-12-15",
@@ -136,6 +147,19 @@
   "why": "企业端价格压力",
   "status": "Confirmed",
   "indicator": "ppi"
+ },
+ {
+  "date": "2026-12-15",
+  "time": "07:00",
+  "country": "UK",
+  "type": "Economic data",
+  "event": "UK Labour Market",
+  "importance": "High",
+  "prev": "未入库",
+  "consensus": "未入库",
+  "why": "工资、失业率、就业",
+  "status": "Confirmed",
+  "indicator": "uklabour"
  },
  {
   "date": "2026-12-16",
@@ -164,13 +188,25 @@
  },
  {
   "date": "2026-12-17",
+  "time": "",
+  "country": "JP",
+  "type": "Central bank",
+  "event": "BoJ 会议（至12月18日）",
+  "importance": "High",
+  "prev": "未入库",
+  "consensus": "未入库",
+  "why": "日本利率及日元",
+  "status": "Confirmed"
+ },
+ {
+  "date": "2026-12-17",
   "time": "12:00",
   "country": "UK",
   "type": "Central bank",
   "event": "BoE MPC 决议",
   "importance": "High",
   "prev": "4.00%",
-  "consensus": "4.25%（加息概率约85.8%）",
+  "consensus": "4.25%（StanChart 预计 6:3 加息；LSEG 12月7日概率约 85.8%）",
   "why": "英镑利率、SONIA、企业贷款成本",
   "status": "Confirmed",
   "indicator": "bankrate"
@@ -201,18 +237,6 @@
   "status": "Confirmed"
  },
  {
-  "date": "2026-12-17",
-  "time": "",
-  "country": "JP",
-  "type": "Central bank",
-  "event": "BoJ 会议（至12月18日）",
-  "importance": "High",
-  "prev": "未入库",
-  "consensus": "未入库",
-  "why": "日本利率及日元",
-  "status": "Confirmed"
- },
- {
   "date": "2026-12-18",
   "time": "07:00",
   "country": "UK",
@@ -224,6 +248,19 @@
   "why": "验证 BRC +0.6% 名义增长背后的实际销量",
   "status": "Confirmed",
   "indicator": "ukretail"
+ },
+ {
+  "date": "2026-12-22",
+  "time": "07:00",
+  "country": "UK",
+  "type": "Economic data",
+  "event": "UK Quarterly National Accounts（Q3）",
+  "importance": "Medium",
+  "prev": "—",
+  "consensus": "未入库",
+  "why": "含建筑业数据错误修订",
+  "status": "Confirmed（据媒体转述 ONS）",
+  "indicator": "ukgdp"
  },
  {
   "date": "2027-01-05",

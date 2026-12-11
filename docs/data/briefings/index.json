@@ -1,36 +1,150 @@
 [
-  {
-    "date": "2026-12-08",
-    "title": "Market & AI Intelligence Report",
-    "subtitle": "2026年12月8日｜星期二｜09:11 UK Time · Catch-up 12月1日—12月8日",
-    "file": "briefings/2026-12-08.html",
-    "headline": "就业走弱 ≠ 降息 × AI 风险转向财报可信度 × 英国消费偏弱",
-    "regime": {
-      "label": "Mixed · 偏 Risk-off",
-      "basis": "Interpretation（基于报告事实，非模型打分）",
-      "evidence": [
-        "美股科技股领跌：Nasdaq −1.49%，Nvidia −5.7%",
-        "美国就业转弱，但市场仍预期 Fed 加息 25bps",
-        "US 10Y 接近 5%，英镑跌至 20 个月低位",
-        "Brent 回落至 $90 以下，能源通胀压力缓解（偏正面）"
-      ]
-    },
-    "missed": [
-      "12月4日 NFP −6k，远低于预期 +90k",
-      "12月4日 Nvidia 延迟提交 10-Q，披露 Material Weaknesses",
-      "12月1–4日 AWS re:Invent 发布 Ergo / Trainium3SR",
-      "12月2日 AI 相关债务发行今年已超 $500bn",
-      "12月7日 Verizon 以约 $6.5bn 收购 Fidium"
-    ],
-    "banking": [
-      {"sector": "Consumer & Retail", "change": "消费增速放缓", "opportunity": "季节性 RCF、ABL、支付业务", "risk": "库存积压、促销压缩利润"},
-      {"sector": "Manufacturing", "change": "油价下降、英镑偏弱", "opportunity": "FX Hedging、设备融资", "risk": "进口原材料成本"},
-      {"sector": "Food Distribution", "change": "能源成本可能缓解", "opportunity": "Inventory Finance、应收账款融资", "risk": "客户集中度及利润率"},
-      {"sector": "Telecom", "change": "光纤行业整合", "opportunity": "Acquisition Finance、银团贷款", "risk": "高资本开支及高杠杆"},
-      {"sector": "Data Centres", "change": "巨量融资需求", "opportunity": "Project Finance、Structured Finance", "risk": "客户集中、建设延期、再融资"},
-      {"sector": "Professional Services", "change": "AI 进入企业内部", "opportunity": "技术投资融资、Transaction Banking", "risk": "商业模式变化、人员成本"},
-      {"sector": "高杠杆企业", "change": "BoE 可能进一步加息", "opportunity": "Hedging、Refinancing", "risk": "Interest Cover 及 Covenant 压力"}
-    ],
-    "knowledge": {"term": "Material Weakness", "zh": "重大内部控制缺陷", "text": "内部控制存在严重缺陷，可能导致重大财务错误未被及时发现或纠正。Nvidia 案例说明：披露 Material Weakness ≠ 财务造假，也不等于需要重述，但会提高 Financial Reporting Risk 与投资者要求的 Risk Premium。"}
+ {
+  "date": "2026-12-11",
+  "title": "Market & AI Intelligence Report",
+  "subtitle": "2026年12月11日｜星期五｜09:30 UK Time · Catch-up 12月8日晚—12月11日早",
+  "file": "briefings/2026-12-11.html",
+  "headline": "Fed 点阵图上移 × AI 融资出现断点（Nscale）× 英国零增长仍可能加息",
+  "regime": {
+   "label": "Risk-off",
+   "basis": "Interpretation（基于报告事实，非模型打分）",
+   "evidence": [
+    "12月10日 S&P 500 −2.91%，Nasdaq −3.03%，SOX −4.69%，VIX 升至 26.23",
+    "Fed 加息至 4.00%–4.25%，Dot Plot 2027 中位数 4.6%（9月 4.1%）",
+    "12月11日亚洲早盘 Kospi −5.4%，Taiex −5.3%，Nikkei −3.8%",
+    "Nscale 暂停 Anthropic 数据中心；Oracle CDS 成本高于平均垃圾债利差（据 Bloomberg 数据）"
+   ]
+  },
+  "missed": [
+   "12月9日 FOMC 加息 25bps（12-0），2027 年预计至少再加两次",
+   "12月10日 US CPI 3.7% y/y，Core 2.9% y/y，均符合预期",
+   "12月9日 Nvidia 提交延迟 10-Q，披露 SEC / DOJ / 商务部调查",
+   "12月10日 Nscale 暂停 West Virginia Anthropic 数据中心（媒体报道）",
+   "12月11日 英国10月 GDP 0.0% m/m",
+   "12月9–10日 中国中央经济工作会议：财政更积极、货币适度宽松",
+   "12月10日 HKMA 上调 Base Rate，香港银行2023年来首次上调 Prime"
+  ],
+  "banking": [
+   {
+    "sector": "Data Centres",
+    "change": "Neocloud 融资收紧，Nscale 项目暂停",
+    "opportunity": "强租户、已建成资产的 IG 结构融资；Refinancing",
+    "risk": "建设期资金缺口、客户集中、担保方信用"
+   },
+   {
+    "sector": "Industrials",
+    "change": "AI 项目延期影响设备订单",
+    "opportunity": "营运资金、Supply Chain Finance",
+    "risk": "订单取消、预付款风险"
+   },
+   {
+    "sector": "高杠杆美元借款人",
+    "change": "2027 Dot Plot 中位数 4.6%",
+    "opportunity": "利率 Swap / Cap、Refinancing",
+    "risk": "Interest Cover 及 Covenant 压力"
+   },
+   {
+    "sector": "英国中型企业",
+    "change": "GDP 零增长 + 12月可能加息",
+    "opportunity": "Hedging、RCF 重组",
+    "risk": "收入停滞与利息上升同时发生"
+   },
+   {
+    "sector": "Consumer & Retail",
+    "change": "美国零售增速18个月低点；英国零售地产重组",
+    "opportunity": "ABL、季节性 RCF、Sale-and-Leaseback 融资",
+    "risk": "库存、租赁负债、可抵押资产减少"
+   },
+   {
+    "sector": "Telecom",
+    "change": "BT / TalkTalk 进入 CMA 审查",
+    "opportunity": "Acquisition Finance",
+    "risk": "审批延期、整合成本"
+   },
+   {
+    "sector": "Financial Institutions",
+    "change": "FCA/BoE Tokenisation Roadmap（2028年中）",
+    "opportunity": "托管、数字资产结算、代币化存款",
+    "risk": "运营韧性、网络安全"
+   }
+  ],
+  "knowledge": {
+   "term": "Neutral Rate（Longer-run Rate）",
+   "zh": "中性利率",
+   "text": "既不刺激也不抑制经济的政策利率水平。Fed 本次把长期利率中位数从 3.2% 上调至 3.4%：长期利率“锚”上移 → 长期贷款与债券贴现率上升 → 数据中心、基建等长期资产估值下降。"
   }
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Market & AI Intelligence Report",
+  "subtitle": "2026年12月8日｜星期二｜09:11 UK Time · Catch-up 12月1日—12月8日",
+  "file": "briefings/2026-12-08.html",
+  "headline": "就业走弱 ≠ 降息 × AI 风险转向财报可信度 × 英国消费偏弱",
+  "regime": {
+   "label": "Mixed · 偏 Risk-off",
+   "basis": "Interpretation（基于报告事实，非模型打分）",
+   "evidence": [
+    "美股科技股领跌：Nasdaq −1.49%，Nvidia −5.7%",
+    "美国就业转弱，但市场仍预期 Fed 加息 25bps",
+    "US 10Y 接近 5%，英镑跌至 20 个月低位",
+    "Brent 回落至 $90 以下，能源通胀压力缓解（偏正面）"
+   ]
+  },
+  "missed": [
+   "12月4日 NFP −6k，远低于预期 +90k",
+   "12月4日 Nvidia 延迟提交 10-Q，披露 Material Weaknesses",
+   "12月1–4日 AWS re:Invent 发布 Ergo / Trainium3SR",
+   "12月2日 AI 相关债务发行今年已超 $500bn",
+   "12月7日 Verizon 以约 $6.5bn 收购 Fidium"
+  ],
+  "banking": [
+   {
+    "sector": "Consumer & Retail",
+    "change": "消费增速放缓",
+    "opportunity": "季节性 RCF、ABL、支付业务",
+    "risk": "库存积压、促销压缩利润"
+   },
+   {
+    "sector": "Manufacturing",
+    "change": "油价下降、英镑偏弱",
+    "opportunity": "FX Hedging、设备融资",
+    "risk": "进口原材料成本"
+   },
+   {
+    "sector": "Food Distribution",
+    "change": "能源成本可能缓解",
+    "opportunity": "Inventory Finance、应收账款融资",
+    "risk": "客户集中度及利润率"
+   },
+   {
+    "sector": "Telecom",
+    "change": "光纤行业整合",
+    "opportunity": "Acquisition Finance、银团贷款",
+    "risk": "高资本开支及高杠杆"
+   },
+   {
+    "sector": "Data Centres",
+    "change": "巨量融资需求",
+    "opportunity": "Project Finance、Structured Finance",
+    "risk": "客户集中、建设延期、再融资"
+   },
+   {
+    "sector": "Professional Services",
+    "change": "AI 进入企业内部",
+    "opportunity": "技术投资融资、Transaction Banking",
+    "risk": "商业模式变化、人员成本"
+   },
+   {
+    "sector": "高杠杆企业",
+    "change": "BoE 可能进一步加息",
+    "opportunity": "Hedging、Refinancing",
+    "risk": "Interest Cover 及 Covenant 压力"
+   }
+  ],
+  "knowledge": {
+   "term": "Material Weakness",
+   "zh": "重大内部控制缺陷",
+   "text": "内部控制存在严重缺陷，可能导致重大财务错误未被及时发现或纠正。Nvidia 案例说明：披露 Material Weakness ≠ 财务造假，也不等于需要重述，但会提高 Financial Reporting Risk 与投资者要求的 Risk Premium。"
+  }
+ }
 ]

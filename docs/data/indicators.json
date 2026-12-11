@@ -218,8 +218,16 @@
    "pce",
    "ppi"
   ],
-  "latest": null,
-  "next": "2026-12-10 13:30"
+  "latest": {
+   "period": "2026年11月",
+   "actual": "3.7% y/y；−0.1% m/m（Core 2.9% y/y，+0.2% m/m）",
+   "consensus": "媒体称符合预期（具体数值未核实）",
+   "previous": "10月 +0.4% m/m；9月 3.7% y/y（Core 2.6%）",
+   "surprise": "符合预期",
+   "released": "2026-12-10",
+   "source": "BLS（经 US Inflation Calculator、Vista Partners 转述）"
+  },
+  "next": "2027-01-13 13:30"
  },
  {
   "id": "pce",
@@ -370,7 +378,7 @@
    "released": "2026-12-09",
    "source": "Federal Reserve FOMC statement"
   },
-  "next": "下一次 FOMC 日期见 Fed 官网日历"
+  "next": "2027-01-27（FOMC 1月26–27日）"
  },
  {
   "id": "dotplot",
@@ -406,8 +414,16 @@
   "related": [
    "fedfunds"
   ],
-  "latest": null,
-  "next": null
+  "latest": {
+   "period": "2026年12月 SEP",
+   "actual": "2027 中位数 4.6%；2028 4.1%；Longer-run 3.4%",
+   "consensus": "—",
+   "previous": "9月：2027 4.1%；Longer-run 3.2%",
+   "surprise": "上调；17/18 官员预计 2027 至少再加两次",
+   "released": "2026-12-09",
+   "source": "Fed SEP（经 J.P. Morgan Chase 文章转述）"
+  },
+  "next": "2027-03 FOMC（SEP 季度更新）"
  },
  {
   "id": "ust2y",
@@ -445,13 +461,13 @@
    "fedfunds"
   ],
   "latest": {
-   "period": "2026-12-08",
-   "actual": "约 4.79%",
+   "period": "2026-12-10 收盘",
+   "actual": "约 4.78%",
    "consensus": "—",
-   "previous": "未入库",
+   "previous": "约 4.78%（12月9日）",
    "surprise": "—",
-   "released": "2026-12-08",
-   "source": "报告早间快照"
+   "released": "2026-12-10",
+   "source": "CEO Economy（媒体）"
   },
   "next": null
  },
@@ -490,13 +506,13 @@
    "ust2y"
   ],
   "latest": {
-   "period": "2026-12-08",
-   "actual": "略低于 5.00%",
+   "period": "2026-12-10 收盘",
+   "actual": "约 4.92%–4.93%",
    "consensus": "—",
-   "previous": "未入库",
-   "surprise": "—",
-   "released": "2026-12-08",
-   "source": "报告早间快照（未取得精确值）"
+   "previous": "约 4.92%（12月9日）",
+   "surprise": "各源方向不一致",
+   "released": "2026-12-10",
+   "source": "Motley Fool、CEO Economy（媒体）"
   },
   "next": null
  },
@@ -538,10 +554,10 @@
   "latest": {
    "period": "截至 2026-12-07",
    "actual": "4.00%",
-   "consensus": "12月17日加息概率约 85.8%（LSEG）",
+   "consensus": "12月17日加息 25bps 至 4.25%（StanChart 12月10日预测 6:3；UBS 12月7日）",
    "previous": "—",
    "surprise": "—",
-   "released": "2026-12-07",
+   "released": "2026-12-10",
    "source": "BoE；LSEG 市场定价"
   },
   "next": "2026-12-17 12:00"
@@ -646,8 +662,16 @@
    "BoE 降息压力上升"
   ],
   "related": [],
-  "latest": null,
-  "next": "2026-12-11 07:00"
+  "latest": {
+   "period": "2026年10月",
+   "actual": "0.0% m/m；3m/3m +0.6%",
+   "consensus": "未核实",
+   "previous": "9月 +0.2% m/m；截至9月 3m/3m +0.7%",
+   "surprise": "—",
+   "released": "2026-12-11",
+   "source": "ONS（经 The Intermediary、MLQ.ai 转述）"
+  },
+  "next": "2027-01（11月数据，日期待 ONS 确认）"
  },
  {
   "id": "uklabour",
@@ -925,13 +949,13 @@
    "wti"
   ],
   "latest": {
-   "period": "2026-12-08 07:00 GMT",
-   "actual": "$89.49",
+   "period": "2026-12-11 亚洲早盘",
+   "actual": "$86.95",
    "consensus": "—",
-   "previous": "$89.89（12月7日结算）",
-   "surprise": "−0.4%",
-   "released": "2026-12-08",
-   "source": "Reuters"
+   "previous": "未核实",
+   "surprise": "−3.6%",
+   "released": "2026-12-11",
+   "source": "AP"
   },
   "next": null
  },
@@ -967,13 +991,13 @@
    "brent"
   ],
   "latest": {
-   "period": "2026-12-08 07:00 GMT",
-   "actual": "$81.09",
+   "period": "2026-12-11 亚洲早盘",
+   "actual": "$78.74",
    "consensus": "—",
-   "previous": "$81.59（12月7日结算）",
-   "surprise": "−0.6%",
-   "released": "2026-12-08",
-   "source": "Reuters"
+   "previous": "未核实",
+   "surprise": "−3.9%",
+   "released": "2026-12-11",
+   "source": "AP"
   },
   "next": null
  },
@@ -1130,7 +1154,15 @@
    "IPO/发债窗口收窄"
   ],
   "related": [],
-  "latest": null,
+  "latest": {
+   "period": "2026-12-10 收盘",
+   "actual": "26.23",
+   "consensus": "—",
+   "previous": "约 20.73",
+   "surprise": "+5.50 点（约 +26.5%）",
+   "released": "2026-12-10",
+   "source": "CEO Economy、Vista Partners"
+  },
   "next": null
  },
  {
