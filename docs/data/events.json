@@ -1,5 +1,650 @@
 [
  {
+  "published": "2026-12-14",
+  "market": "Secondary Market",
+  "companies": [
+   "Broadcom",
+   "Micron",
+   "Meta",
+   "CoreWeave",
+   "Chevron",
+   "Exxon Mobil",
+   "United Airlines"
+  ],
+  "themes": [
+   "ai-infrastructure-financing"
+  ],
+  "sectors": [
+   "AI",
+   "Semis & Memory",
+   "Energy & Resources"
+  ],
+  "chain": [
+   "芯片股反弹",
+   "Neocloud 继续承压",
+   "AI 内部分化"
+  ],
+  "watch": [
+   "12月14日 Oracle 财报",
+   "12月17日 Micron 财报",
+   "VIX 能否回到 20 以下"
+  ],
+  "indicators": [
+   "vix",
+   "ust2y",
+   "ust10y"
+  ],
+  "sources": [
+   {
+    "name": "CEO Economy",
+    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11",
+    "date": "2026-12-11",
+    "type": "media"
+   },
+   {
+    "name": "AP（via ClickOrlando）",
+    "url": "https://www.clickorlando.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off",
+    "date": "2026-12-14",
+    "type": "media"
+   }
+  ],
+  "id": "e-2026-12-11-us-rebound",
+  "date": "2026-12-11",
+  "importance": 4,
+  "category": "Markets",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "verification": "media",
+  "title": "12月11日美股分化：Nasdaq +1.09%、SOX +4.24%，但 S&P 500 全周 −3.16%；CoreWeave −7.2%",
+  "summary": "AI 交易从“全卖”变成“挑着买”：有 Hyperscaler 现金流支撑的芯片被买回，依赖融资的 Neocloud 继续被卖。",
+  "facts": "S&P 500 +0.28% 至 7,066.17（全周 −3.16%，距10月6日高点约 −9.6%）；Nasdaq +1.09% 至 23,587.96；Dow −0.31% 至 48,993.88；Russell 2000 −0.26%（全周 −4.57%）；SOX +4.24% 至 9,167.84；VIX 23.25（前值 26.23）。Broadcom +8.72%、Micron +6.62%、Meta +5.85%；CoreWeave −7.24%、Chevron −5.53%、Exxon −5.26%。United +10.8%、American +9.3%（AP）。2Y 4.74%、10Y 4.88%（均 −4/−5bps）。",
+  "interpretation": "反弹集中在大盘 AI 芯片；小盘股、周期股仍弱，风险偏好未全面恢复。油价暴跌造成航空与能源的反向波动。",
+  "so_what": "AI 相关授信应区分“买家现金流来自 Hyperscaler”与“依赖外部融资的 Neocloud”。",
+  "mover": true,
+  "sector": "AI"
+ },
+ {
+  "published": "2026-12-14",
+  "market": "Secondary Market",
+  "companies": [
+   "SK Hynix"
+  ],
+  "themes": [],
+  "sectors": [
+   "Semis & Memory"
+  ],
+  "chain": [],
+  "watch": [
+   "BoJ 12月18日",
+   "中国 11 月经济数据"
+  ],
+  "indicators": [],
+  "sources": [
+   {
+    "name": "AP（via ClickOrlando）",
+    "url": "https://www.clickorlando.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off",
+    "date": "2026-12-14",
+    "type": "media"
+   },
+   {
+    "name": "Saxo Asia Market Quick Take",
+    "url": "https://www.home.saxo/en-mena/content/articles/macro/asia-market-quick-take--14-december-2026-14122026",
+    "date": "2026-12-14",
+    "type": "media"
+   }
+  ],
+  "id": "e-2026-12-14-asia",
+  "date": "2026-12-14",
+  "importance": 3,
+  "category": "Markets",
+  "geography": "INTL",
+  "regions": [
+   "INTL",
+   "HK",
+   "CN"
+  ],
+  "verification": "media",
+  "title": "12月14日亚洲早盘反弹：Nikkei +2.1%、Kospi +1.9%、Taiex +1.2%、恒指 +0.4%",
+  "summary": "上周跌幅最大的日韩台反弹最多，体现 AI 硬件链高 Beta 特征。",
+  "facts": "AP 早盘快照：Nikkei 58,771.65（+2.1%），Kospi 5,160.50（+1.9%），Taiex +1.2%，Hang Seng 22,312.22（+0.4%），Shanghai +0.1%，ASX 200 8,862.60（−0.1%）。S&P/Dow 期货约 +0.5%（Saxo 称 +0.4%）。USD/JPY 161.39。Saxo：SK Hynix 约 20 万亿韩元回购预计本周完成。",
+  "interpretation": "本周亚洲的关键变量是 BoJ 加息与中国 11 月数据，而非 AI 本身。",
+  "so_what": "亚洲 AI 硬件供应链客户的股价波动仍大，股票质押类融资需保守。",
+  "sector": "Semis & Memory"
+ },
+ {
+  "published": "2026-12-14",
+  "market": "Secondary Market",
+  "companies": [
+   "Chevron",
+   "Exxon Mobil",
+   "United Airlines",
+   "American Airlines"
+  ],
+  "themes": [
+   "global-trade"
+  ],
+  "sectors": [
+   "Energy & Resources",
+   "Consumer & Retail"
+  ],
+  "chain": [
+   "地缘溢价消退",
+   "油价下跌",
+   "通胀预期下降",
+   "收益率下行；能源现金流下调"
+  ],
+  "watch": [
+   "伊朗战争进展",
+   "OPEC+ 动向",
+   "BoE/ECB 是否提及能源价格"
+  ],
+  "indicators": [
+   "brent",
+   "wti"
+  ],
+  "sources": [
+   {
+    "name": "AP（via ClickOrlando）",
+    "url": "https://www.clickorlando.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off",
+    "date": "2026-12-14",
+    "type": "media"
+   },
+   {
+    "name": "Saxo Asia Market Quick Take",
+    "url": "https://www.home.saxo/en-mena/content/articles/macro/asia-market-quick-take--14-december-2026-14122026",
+    "date": "2026-12-14",
+    "type": "media"
+   }
+  ],
+  "id": "e-2026-12-11-oil-plunge",
+  "date": "2026-12-11",
+  "importance": 4,
+  "category": "Commodities",
+  "geography": "INTL",
+  "regions": [
+   "INTL",
+   "US"
+  ],
+  "verification": "media",
+  "title": "Brent 周五约 −6% 至 $84.77，四个月低点：伊朗战争权力决议、以色列新政府、IEA 供应判断",
+  "summary": "地缘溢价消退而非需求崩溃；对通胀是外生帮助，但战争仍在，溢价可能回来。",
+  "facts": "AP：Brent 12月11日跌约 6% 至 $84.77（触及四个月低点），12月14日早盘 +0.7% 至 $83.62；WTI $77.76。Saxo：美国众议院通过伊朗战争权力决议；Knesset 批准 Gadi Eisenkot 少数派政府；IEA 下调全球石油供应估计。Reuters 标题：IEA 称 2027 年过剩将小于预期。",
+  "interpretation": "油价下跌主要是风险溢价回吐；航空、物流受益，能源股与 RBL 借款人承压。",
+  "so_what": "能源客户 Borrowing Base 重估；航空客户燃油对冲策略需复盘。",
+  "sector": "Energy & Resources"
+ },
+ {
+  "published": "2026-12-14",
+  "market": "Secondary Market",
+  "companies": [],
+  "themes": [],
+  "sectors": [],
+  "chain": [],
+  "watch": [
+   "3月19日拨款到期"
+  ],
+  "indicators": [],
+  "sources": [
+   {
+    "name": "Saxo Asia Market Quick Take",
+    "url": "https://www.home.saxo/en-mena/content/articles/macro/asia-market-quick-take--14-december-2026-14122026",
+    "date": "2026-12-14",
+    "type": "media"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+    "date": "2026-12-11",
+    "type": "media"
+   }
+  ],
+  "id": "e-2026-12-11-shutdown-averted",
+  "date": "2026-12-11",
+  "importance": 3,
+  "category": "Policy",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "verification": "media",
+  "title": "美国停摆被避免：临时拨款法案签署，资金延至 3月19日",
+  "summary": "数据发布不受影响，但财政争议推迟到 3 月。",
+  "facts": "参议院 12月11日通过临时拨款法案，Trump 签署，大部分联邦机构资金延至 3月19日（Saxo；ABC、CNBC、PBS 标题）。投票票数未核实。",
+  "interpretation": "12 月 PPI、零售与 1 月 CPI、NFP 可正常发布。",
+  "so_what": "3月19日前后需关注美国财政不确定性对政府承包商现金流的影响。",
+  "sector": "Macro"
+ },
+ {
+  "published": "2026-12-14",
+  "market": "Secondary Market",
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "sectors": [],
+  "chain": [
+   "Tankan 改善",
+   "BoJ 加息",
+   "日元融资成本上升",
+   "carry trade 平仓风险"
+  ],
+  "watch": [
+   "BoJ 12月18日决议",
+   "USD/JPY 是否突破 162",
+   "日本干预"
+  ],
+  "indicators": [],
+  "sources": [
+   {
+    "name": "Saxo Asia Market Quick Take",
+    "url": "https://www.home.saxo/en-mena/content/articles/macro/asia-market-quick-take--14-december-2026-14122026",
+    "date": "2026-12-14",
+    "type": "media"
+   },
+   {
+    "name": "Trading Economics Week Ahead",
+    "url": "https://tradingeconomics.com/articles/12112026162654.htm",
+    "date": "2026-12-11",
+    "type": "media"
+   }
+  ],
+  "id": "e-2026-12-14-tankan-boj",
+  "date": "2026-12-14",
+  "importance": 4,
+  "category": "Rates",
+  "geography": "INTL",
+  "regions": [
+   "INTL"
+  ],
+  "verification": "media",
+  "title": "日本 Q4 Tankan 大型制造业 27（Q3 24）；BoJ 预计本周加息至 1.5%",
+  "summary": "企业信心改善 + 日元疲弱，为 BoJ 加息提供理由；carry trade 平仓风险上升。",
+  "facts": "Saxo：Q4 Tankan 大型制造业信心 27（Q3 24），高于长期平均；JGB 期货下跌。Trading Economics：BoJ 预计加息 25bps 至 1.5%。USD/JPY 约 161.4；日本财务官 Mimura 警告过度波动会“naturally be corrected”。",
+  "interpretation": "BoJ 加息与美元走强并存，日元套息交易的融资成本上升。",
+  "so_what": "日元融资客户的利率与汇率风险同步上升。",
+  "sector": "Macro"
+ },
+ {
+  "published": "2026-12-14",
+  "market": "Secondary Market",
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "sectors": [],
+  "chain": [
+   "工资/服务业通胀",
+   "二轮效应担忧",
+   "BoE 加息",
+   "SONIA 上升",
+   "Interest Cover 下降"
+  ],
+  "watch": [
+   "12月15日 UK Labour Market",
+   "12月16日 UK CPI",
+   "12月17日投票分布与指引"
+  ],
+  "indicators": [
+   "bankrate",
+   "ukcpi",
+   "uklabour",
+   "sonia"
+  ],
+  "sources": [
+   {
+    "name": "Investing.com（via Yahoo Finance）",
+    "url": "https://finance.yahoo.com/economy/policy/articles/boe-preview-economists-expect-december-082524481.html",
+    "date": "2026-12-14",
+    "type": "media"
+   },
+   {
+    "name": "Trading Economics Week Ahead",
+    "url": "https://tradingeconomics.com/articles/12112026162654.htm",
+    "date": "2026-12-11",
+    "type": "media"
+   }
+  ],
+  "id": "e-2026-12-14-boe-preview",
+  "date": "2026-12-14",
+  "importance": 5,
+  "category": "Rates",
+  "geography": "UK",
+  "regions": [
+   "UK"
+  ],
+  "verification": "expectation",
+  "title": "BoE 12月17日前瞻：Goldman、Deutsche 预计 5-4 加息至 4.25%；市场定价 75%–90%",
+  "summary": "加息是“险胜”，12月15日工资与16日 CPI（预期 3.9%）决定投票走向。",
+  "facts": "Investing.com（via Yahoo，12月14日）：Goldman（James Moberly）称加息“probably”；Deutsche（Sanjay Raja）把下一次加息提前到 12 月，51% 对 49%。均预计 5-4，Breeden、Ramsden、Dhingra、Taylor 倾向维持；Deutsche 提示 5-3-1（Mann 投 50bps）。路径：Goldman 2027 维持 4.25%；Deutsche 2027 Q2 再加一次。市场定价：Yahoo 称约 75%，Trading Economics 称近 90% 并在 2027 年再加两次。Trading Economics：UK CPI 预期升至 3.9%。",
+  "interpretation": "BoE 关注工资与服务业通胀的二轮效应，而非 GDP 零增长或油价本身。",
+  "so_what": "SONIA 借款人年底大概率多 25bps；路径分歧大，Cap 比全额 Swap 更值得讨论。",
+  "sector": "Macro"
+ },
+ {
+  "published": "2026-12-14",
+  "market": "Secondary Market",
+  "companies": [],
+  "themes": [
+   "global-trade"
+  ],
+  "sectors": [],
+  "chain": [],
+  "watch": [
+   "会谈声明",
+   "1月10日休战到期"
+  ],
+  "indicators": [
+   "cn_trade"
+  ],
+  "sources": [
+   {
+    "name": "Trading Economics Week Ahead",
+    "url": "https://tradingeconomics.com/articles/12112026162654.htm",
+    "date": "2026-12-11",
+    "type": "media"
+   },
+   {
+    "name": "Washington Times（标题）",
+    "url": "https://www.washingtontimes.com/news/2026/dec/11/fragile-us-china-trade-truce-looms-g20/",
+    "date": "2026-12-11",
+    "type": "media"
+   }
+  ],
+  "id": "e-2026-12-14-g20-trump-xi",
+  "date": "2026-12-14",
+  "importance": 4,
+  "category": "Policy",
+  "geography": "CN",
+  "regions": [
+   "CN",
+   "US",
+   "INTL"
+  ],
+  "verification": "reported",
+  "title": "G20 Miami：Trump–习近平会谈讨论延长 2027年1月10日到期的贸易休战",
+  "summary": "结果未出；延长 → 关税不确定性下降，利好中国出口链与贸易融资。",
+  "facts": "Washington Times（12月11日）、NewsLantern（12月13日）等标题：G20 在 Miami 开幕，Trump 与习近平会面讨论延长美中贸易休战。Trading Economics：休战 1月10日到期，Trump 表示有意延长。会谈结果未核实。",
+  "interpretation": "中国 11 月出口 +30.2%、顺差 $1,175 亿是谈判焦点；“适度扩大进口”或为筹码。",
+  "so_what": "中国出口链客户贸易融资需求取决于休战结果。",
+  "sector": "Macro"
+ },
+ {
+  "published": "2026-12-14",
+  "market": "Secondary Market",
+  "companies": [],
+  "themes": [],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "chain": [],
+  "watch": [
+   "首批银行申请",
+   "OCC/Fed 配套规则",
+   "1月18日生效"
+  ],
+  "indicators": [],
+  "sources": [
+   {
+    "name": "The Block",
+    "url": "https://theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+    "date": "2026-12-11",
+    "type": "media"
+   },
+   {
+    "name": "Duane Morris Banking Law Blog",
+    "url": "https://blogs.duanemorris.com/bankinglaw/2026/12/10/fdic-finalizes-genius-act-rule-for-bank-subsidiary-stablecoin-issuers/",
+    "date": "2026-12-10",
+    "type": "media"
+   }
+  ],
+  "id": "e-2026-12-11-fdic-genius",
+  "date": "2026-12-10",
+  "importance": 4,
+  "category": "Regulation",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "verification": "media",
+  "title": "FDIC 通过 GENIUS Act 最终规则：受监管银行可通过子公司发行支付型稳定币，2027年1月18日生效",
+  "summary": "去合并 + 无穿透存款保险，把稳定币与银行资产负债表隔离；大银行更可能选择代币化存款。",
+  "facts": "The Block（12月11日）：FDIC 董事会“周四”通过。30 天判断申请完整性、120 天审批；最低资本 $500 万，母行须去合并；1:1 储备，单一对手方上限 40%（美债、中央清算回购除外）；一般两个工作日赎回，24 小时赎回超发行量 10% 须立即通知 FDIC；储备存款不对代币持有人穿透保险，符合存款定义的代币化存款与传统存款同等受保；生效日 2027年1月18日。",
+  "interpretation": "规则清楚区分稳定币与代币化存款，银行业务模式将分化。",
+  "so_what": "FIG 客户的数字现金策略、托管与储备管理是新业务机会。",
+  "sector": "Banks"
+ },
+ {
+  "published": "2026-12-14",
+  "market": "Secondary Market",
+  "companies": [
+   "UnionPay International",
+   "HKMA"
+  ],
+  "themes": [],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "chain": [],
+  "watch": [
+   "交易量披露",
+   "参与机构扩容"
+  ],
+  "indicators": [],
+  "sources": [
+   {
+    "name": "HKMA 新闻稿",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261211-3/",
+    "date": "2026-12-11",
+    "type": "official"
+   }
+  ],
+  "id": "e-2026-12-14-hk-fps-unionpay",
+  "date": "2026-12-14",
+  "importance": 3,
+  "category": "Payments",
+  "geography": "HK",
+  "regions": [
+   "HK",
+   "CN"
+  ],
+  "verification": "official",
+  "title": "FPS x UnionPay QR 今日上线：转数快可在 40+ 市场、1 亿+ 银联商户扫码支付",
+  "summary": "香港即时支付系统“出海”，利好银行手机渠道，压缩传统跨境卡手续费。",
+  "facts": "HKMA 12月11日新闻稿：服务 12月14日推出；用户经参与机构手机银行/电子钱包扫描银联及合作商户二维码，经 FPS 即时扣款；覆盖 40 多个市场、超过 1 亿商户；首批 9 家参与机构。HKMA 副总裁李达志：“We are pleased to establish this linkage with UnionPay”。",
+  "interpretation": "即时支付 + 国际网络的连接，服务人民币跨境使用政策目标。",
+  "so_what": "香港零售银行跨境消费流水留存；卡业务收入承压。",
+  "sector": "Banks"
+ },
+ {
+  "published": "2026-12-14",
+  "market": "Secondary Market",
+  "companies": [
+   "HKEX"
+  ],
+  "themes": [],
+  "sectors": [
+   "FIG"
+  ],
+  "chain": [],
+  "watch": [
+   "咨询期与过渡安排"
+  ],
+  "indicators": [],
+  "sources": [
+   {
+    "name": "HKEX 咨询文件",
+    "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/December-2026-Integration-of-GEM/Consultation-Paper/cp202612.pdf",
+    "date": "2026-12-11",
+    "type": "official"
+   },
+   {
+    "name": "SCMP",
+    "url": "https://scmp.com/business/banking-finance/article/3377746/hkex-launches-consultation-merging-gem-main-board",
+    "date": "2026-12-11",
+    "type": "media"
+   }
+  ],
+  "id": "e-2026-12-11-hkex-gem",
+  "date": "2026-12-11",
+  "importance": 3,
+  "category": "Regulation",
+  "geography": "HK",
+  "regions": [
+   "HK"
+  ],
+  "verification": "reported",
+  "title": "HKEX 就 GEM 并入主板展开咨询",
+  "summary": "运行 27 年的创业板或被取消，小型发行人上市与再融资渠道重组。",
+  "facts": "HKEX 发布“Integration of GEM”咨询文件（12月，全文未读取）。Bloomberg 标题：HKEX 计划取消丑闻频发的 GEM；SCMP：GEM 作为独立板块的日子“may be numbered”。过渡安排未核实。",
+  "interpretation": "GEM 流动性差、壳股问题突出，整合有利市场质量。",
+  "so_what": "小盘股质押融资的抵押品流动性需重估。",
+  "sector": "FIG"
+ },
+ {
+  "published": "2026-12-14",
+  "market": "Secondary Market",
+  "companies": [
+   "Goldman Sachs"
+  ],
+  "themes": [],
+  "sectors": [
+   "Banks",
+   "AI"
+  ],
+  "chain": [],
+  "watch": [
+   "1月中旬大行 Q4 财报的费用指引"
+  ],
+  "indicators": [],
+  "sources": [
+   {
+    "name": "Bloomberg（via Crypto Briefing）",
+    "url": "https://cryptobriefing.com/goldman-sachs-cut-junior-banker-hiring-ai/",
+    "date": "2026-12-11",
+    "type": "media"
+   }
+  ],
+  "id": "e-2026-12-11-goldman-junior",
+  "date": "2026-12-11",
+  "importance": 3,
+  "category": "Banking",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "verification": "reported",
+  "title": "Goldman Sachs 考虑把初级投行人员招聘削减至少 10%，AI 接手基础工作",
+  "summary": "AI 降本从“提效”进入“改变招聘结构”。",
+  "facts": "Bloomberg 12月11日报道（多家媒体转述）：Goldman 考虑削减初级银行家招聘至少 10%。另据 Yahoo Finance 标题，Goldman 在上线前取消比特币收益 ETF。",
+  "interpretation": "投行人力成本结构调整，与 Wells Fargo 裁员信号一致。",
+  "so_what": "银行业费用指引可能下调；但运营与模型风险上升。",
+  "sector": "Banks"
+ },
+ {
+  "published": "2026-12-14",
+  "market": "Secondary Market",
+  "companies": [],
+  "themes": [
+   "private-credit",
+   "credit-cycle"
+  ],
+  "sectors": [
+   "FIG"
+  ],
+  "chain": [],
+  "watch": [
+   "私募信贷违约率",
+   "BDC 估值"
+  ],
+  "indicators": [],
+  "sources": [
+   {
+    "name": "CNBC（标题，via feeds）",
+    "date": "2026-12-11",
+    "type": "media"
+   },
+   {
+    "name": "Private Equity International（标题，via feeds）",
+    "date": "2026-12-11",
+    "type": "media"
+   }
+  ],
+  "id": "e-2026-12-11-private-credit-refi",
+  "date": "2026-12-11",
+  "importance": 3,
+  "category": "Credit",
+  "geography": "US",
+  "regions": [
+   "US",
+   "INTL"
+  ],
+  "verification": "media",
+  "title": "私募信贷面临约 $1,070 亿再融资测试（CNBC）；Morgan Stanley 私募信贷基金赎回请求下降 20%",
+  "summary": "投资者端暂稳，风险集中在浮动利率借款人。",
+  "facts": "CNBC 12月11日标题：随着利率上升，私募信贷 $1,070 亿再融资测试临近（期限口径未核实）。Private Equity International 标题：Morgan Stanley 私募信贷基金赎回请求下降 20%。",
+  "interpretation": "高利率 + 更严格条款使再融资困难，部分借款人可能回流银行。",
+  "so_what": "银行贷款替代、ABL 机会；需更严格现金流压力测试。",
+  "desks": [
+   "buyside"
+  ],
+  "sector": "FIG"
+ },
+ {
+  "published": "2026-12-14",
+  "market": "Secondary Market",
+  "companies": [
+   "Universal Music Group",
+   "Temasek"
+  ],
+  "themes": [],
+  "sectors": [
+   "TMT"
+  ],
+  "chain": [],
+  "watch": [
+   "首批收购标的"
+  ],
+  "indicators": [],
+  "sources": [
+   {
+    "name": "Variety / Hollywood Reporter（标题，via feeds）",
+    "date": "2026-12-11",
+    "type": "media"
+   }
+  ],
+  "id": "e-2026-12-11-umg-temasek",
+  "date": "2026-12-11",
+  "importance": 2,
+  "category": "Deals",
+  "geography": "CN",
+  "regions": [
+   "CN",
+   "INTL"
+  ],
+  "verification": "media",
+  "title": "UMG 与 Temasek 设立约 $8 亿合资公司，投资大中华区音乐版权",
+  "summary": "音乐版权作为低周期相关的类债权资产，受主权基金青睐。",
+  "facts": "Variety、Hollywood Reporter、Dealroom 12月11日报道约 $8 亿合资公司。官方公告未核实。",
+  "interpretation": "版税现金流可做证券化或资产支持融资。",
+  "so_what": "TMT 版权资产的结构化融资机会。",
+  "deal": {
+   "type": "JV",
+   "size": "约 $8 亿",
+   "parties": [
+    "Universal Music Group",
+    "Temasek"
+   ]
+  },
+  "desks": [
+   "buyside"
+  ],
+  "sector": "TMT"
+ },
+ {
   "id": "e-2026-12-09-dotplot",
   "date": "2026-12-09",
   "published": "2026-12-11",
@@ -136,7 +781,8 @@
   "watch": [
    "亚洲及欧洲开盘",
    "Oracle 12月14日财报",
-   "VIX 是否回落"
+   "VIX 是否回落",
+   "12月11日部分反弹：S&P +0.28%、Nasdaq +1.09%、SOX +4.24%"
   ],
   "chain": [
    "加息 + AI 融资担忧",
@@ -206,13 +852,14 @@
   "verification": "media",
   "title": "Nscale 因融资紧张暂停为 Anthropic 建设的 West Virginia 数据中心；此前取消 $1.65bn 收购 Anyscale",
   "summary": "AI 数据中心融资链条的第一个具体“断点”：大客户合同 ≠ 可融资项目。",
-  "facts": "Reuters、FT、Bloomberg、WSJ 12月10日报道 Nscale 暂停/放缓（“managed ramp-down”）West Virginia 站点工作。TechCrunch（10月30日）：Anthropic 为首栋 460MW 建筑签约约 $446 亿；Nvidia 曾讨论提供残值担保。12月9日 Nscale 与 Anyscale 终止 $1.65bn 全股票收购；FT：截至9月九个月净亏损近 $17 亿、收入 $3.07 亿；IPO 推迟至 2027 年，信用支持谈判未完成。",
+  "facts": "Reuters、FT、Bloomberg、WSJ 12月10日报道 Nscale 暂停/放缓（“managed ramp-down”）West Virginia 站点工作。TechCrunch（10月30日）：Anthropic 为首栋 460MW 建筑签约约 $446 亿；Nvidia 曾讨论提供残值担保。12月9日 Nscale 与 Anyscale 终止 $1.65bn 全股票收购；FT：截至9月九个月净亏损近 $17 亿、收入 $3.07 亿；IPO 推迟至 2027 年，信用支持谈判未完成。 后续：CNBC 12月11日标题称 Nscale 签下约 $1,000 亿 AI 合同，“now it’s scrambling for financing”；TechCrunch 标题将暂停与“Nvidia’s austerity”相联系。",
   "interpretation": "Neocloud 依赖外部融资，在高利率与风险溢价上升时最先受压。",
   "so_what": "数据中心贷款需重点看建设期是否 fully funded、电力接入、担保方信用；GPU / 设备抵押的 Advance Rate 应更保守。",
   "watch": [
    "Nvidia 信用支持是否落地",
    "Anthropic 替代方案",
-   "CoreWeave / Nebius 融资"
+   "CoreWeave / Nebius 融资",
+   "Nscale 融资进展（截至12月14日仅有标题）"
   ],
   "chain": [
    "利率上升 + 风险溢价",
@@ -2018,7 +2665,10 @@
    "Capex",
    "债务与融资计划",
    "OCI 增速",
-   "CDS 与信用利差（已高于平均垃圾债利差，据 Bloomberg 数据）"
+   "CDS 与信用利差（已高于平均垃圾债利差，据 Bloomberg 数据）",
+   "FY Capex 指引",
+   "自由现金流",
+   "Finviz 标题：自上次财报股价约 −42%"
   ],
   "chain": [],
   "sources": [

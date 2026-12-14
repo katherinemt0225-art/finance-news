@@ -1,5 +1,81 @@
 [
  {
+  "date": "2026-12-14",
+  "title": "Market & AI Intelligence Report",
+  "subtitle": "2026年12月14日｜星期一｜09:00 UK Time · Catch-up 12月11日早—12月14日早",
+  "file": "briefings/2026-12-14.html",
+  "headline": "AI 芯片反弹但周线重挫 × 央行超级周（BoE 预计 5-4 加息）× 油价跌至四个月低点",
+  "regime": {
+   "label": "Cautious（避险缓和、等待央行）",
+   "basis": "Interpretation（基于报告事实，非模型打分）",
+   "evidence": [
+    "12月11日 Nasdaq +1.09%、SOX +4.24%，但 S&P 500 全周 −3.16%、Russell 2000 全周 −4.57%",
+    "VIX 由 26.23 回落至 23.25，仍高于 20",
+    "12月14日亚洲早盘 Nikkei +2.1%、Kospi +1.9%（AP）",
+    "Brent 周五约 −6% 至 $84.77；美元指数连续第七周上涨（Saxo）"
+   ]
+  },
+  "missed": [
+   "12月11日美股分化：Broadcom +8.7%、Micron +6.6%，CoreWeave −7.2%，能源股约 −5%",
+   "12月11日 Brent 约 −6% 至 $84.77，四个月低点（伊朗战争权力决议、以色列新政府、IEA）",
+   "美国临时拨款法案签署，停摆避免，资金延至 3月19日",
+   "FDIC 通过 GENIUS Act 最终规则：银行子公司可发行支付型稳定币，2027年1月18日生效",
+   "日本 Q4 Tankan 大型制造业 27（Q3 24），BoJ 预计本周加息至 1.5%",
+   "Goldman、Deutsche 预计 BoE 12月17日 5-4 加息至 4.25%",
+   "G20 Miami：Trump–习近平会谈讨论延长贸易休战（结果未核实）",
+   "HK FPS x UnionPay QR 今日上线；HKEX 咨询将 GEM 并入主板"
+  ],
+  "banking": [
+   {
+    "sector": "英国中型企业（SONIA 借款）",
+    "change": "BoE 预计 5-4 加息至 4.25%，2027 路径分歧大",
+    "opportunity": "Interest Rate Cap / Collar、RCF 展期",
+    "risk": "Interest Cover 下降、投资延期"
+   },
+   {
+    "sector": "Airlines / Logistics",
+    "change": "Brent 跌至四个月低点",
+    "opportunity": "燃油对冲重组、飞机融资再融资",
+    "risk": "地缘溢价回归、对冲时点风险"
+   },
+   {
+    "sector": "Energy & Resources",
+    "change": "油价约 −6%，能源股约 −5%",
+    "opportunity": "RBL 重估后的再融资",
+    "risk": "Borrowing Base 下调、现金流低于预算"
+   },
+   {
+    "sector": "Data Centres / Neocloud",
+    "change": "CoreWeave −7.2%；Nscale 寻求融资",
+    "opportunity": "已建成、强租户资产的结构化融资",
+    "risk": "建设期资金缺口、担保方支持减弱"
+   },
+   {
+    "sector": "Private Credit 借款人",
+    "change": "约 $1,070 亿再融资测试（CNBC）",
+    "opportunity": "银行贷款替代、ABL、资产处置融资",
+    "risk": "高杠杆 + 高利率 → 违约上升"
+   },
+   {
+    "sector": "Financial Institutions",
+    "change": "FDIC 稳定币规则；HK FPS x UnionPay",
+    "opportunity": "代币化存款、跨境支付、托管",
+    "risk": "运营韧性、第三方系统中断"
+   },
+   {
+    "sector": "中国出口链",
+    "change": "G20 讨论延长贸易休战（1月10日到期）",
+    "opportunity": "贸易融资、供应链融资",
+    "risk": "休战失败 → 关税冲击"
+   }
+  ],
+  "knowledge": {
+   "term": "Second-round Effects",
+   "zh": "二轮效应",
+   "text": "能源等一次性价格冲击，通过工资谈判和企业定价变成持续性通胀。央行可以“看穿”一轮效应（例如油价本身），但必须遏制二轮效应。这就是为什么油价暴跌、GDP 零增长，BoE 仍可能在12月17日加息：它看的是工资和服务业通胀。"
+  }
+ },
+ {
   "date": "2026-12-11",
   "title": "Market & AI Intelligence Report",
   "subtitle": "2026年12月11日｜星期五｜09:30 UK Time · Catch-up 12月8日晚—12月11日早",

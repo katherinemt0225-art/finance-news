@@ -298,7 +298,7 @@
    "cpi"
   ],
   "latest": null,
-  "next": "2026-12-15"
+  "next": "2026-12-15 13:30（预期 −0.1% m/m，Core +0.2%；前值 +0.3%，Trading Economics）"
  },
  {
   "id": "gdp_us",
@@ -461,12 +461,12 @@
    "fedfunds"
   ],
   "latest": {
-   "period": "2026-12-10 收盘",
-   "actual": "约 4.78%",
+   "period": "2026-12-11 收盘",
+   "actual": "4.74%",
    "consensus": "—",
-   "previous": "约 4.78%（12月9日）",
-   "surprise": "—",
-   "released": "2026-12-10",
+   "previous": "约 4.78%（12月10日）",
+   "surprise": "−4bps",
+   "released": "2026-12-11",
    "source": "CEO Economy（媒体）"
   },
   "next": null
@@ -506,13 +506,13 @@
    "ust2y"
   ],
   "latest": {
-   "period": "2026-12-10 收盘",
-   "actual": "约 4.92%–4.93%",
+   "period": "2026-12-11 收盘",
+   "actual": "4.88%",
    "consensus": "—",
-   "previous": "约 4.92%（12月9日）",
-   "surprise": "各源方向不一致",
-   "released": "2026-12-10",
-   "source": "Motley Fool、CEO Economy（媒体）"
+   "previous": "约 4.92%–4.93%（12月10日）",
+   "surprise": "−5bps（Saxo 亚洲开盘报 4.90%）",
+   "released": "2026-12-11",
+   "source": "CEO Economy（媒体）"
   },
   "next": null
  },
@@ -554,11 +554,11 @@
   "latest": {
    "period": "截至 2026-12-07",
    "actual": "4.00%",
-   "consensus": "12月17日加息 25bps 至 4.25%（StanChart 12月10日预测 6:3；UBS 12月7日）",
+   "consensus": "12月17日加息 25bps 至 4.25%：Goldman、Deutsche 预计 5-4（12月14日）；市场定价约 75%（Investing.com）至近 90%（Trading Economics）",
    "previous": "—",
    "surprise": "—",
-   "released": "2026-12-10",
-   "source": "BoE；LSEG 市场定价"
+   "released": "2026-12-14",
+   "source": "BoE；Investing.com、Trading Economics"
   },
   "next": "2026-12-17 12:00"
  },
@@ -630,7 +630,7 @@
    "bankrate"
   ],
   "latest": null,
-  "next": "2026-12-16 07:00"
+  "next": "2026-12-16 07:00（预期 3.9%，Trading Economics）"
  },
  {
   "id": "ukgdp",
@@ -865,7 +865,7 @@
   "latest": {
    "period": "截至 2026-12-01",
    "actual": "2.50%",
-   "consensus": "12月17日加息 25bps 至 2.75%（概率很高）",
+   "consensus": "12月17日加息 25bps 至 2.75%（年内第三次）；欧元远期指向 2027 年底约 3.03%",
    "previous": "—",
    "surprise": "—",
    "released": "2026-12-01",
@@ -949,11 +949,11 @@
    "wti"
   ],
   "latest": {
-   "period": "2026-12-11 亚洲早盘",
-   "actual": "$86.95",
+   "period": "2026-12-11 收盘",
+   "actual": "$84.77",
    "consensus": "—",
-   "previous": "未核实",
-   "surprise": "−3.6%",
+   "previous": "约 $90（12月10日）",
+   "surprise": "约 −6%，四个月低点；12月14日早盘 $83.62",
    "released": "2026-12-11",
    "source": "AP"
   },
@@ -991,12 +991,12 @@
    "brent"
   ],
   "latest": {
-   "period": "2026-12-11 亚洲早盘",
-   "actual": "$78.74",
+   "period": "2026-12-14 亚洲早盘",
+   "actual": "$77.76",
    "consensus": "—",
-   "previous": "未核实",
-   "surprise": "−3.9%",
-   "released": "2026-12-11",
+   "previous": "约 $77.25（12月11日，Saxo）",
+   "surprise": "+0.7%",
+   "released": "2026-12-14",
    "source": "AP"
   },
   "next": null
@@ -1155,13 +1155,13 @@
   ],
   "related": [],
   "latest": {
-   "period": "2026-12-10 收盘",
-   "actual": "26.23",
+   "period": "2026-12-11 收盘",
+   "actual": "23.25",
    "consensus": "—",
-   "previous": "约 20.73",
-   "surprise": "+5.50 点（约 +26.5%）",
-   "released": "2026-12-10",
-   "source": "CEO Economy、Vista Partners"
+   "previous": "26.23",
+   "surprise": "−2.98 点（−11.4%）",
+   "released": "2026-12-11",
+   "source": "CEO Economy"
   },
   "next": null
  },

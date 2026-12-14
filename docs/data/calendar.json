@@ -121,7 +121,19 @@
   "prev": "—",
   "consensus": "—",
   "why": "全球贸易、经济及 AI 治理",
-  "status": "Confirmed"
+  "status": "进行中：Miami 峰会，Trump–习近平会谈讨论延长贸易休战（结果未核实）"
+ },
+ {
+  "date": "2026-12-14",
+  "time": "",
+  "country": "HK",
+  "type": "Policy",
+  "event": "FPS x UnionPay QR payment 上线",
+  "importance": "Medium",
+  "prev": "—",
+  "consensus": "—",
+  "why": "香港转数快接入 40+ 市场、1 亿+ 银联商户",
+  "status": "已公布：HKMA 12月11日宣布，12月14日推出"
  },
  {
   "date": "2026-12-14",
@@ -138,15 +150,14 @@
  {
   "date": "2026-12-15",
   "time": "",
-  "country": "US",
+  "country": "CN",
   "type": "Economic data",
-  "event": "US PPI",
+  "event": "China 11月工业增加值 / 零售 / 固定资产投资（日期待核实）",
   "importance": "High",
-  "prev": "未入库",
-  "consensus": "未入库",
-  "why": "企业端价格压力",
-  "status": "Confirmed",
-  "indicator": "ppi"
+  "prev": "IP 4.8%；零售 0.4%（10月，媒体）",
+  "consensus": "IP 4.9%；零售 0.7%（Trading Economics）",
+  "why": "内需疲弱程度与降准降息时点",
+  "status": "待确认"
  },
  {
   "date": "2026-12-15",
@@ -162,14 +173,27 @@
   "indicator": "uklabour"
  },
  {
+  "date": "2026-12-15",
+  "time": "13:30",
+  "country": "US",
+  "type": "Economic data",
+  "event": "US PPI（11月）",
+  "importance": "High",
+  "prev": "+0.3% m/m（10月）",
+  "consensus": "−0.1% m/m；Core +0.2%（Trading Economics）",
+  "why": "企业端价格压力",
+  "status": "Confirmed",
+  "indicator": "ppi"
+ },
+ {
   "date": "2026-12-16",
   "time": "07:00",
   "country": "UK",
   "type": "Economic data",
-  "event": "UK CPI",
+  "event": "UK CPI（11月）",
   "importance": "High",
   "prev": "未入库",
-  "consensus": "未入库",
+  "consensus": "3.9%（Trading Economics）",
   "why": "BoE 决议前最后一次通胀数据",
   "status": "Confirmed",
   "indicator": "ukcpi"
@@ -187,16 +211,41 @@
   "status": "预计"
  },
  {
+  "date": "2026-12-16",
+  "time": "13:30",
+  "country": "US",
+  "type": "Economic data",
+  "event": "US Retail Sales（11月，日期待核实）",
+  "importance": "High",
+  "prev": "+0.2% m/m（10月）",
+  "consensus": "0.0%（Trading Economics）",
+  "why": "美国消费是否失速",
+  "status": "待确认"
+ },
+ {
   "date": "2026-12-17",
   "time": "",
   "country": "JP",
   "type": "Central bank",
   "event": "BoJ 会议（至12月18日）",
   "importance": "High",
+  "prev": "1.25%（推算，未核实）",
+  "consensus": "1.50%（Trading Economics）",
+  "why": "日本利率、日元及 carry trade；Q4 Tankan 27（Q3 24）",
+  "status": "Confirmed"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "",
+  "country": "UK",
+  "type": "Economic data",
+  "event": "Flash PMIs（UK / Eurozone，本周，日期待核实）",
+  "importance": "Medium",
   "prev": "未入库",
   "consensus": "未入库",
-  "why": "日本利率及日元",
-  "status": "Confirmed"
+  "why": "12月企业活动",
+  "status": "待确认",
+  "indicator": "pmi"
  },
  {
   "date": "2026-12-17",
@@ -206,7 +255,7 @@
   "event": "BoE MPC 决议",
   "importance": "High",
   "prev": "4.00%",
-  "consensus": "4.25%（StanChart 预计 6:3 加息；LSEG 12月7日概率约 85.8%）",
+  "consensus": "4.25%（Goldman、Deutsche 预计 5-4；市场定价约 75%–90%）",
   "why": "英镑利率、SONIA、企业贷款成本",
   "status": "Confirmed",
   "indicator": "bankrate"
@@ -219,7 +268,7 @@
   "event": "ECB 利率决议",
   "importance": "High",
   "prev": "2.50%",
-  "consensus": "2.75%",
+  "consensus": "2.75%（年内第三次加息）",
   "why": "欧元融资成本",
   "status": "Confirmed",
   "indicator": "ecbrate"
@@ -233,8 +282,32 @@
   "importance": "High",
   "prev": "—",
   "consensus": "未入库",
-  "why": "AI 内存需求、利润率及指引",
+  "why": "AI 内存需求、利润率及指引；同日 Nike、Accenture 财报",
   "status": "Confirmed"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "",
+  "country": "US",
+  "type": "Operating data",
+  "event": "美股 Triple Witching（季度衍生品到期）",
+  "importance": "Medium",
+  "prev": "—",
+  "consensus": "—",
+  "why": "成交量与波动放大",
+  "status": "预计（媒体）"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "",
+  "country": "US",
+  "type": "Earnings",
+  "event": "Carnival 财报",
+  "importance": "Low",
+  "prev": "—",
+  "consensus": "未入库",
+  "why": "油价下跌对邮轮燃油成本",
+  "status": "预计（Saxo）"
  },
  {
   "date": "2026-12-18",
@@ -312,5 +385,30 @@
   "why": "验证劳动力市场是否持续走弱",
   "status": "Confirmed",
   "indicator": "nfp"
+ },
+ {
+  "date": "2027-01-10",
+  "time": "",
+  "country": "US",
+  "type": "Policy",
+  "event": "美中贸易休战到期",
+  "importance": "High",
+  "prev": "—",
+  "consensus": "G20 讨论延长",
+  "why": "关税、出口链、贸易融资",
+  "status": "预计"
+ },
+ {
+  "date": "2027-01-13",
+  "time": "13:30",
+  "country": "US",
+  "type": "Economic data",
+  "event": "US CPI（12月）",
+  "importance": "High",
+  "prev": "3.7% y/y；Core 2.9%",
+  "consensus": "未入库",
+  "why": "1月 FOMC 前关键通胀数据",
+  "status": "Confirmed",
+  "indicator": "cpi"
  }
 ]
