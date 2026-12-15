@@ -461,12 +461,12 @@
    "fedfunds"
   ],
   "latest": {
-   "period": "2026-12-11 收盘",
-   "actual": "4.74%",
+   "period": "2026-12-14 收盘",
+   "actual": "4.72%",
    "consensus": "—",
-   "previous": "约 4.78%（12月10日）",
-   "surprise": "−4bps",
-   "released": "2026-12-11",
+   "previous": "4.74%（12月11日）",
+   "surprise": "−2bps",
+   "released": "2026-12-14",
    "source": "CEO Economy（媒体）"
   },
   "next": null
@@ -506,12 +506,12 @@
    "ust2y"
   ],
   "latest": {
-   "period": "2026-12-11 收盘",
-   "actual": "4.88%",
+   "period": "2026-12-14 收盘",
+   "actual": "4.86%",
    "consensus": "—",
-   "previous": "约 4.92%–4.93%（12月10日）",
-   "surprise": "−5bps（Saxo 亚洲开盘报 4.90%）",
-   "released": "2026-12-11",
+   "previous": "4.88%（12月11日）",
+   "surprise": "−2bps（AP 报 4.85%）",
+   "released": "2026-12-14",
    "source": "CEO Economy（媒体）"
   },
   "next": null
@@ -630,7 +630,7 @@
    "bankrate"
   ],
   "latest": null,
-  "next": "2026-12-16 07:00（预期 3.9%，Trading Economics）"
+  "next": "2026-12-16 07:00（前值 3.6%；预期 3.7%（Mirror）/ 3.9%（Trading Economics），口径冲突）"
  },
  {
   "id": "ukgdp",
@@ -705,8 +705,16 @@
    "bankrate",
    "ukcpi"
   ],
-  "latest": null,
-  "next": "2026-12-15 07:00"
+  "latest": {
+   "period": "三个月至2026年10月",
+   "actual": "失业率 4.7%；平均工资 +3.4% y/y（私营 3.0%、公共 4.7%）；空缺约 70.4万",
+   "consensus": "失业率预期持平于 4.6%",
+   "previous": "失业率 4.6%；工资 +3.5%",
+   "surprise": "失业率高于预期 0.1pp；工资放缓",
+   "released": "2026-12-15",
+   "source": "ONS（经 Mirror/AOL 转述；工资口径未注明）"
+  },
+  "next": "2027-01（日期待 ONS 确认）"
  },
  {
   "id": "ukretail",
@@ -949,12 +957,12 @@
    "wti"
   ],
   "latest": {
-   "period": "2026-12-11 收盘",
-   "actual": "$84.77",
+   "period": "2026-12-15 亚洲早盘",
+   "actual": "$84.85",
    "consensus": "—",
-   "previous": "约 $90（12月10日）",
-   "surprise": "约 −6%，四个月低点；12月14日早盘 $83.62",
-   "released": "2026-12-11",
+   "previous": "$84.77（12月11日收盘）",
+   "surprise": "+0.1%",
+   "released": "2026-12-15",
    "source": "AP"
   },
   "next": null
@@ -991,12 +999,12 @@
    "brent"
   ],
   "latest": {
-   "period": "2026-12-14 亚洲早盘",
-   "actual": "$77.76",
+   "period": "2026-12-15 亚洲早盘",
+   "actual": "$77.72",
    "consensus": "—",
-   "previous": "约 $77.25（12月11日，Saxo）",
-   "surprise": "+0.7%",
-   "released": "2026-12-14",
+   "previous": "约 $77.5（前一交易日）",
+   "surprise": "+0.3%",
+   "released": "2026-12-15",
    "source": "AP"
   },
   "next": null
@@ -1155,12 +1163,12 @@
   ],
   "related": [],
   "latest": {
-   "period": "2026-12-11 收盘",
-   "actual": "23.25",
+   "period": "2026-12-14 收盘",
+   "actual": "24.61",
    "consensus": "—",
-   "previous": "26.23",
-   "surprise": "−2.98 点（−11.4%）",
-   "released": "2026-12-11",
+   "previous": "23.25",
+   "surprise": "+1.36 点（+5.85%）",
+   "released": "2026-12-14",
    "source": "CEO Economy"
   },
   "next": null

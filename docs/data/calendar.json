@@ -121,7 +121,7 @@
   "prev": "—",
   "consensus": "—",
   "why": "全球贸易、经济及 AI 治理",
-  "status": "进行中：Miami 峰会，Trump–习近平会谈讨论延长贸易休战（结果未核实）"
+  "status": "已发生：12月13日会面，12月15日私人晚宴；截至12月15日早未宣布延长休战"
  },
  {
   "date": "2026-12-14",
@@ -145,19 +145,43 @@
   "prev": "—",
   "consensus": "Revenue ~$21.33bn；EPS ~$1.89",
   "why": "AI 云、RPO、债务、Capex；Oracle CDS 已高于平均垃圾债利差",
-  "status": "Confirmed"
+  "status": "已公布：收入 $22.1bn（+38%），Non-GAAP EPS $2.04，RPO $638bn，FCF −$24.4bn；盘后 +1.7%（AP）"
  },
  {
   "date": "2026-12-15",
   "time": "",
   "country": "CN",
   "type": "Economic data",
-  "event": "China 11月工业增加值 / 零售 / 固定资产投资（日期待核实）",
+  "event": "China 11月工业增加值 / 零售 / 固定资产投资",
   "importance": "High",
   "prev": "IP 4.8%；零售 0.4%（10月，媒体）",
   "consensus": "IP 4.9%；零售 0.7%（Trading Economics）",
   "why": "内需疲弱程度与降准降息时点",
-  "status": "待确认"
+  "status": "已公布：IP +4.6%、零售 +0.5%、FAI 1–11月 −8.9%（均低于预期）"
+ },
+ {
+  "date": "2026-12-15",
+  "time": "",
+  "country": "US",
+  "type": "Policy",
+  "event": "Trump–习近平私人晚宴（Miami，贸易休战）",
+  "importance": "High",
+  "prev": "—",
+  "consensus": "白宫预期较低",
+  "why": "1月10日休战到期前的关键会谈",
+  "status": "预计"
+ },
+ {
+  "date": "2026-12-15",
+  "time": "",
+  "country": "US",
+  "type": "Operating data",
+  "event": "Anthropic 锁定期解禁（最多约3.03亿股）",
+  "importance": "Medium",
+  "prev": "—",
+  "consensus": "—",
+  "why": "AI 股供给压力",
+  "status": "预计（AP）"
  },
  {
   "date": "2026-12-15",
@@ -166,10 +190,10 @@
   "type": "Economic data",
   "event": "UK Labour Market",
   "importance": "High",
-  "prev": "未入库",
-  "consensus": "未入库",
+  "prev": "失业率 4.6%",
+  "consensus": "失业率持平",
   "why": "工资、失业率、就业",
-  "status": "Confirmed",
+  "status": "已公布：失业率 4.7%，工资 +3.4%（私营 3.0%）",
   "indicator": "uklabour"
  },
  {
@@ -192,8 +216,8 @@
   "type": "Economic data",
   "event": "UK CPI（11月）",
   "importance": "High",
-  "prev": "未入库",
-  "consensus": "3.9%（Trading Economics）",
+  "prev": "3.6%",
+  "consensus": "3.7%（Mirror）/ 3.9%（Trading Economics）",
   "why": "BoE 决议前最后一次通胀数据",
   "status": "Confirmed",
   "indicator": "ukcpi"
@@ -215,12 +239,12 @@
   "time": "13:30",
   "country": "US",
   "type": "Economic data",
-  "event": "US Retail Sales（11月，日期待核实）",
+  "event": "US Retail Sales（11月）",
   "importance": "High",
   "prev": "+0.2% m/m（10月）",
   "consensus": "0.0%（Trading Economics）",
   "why": "美国消费是否失速",
-  "status": "待确认"
+  "status": "Confirmed（AP 称周三公布；时间未核实）"
  },
  {
   "date": "2026-12-17",
@@ -255,7 +279,7 @@
   "event": "BoE MPC 决议",
   "importance": "High",
   "prev": "4.00%",
-  "consensus": "4.25%（Goldman、Deutsche 预计 5-4；市场定价约 75%–90%）",
+  "consensus": "4.25%（Goldman、Deutsche 预计 5-4）；12月15日就业转弱后不确定性上升",
   "why": "英镑利率、SONIA、企业贷款成本",
   "status": "Confirmed",
   "indicator": "bankrate"
@@ -321,6 +345,18 @@
   "why": "验证 BRC +0.6% 名义增长背后的实际销量",
   "status": "Confirmed",
   "indicator": "ukretail"
+ },
+ {
+  "date": "2026-12-21",
+  "time": "",
+  "country": "US",
+  "type": "Operating data",
+  "event": "Nasdaq 100 调整生效（Anthropic、GM、Hilton、Kimberly-Clark、Medline 纳入）",
+  "importance": "Medium",
+  "prev": "—",
+  "consensus": "—",
+  "why": "被动资金调仓",
+  "status": "Confirmed（AP）"
  },
  {
   "date": "2026-12-22",

@@ -1,5 +1,509 @@
 [
  {
+  "id": "e-2026-12-14-us-correction",
+  "date": "2026-12-14",
+  "published": "2026-12-15",
+  "importance": 5,
+  "category": "Markets",
+  "market": "Secondary Market",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "AI",
+   "Semis & Memory"
+  ],
+  "companies": [
+   "Boeing",
+   "Intel",
+   "Qualcomm",
+   "Lam Research",
+   "JPMorgan",
+   "Bristol Myers Squibb"
+  ],
+  "themes": [
+   "ai-infrastructure-financing"
+  ],
+  "verification": "media",
+  "title": "12月14日美股：S&P 500 −1.15% 至 6,984.58，跌破7,000、较10月高点回撤约10.7%；SOX −3.07%",
+  "summary": "周五的芯片反弹没有延续，AI 抛售扩散到芯片设备与移动芯片，S&P 进入技术性调整区间。",
+  "facts": "S&P 500 6,984.58（−1.15%）；Nasdaq 23,308.75（−1.18%）；Dow 48,499.55（−1.01%）；Russell 2000 2,620.58（−0.97%）；SOX 8,886.08（−3.07%）；VIX 24.61（+1.36）。12月以来 S&P −4.90%、SOX −5.85%。领跌：Boeing −5.44%、Intel −5.11%、Qualcomm −4.69%、Lam Research −4.21%；BMS −8.4%（AP，milvexian 试验）；JPMorgan −2.9%（AP）。2Y 4.72%、10Y 4.86%、30Y 5.24%（均 −2bps）。",
+  "interpretation": "市场在给整个半导体资本开支周期降估值，而不只是惩罚 Neocloud；回撤超过10%可能触发风险预算类资金被动减仓。",
+  "so_what": "AI 硬件链授信应关注 Capex 周期见顶的情景；VIX 持续高于 20 意味着发行窗口不稳定。",
+  "watch": [
+   "12月15日 US PPI",
+   "12月17日 Micron",
+   "VIX 能否回落"
+  ],
+  "chain": [
+   "AI 抛售重启",
+   "芯片链全线下跌",
+   "S&P 进入调整"
+  ],
+  "sources": [
+   {
+    "name": "CEO Economy",
+    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-14",
+    "date": "2026-12-14",
+    "type": "media"
+   },
+   {
+    "name": "AP（via News4Jax）",
+    "url": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/",
+    "date": "2026-12-15",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "vix",
+   "ust2y",
+   "ust10y"
+  ],
+  "mover": true,
+  "sector": "AI"
+ },
+ {
+  "id": "e-2026-12-15-asia",
+  "date": "2026-12-15",
+  "published": "2026-12-15",
+  "importance": 4,
+  "category": "Markets",
+  "market": "Secondary Market",
+  "geography": "INTL",
+  "regions": [
+   "INTL",
+   "HK",
+   "CN"
+  ],
+  "sectors": [
+   "Semis & Memory"
+  ],
+  "companies": [
+   "Samsung Electronics",
+   "SK Hynix",
+   "Advantest",
+   "SoftBank"
+  ],
+  "themes": [
+   "ai-infrastructure-financing"
+  ],
+  "verification": "media",
+  "title": "12月15日亚洲早盘：Kospi −4.3% 跌破5,000，Taiex −2.5%，Nikkei −1.1%，恒指 −1.2%",
+  "summary": "亚洲跟随美股 AI 抛售，韩台内存与设备股跌幅最大。",
+  "facts": "Kospi 4,911.69（−4.3%）；Nikkei 58,061.26（−1.1%）；Hang Seng 22,058.13（−1.2%）；上证 3,626.04（−0.2%）；ASX 200 8,843.10（−0.3%）；Taiex −2.5%。Samsung −4.5%、SK Hynix −2.4%、Advantest −3.9%。Brent $84.85、WTI $77.72；USD/JPY 161.82、EUR/USD 1.0737。早盘快照。",
+  "interpretation": "韩国是 AI 内存链的杠杆版：周一 +1.9%、周二 −4.3%，外资仓位拥挤。",
+  "so_what": "亚洲科技硬件客户的股价质押、可转债融资受波动影响。",
+  "watch": [
+   "12月17日 Micron",
+   "12月18日 BoJ"
+  ],
+  "chain": [
+   "美股 AI 抛售",
+   "亚洲高 Beta 下跌"
+  ],
+  "sources": [
+   {
+    "name": "AP（via News4Jax）",
+    "url": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/",
+    "date": "2026-12-15",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "brent",
+   "wti"
+  ],
+  "mover": true
+ },
+ {
+  "id": "e-2026-12-14-oracle-q2fy27",
+  "date": "2026-12-14",
+  "published": "2026-12-15",
+  "importance": 5,
+  "category": "Earnings",
+  "market": "Secondary Market",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "AI",
+   "Data Centres",
+   "TMT"
+  ],
+  "companies": [
+   "Oracle",
+   "Google",
+   "Meta"
+  ],
+  "themes": [
+   "ai-infrastructure-financing",
+   "credit-cycle"
+  ],
+  "verification": "official",
+  "title": "Oracle Q2 FY27：收入 $221亿（+38%），OCI +146%，RPO $6,380亿；FCF −$244亿；完成约 $200亿股债融资",
+  "summary": "增长和指引超预期，但负自由现金流靠发股、客户预付和供应商融资填补；公司称 FY27–FY30 投资周期资金已到位。",
+  "facts": "总收入 $22.1bn（+38%）；云收入 $14.3bn（+80%），IaaS $10.0bn（+146%），SaaS $4.3bn（+10%）；Non-GAAP EPS $2.04，GAAP EPS $1.58。经营现金流 $6.4bn，FCF −$24.4bn。RPO $638bn（同比 +$115bn），新签云合同 $42bn（Google、Meta 等）。FY27 Capex $90–95bn（净现金约 $70bn）。融资：8,620万股 @ $116（约 $10bn）+ $10bn 票据。通过 $40bn 客户预付、$45bn 客户自带硬件、$25bn 供应商融资递延约 $110bn 支出。指引：FY27 收入 >$90bn、EPS >$8.10；FY28 下半年 FCF 转正；FY29 FCF >$30bn；FY30 收入 ≥$225bn。AP：盘后 +1.7%。",
+  "interpretation": "资本结构比收入更重要：股权融资保护评级；“递延支出”把风险转移给客户与供应商，并未消失。",
+  "so_what": "把客户预付与供应商融资视为准债务；关注硬件供应商应收账款期限是否拉长。",
+  "watch": [
+   "Oracle CDS 与评级机构反应",
+   "FY27 下半年 FCF",
+   "供应商融资规模"
+  ],
+  "chain": [
+   "订单强劲",
+   "FCF 深度为负",
+   "股债融资 + 递延支出",
+   "信用压力暂缓、风险外移"
+  ],
+  "sources": [
+   {
+    "name": "Oracle 新闻稿",
+    "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+    "date": "2026-12-14",
+    "type": "official"
+   },
+   {
+    "name": "AP（via News4Jax）",
+    "url": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/",
+    "date": "2026-12-15",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "mover": true,
+  "sector": "AI"
+ },
+ {
+  "id": "e-2026-12-15-uk-labour",
+  "date": "2026-12-15",
+  "published": "2026-12-15",
+  "importance": 5,
+  "category": "Macro",
+  "market": "Macro",
+  "geography": "UK",
+  "regions": [
+   "UK"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle",
+   "consumer-spending"
+  ],
+  "verification": "media",
+  "title": "英国失业率升至4.7%（预期持平），工资增速放缓至3.4%，私营部门3.0%",
+  "summary": "劳动力市场转弱削弱 BoE 12月17日加息理由；明天 CPI 成为决定性数据。",
+  "facts": "三个月至10月失业率 4.7%（前值 4.6%，预期持平）；平均工资增速 3.4%（前值 3.5%，口径未注明），私营 3.0%、公共 4.7%；职位空缺约 70.4万（同比 −2.7万）。ONS：常规工资放缓主要来自公共部门，payroll 近几月基本持平，实际常规工资与一年前相比变化不大。",
+  "interpretation": "二轮效应风险下降；BoE 5-4 加息投票可能翻转，取决于 CPI。",
+  "so_what": "SONIA 借款企业：12月加息概率下降，锁定 Swap 时点风险大，Cap/Collar 更灵活；零售客户面临实际工资停滞。",
+  "watch": [
+   "12月16日 07:00 UK CPI",
+   "12月17日 BoE 投票分布"
+  ],
+  "chain": [
+   "失业率上升",
+   "工资放缓",
+   "二轮效应风险下降",
+   "BoE 加息概率下降"
+  ],
+  "sources": [
+   {
+    "name": "Mirror（via AOL，转述 ONS）",
+    "url": "https://www.aol.co.uk/articles/uks-jobless-rate-increases-4-075034000.html",
+    "date": "2026-12-15",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "uklabour",
+   "bankrate",
+   "ukcpi"
+  ]
+ },
+ {
+  "id": "e-2026-12-15-china-nov-activity",
+  "date": "2026-12-15",
+  "published": "2026-12-15",
+  "importance": 5,
+  "category": "Macro",
+  "market": "Macro",
+  "geography": "CN",
+  "regions": [
+   "CN"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "global-trade",
+   "consumer-spending"
+  ],
+  "verification": "media",
+  "title": "中国11月数据全面低于预期：工业 +4.6%、社零 +0.5%、1–11月固定资产投资 −8.9%、房地产开发投资 −22.1%",
+  "summary": "内需与企业投资继续收缩，“外热内冷”加深，加大货币宽松与财政加码概率。",
+  "facts": "工业增加值 +4.6%（预期约 5%，前值 4.8%）；社零 +0.5%（预期 0.7–0.8%，前值 0.4%）；FAI 1–11月 −8.9%（预期 −8.3%，1–10月 −8.1%）；房地产开发投资 −22.1%；民间投资 −12.1%、基建 −6.0%、制造业 −3.7%；城镇调查失业率 5.1%。NBS 付凌晖称经济“总体平稳”。",
+  "interpretation": "投资收缩已从地产扩散到制造业；出口强、内需弱为贸易摩擦提供燃料。",
+  "so_what": "人民币融资成本可能进一步下降，跨币种利差扩大；地产链、建材、消费信用继续承压。",
+  "watch": [
+   "降准 / LPR 下调",
+   "12月下旬 LPR",
+   "美中贸易休战"
+  ],
+  "chain": [
+   "内需疲弱",
+   "投资收缩",
+   "宽松预期上升"
+  ],
+  "sources": [
+   {
+    "name": "BigGo Finance（转述 NBS）",
+    "url": "https://finance.biggo.com/news/3cac3e47-b313-46ba-b856-e057af414ae5",
+    "date": "2026-12-15",
+    "type": "media"
+   },
+   {
+    "name": "Global Times（转述 NBS）",
+    "url": "https://www.globaltimes.cn/page/202612/1376277.shtml",
+    "date": "2026-12-15",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "lpr"
+  ]
+ },
+ {
+  "id": "e-2026-12-15-trump-xi-dinner",
+  "date": "2026-12-13",
+  "published": "2026-12-15",
+  "importance": 4,
+  "category": "Policy",
+  "market": "Macro",
+  "geography": "US",
+  "regions": [
+   "US",
+   "CN"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "global-trade"
+  ],
+  "verification": "reported",
+  "title": "Trump–习近平 G20 Miami 会面，周二私人晚宴继续推动延长1月10日到期的贸易休战；尚未宣布延长",
+  "summary": "白宫对重大突破预期较低；中国持有稀土等筹码，美国国会推进芯片出口管制立法。",
+  "facts": "据 Particle 汇总（引 ABC News、AFP）：两国领导人周日会面，安排周二（12月15日）私人晚宴；白宫称“盘点”而非重大宣布。延长期限与条款未核实。",
+  "interpretation": "口头延长与正式文件之间仍有差距；即使休战延长，科技领域摩擦可能升级。",
+  "so_what": "中国出口链、跨境贸易融资在1月10日前面临不确定性。",
+  "watch": [
+   "12月15日晚宴结果",
+   "1月10日休战到期"
+  ],
+  "chain": [
+   "G20 会面",
+   "晚宴谈判",
+   "休战是否延长"
+  ],
+  "sources": [
+   {
+    "name": "Particle（汇总 ABC News、AFP）",
+    "url": "https://particle.news/story/trump-and-xi-meet-in-miami-to-seek-extension-of-us-china-trade-truce",
+    "date": "2026-12-15",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-14-anthropic-lockup-ndx",
+  "date": "2026-12-14",
+  "published": "2026-12-15",
+  "importance": 3,
+  "category": "Markets",
+  "market": "Secondary Market",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "AI",
+   "TMT"
+  ],
+  "companies": [
+   "Anthropic",
+   "General Motors",
+   "Hilton Worldwide",
+   "Kimberly-Clark",
+   "Medline"
+  ],
+  "themes": [
+   "ai-infrastructure-financing"
+  ],
+  "verification": "media",
+  "title": "Anthropic 锁定期解禁（最多约3.03亿股可售），12月21日纳入 Nasdaq 100",
+  "summary": "解禁抛压与指数纳入被动买盘相互对冲。",
+  "facts": "AP：部分长期投资者自12月15日起最多可出售约3.03亿股；12月21日与 GM、Hilton、Kimberly-Clark、Medline 一起纳入 Nasdaq 100。周一 Anthropic 收涨 1.29% 至 $123.21（CEO Economy）。",
+  "interpretation": "大型 AI 公司上市后首个解禁窗口，检验二级市场承接能力。",
+  "so_what": "关注 AI 股权融资窗口与估值。",
+  "watch": [
+   "解禁后成交量",
+   "12月21日指数调整"
+  ],
+  "chain": [
+   "锁定期解禁",
+   "指数纳入"
+  ],
+  "sources": [
+   {
+    "name": "AP（via News4Jax）",
+    "url": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/",
+    "date": "2026-12-15",
+    "type": "media"
+   },
+   {
+    "name": "CEO Economy",
+    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-14",
+    "date": "2026-12-14",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-14-us-vietnam-deal",
+  "date": "2026-12-14",
+  "published": "2026-12-15",
+  "importance": 3,
+  "category": "Policy",
+  "market": "Macro",
+  "geography": "US",
+  "regions": [
+   "US",
+   "INTL"
+  ],
+  "sectors": [
+   "Industrials & Manufacturing"
+  ],
+  "companies": [
+   "Boeing"
+  ],
+  "themes": [
+   "global-trade"
+  ],
+  "verification": "media",
+  "title": "美越签署贸易协议：越南购买 Boeing 飞机、几乎取消所有美国商品进口关税",
+  "summary": "“中国+1”供应链获得政策背书。",
+  "facts": "AP：美国与越南12月14日签署贸易协议，包括 Boeing 飞机采购，并结束几乎所有美国商品进口关税。Boeing 当日仍 −5.44%（原因未核实）。",
+  "interpretation": "越南以开放市场换取对美关税稳定。",
+  "so_what": "在越南设厂的出口制造商贸易融资与扩产贷款风险溢价可下调。",
+  "watch": [
+   "协议文本与原产地规则"
+  ],
+  "chain": [
+   "双边协议",
+   "供应链重组"
+  ],
+  "sources": [
+   {
+    "name": "AP（via News4Jax）",
+    "url": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/",
+    "date": "2026-12-15",
+    "type": "media"
+   },
+   {
+    "name": "CEO Economy",
+    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-14",
+    "date": "2026-12-14",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-15-japan-tokenised-deposits",
+  "date": "2026-12-15",
+  "published": "2026-12-15",
+  "importance": 3,
+  "category": "Banking",
+  "market": "Banking",
+  "geography": "INTL",
+  "regions": [
+   "INTL"
+  ],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "companies": [],
+  "themes": [
+   "digital-infrastructure"
+  ],
+  "verification": "reported",
+  "title": "日本：媒体报道41家银行将于2027年1月启动代币化存款试点；BoJ 测试代币化活期存款",
+  "summary": "日本路线是“存款代币化 + 央行账户代币化”，不同于美国 FDIC 的稳定币子公司路线。",
+  "facts": "CCN 标题：41 家银行参与的代币化存款试点 2027年1月启动；多家媒体报道 BoJ 对央行往来账户代币化进行技术测试。官方文件未核实。",
+  "interpretation": "代币化留在受监管存款体系内，更接近英国思路。",
+  "so_what": "国际银行在日本的跨境支付与证券结算可能需接入新网络。",
+  "watch": [
+   "官方公告与参与银行名单",
+   "2027年1月试点启动"
+  ],
+  "chain": [
+   "存款代币化",
+   "央行账户代币化",
+   "支付基础设施"
+  ],
+  "sources": [
+   {
+    "name": "CCN",
+    "url": "https://ccn.com/news/crypto/japan-tokenized-deposit-pilot-41-banks",
+    "date": "2026-12",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-14-barclays-rto",
+  "date": "2026-12-14",
+  "published": "2026-12-15",
+  "importance": 2,
+  "category": "Banking",
+  "market": "Banking",
+  "geography": "UK",
+  "regions": [
+   "UK"
+  ],
+  "sectors": [
+   "Banks"
+  ],
+  "companies": [
+   "Barclays"
+  ],
+  "themes": [],
+  "verification": "media",
+  "title": "Barclays 审查返岗办公政策（员工反弹后，Reuters 标题）",
+  "summary": "英国银行运营与人才政策动态；同期英国银行股承压。",
+  "facts": "Reuters（经 Daily Maverick，12月14日）标题称 Barclays 在员工反弹后审查返岗政策；细节未读取。",
+  "interpretation": "影响有限，属于运营层面。",
+  "so_what": "今日无直接业务影响。",
+  "watch": [],
+  "chain": [
+   "运营政策"
+  ],
+  "sources": [
+   {
+    "name": "Reuters（via Daily Maverick）",
+    "url": "https://dailymaverick.co.za/article/2026-12-14-barclays-reviewing-return-to-office-policy-after-staff-backlash-memo-shows",
+    "date": "2026-12-14",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
   "published": "2026-12-14",
   "market": "Secondary Market",
   "companies": [
@@ -333,7 +837,8 @@
   "chain": [],
   "watch": [
    "会谈声明",
-   "1月10日休战到期"
+   "1月10日休战到期",
+   "更新（12月15日）：两国领导人周日会面，安排周二私人晚宴；截至12月15日早尚未宣布延长（见 e-2026-12-15-trump-xi-dinner）"
   ],
   "indicators": [
    "cn_trade"

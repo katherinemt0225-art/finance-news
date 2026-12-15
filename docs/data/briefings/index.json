@@ -1,5 +1,75 @@
 [
  {
+  "date": "2026-12-15",
+  "title": "Market & AI Intelligence Report",
+  "subtitle": "2026年12月15日｜星期二｜09:00 UK Time · 覆盖 12月14日早—12月15日早",
+  "file": "briefings/2026-12-15.html",
+  "headline": "S&P 500 跌破7,000进入调整 × Oracle 订单强但 FCF −$244亿 × 英国失业率升至4.7%、中国11月数据全面不及预期",
+  "regime": {
+   "label": "Risk-off（AI 抛售重启、等待央行）",
+   "basis": "Interpretation（基于报告事实，非模型打分）",
+   "evidence": [
+    "12月14日 S&P 500 −1.15% 至 6,984.58，较10月高点约 −10.7%；SOX −3.07%",
+    "VIX 升至 24.61",
+    "12月15日亚洲早盘 Kospi −4.3% 跌破5,000（AP）",
+    "美债收益率仅 −2bps，市场仍预期 Fed 2027 年再加息"
+   ]
+  },
+  "missed": [
+   "美股周一全线下跌：S&P −1.15%、SOX −3.07%，Intel −5.1%、Qualcomm −4.7%、Boeing −5.4%",
+   "Oracle Q2 FY27：收入 $221亿（+38%）、RPO $6,380亿、FCF −$244亿；约 $200亿股债融资；盘后 +1.7%",
+   "英国失业率 4.7%（预期持平），工资 +3.4%、私营 3.0%",
+   "中国11月：工业 +4.6%、社零 +0.5%、FAI −8.9%，均低于预期",
+   "亚洲早盘 Kospi −4.3%、Nikkei −1.1%、恒指 −1.2%",
+   "Trump–习近平周日会面，周二晚宴，休战延长尚未宣布",
+   "Anthropic 锁定期解禁，12月21日纳入 Nasdaq 100",
+   "美越签署贸易协议；日本媒体报道41家银行代币化存款试点"
+  ],
+  "banking": [
+   {
+    "sector": "英国中型企业（SONIA 借款）",
+    "change": "失业率 4.7%、工资放缓，BoE 加息不再是定局",
+    "opportunity": "Cap / Collar；推迟锁定 Swap",
+    "risk": "需求放缓、收入低于预算"
+   },
+   {
+    "sector": "Data Centres / AI 供应链",
+    "change": "Oracle 依赖 $250亿供应商融资、$450亿客户自带硬件",
+    "opportunity": "供应商应收账款融资、设备融资",
+    "risk": "应收账款期限拉长、客户集中"
+   },
+   {
+    "sector": "Semis & Memory",
+    "change": "SOX −3.07%、Kospi −4.3%",
+    "opportunity": "库存融资、对冲",
+    "risk": "Capex 周期见顶"
+   },
+   {
+    "sector": "中国内需行业",
+    "change": "11月工业、零售、投资均低于预期",
+    "opportunity": "人民币低成本再融资",
+    "risk": "地产链、建材、消费信用恶化"
+   },
+   {
+    "sector": "越南出口制造商",
+    "change": "美越贸易协议签署",
+    "opportunity": "贸易融资、扩产贷款",
+    "risk": "协议执行与原产地规则"
+   },
+   {
+    "sector": "Financial Institutions",
+    "change": "日本代币化存款试点（媒体）",
+    "opportunity": "跨境代币化结算、托管",
+    "risk": "技术与运营风险"
+   }
+  ],
+  "knowledge": {
+   "term": "Vendor Financing",
+   "zh": "供应商融资",
+   "text": "卖方为买方提供延期付款或贷款以促成销售。Oracle 计划用 $250亿供应商融资、$400亿客户预付和 $450亿客户自带硬件递延约 $1,100亿支出：表内借款需求下降，但信用风险转移到了供应链上，分析时应把它当作“准债务”。"
+  }
+ },
+ {
   "date": "2026-12-14",
   "title": "Market & AI Intelligence Report",
   "subtitle": "2026年12月14日｜星期一｜09:00 UK Time · Catch-up 12月11日早—12月14日早",
