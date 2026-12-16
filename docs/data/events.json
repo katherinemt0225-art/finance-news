@@ -1,5 +1,515 @@
 [
  {
+  "id": "e-2026-12-16-us-selloff",
+  "date": "2026-12-15",
+  "published": "2026-12-16",
+  "importance": 5,
+  "category": "Markets",
+  "market": "Secondary Market",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "AI",
+   "Semis & Memory",
+   "Consumer & Retail",
+   "Banks"
+  ],
+  "companies": [
+   "Nvidia",
+   "American Express",
+   "Visa",
+   "Walmart",
+   "Costco",
+   "Home Depot",
+   "JPMorgan"
+  ],
+  "themes": [
+   "interest-rate-cycle",
+   "ai-infrastructure-financing"
+  ],
+  "verification": "media",
+  "title": "12月15日美股：S&P 500 −1.30% 至 6,893.46，Dow −786点（−1.62%），Dow 与 Nasdaq 年内转负",
+  "summary": "Core PPI 超预期后加息定价升温，抛售从芯片扩散到防御股、支付和金融股。",
+  "facts": "S&P 500 6,893.46（−1.30%）；Dow 47,713.51（−1.62%）；Nasdaq 23,106.43（−0.87%）；Russell 2000 2,585.55（−1.34%）；VIX 25.32（Yahoo）/25.40（Around Prague）。S&P 本周 −2.4%；Dow 年内 −0.7%、Nasdaq 年内 −0.6%。2Y 4.689%、10Y 4.838%（WSJ 经 Eurasia）。领跌：Nvidia −3.56%、AmEx −3.5%、Honeywell −3.1%、Exxon −3.04%、Chevron −2.8%、Home Depot −2.7%、Visa −2.7%、Costco −2.39%、Walmart −1.83%、JPMorgan −1.25%。S&P 较10月6日高点约 −11.8%（自行计算）。",
+  "interpretation": "防御股同样下跌，说明驱动因素已从 AI 估值扩展到贴现率；股跌债涨是避险组合。",
+  "so_what": "VIX 持续高于 25，发行窗口与杠杆融资定价不稳；美元浮息借款人面临1月再加息。",
+  "watch": [
+   "12月16日零售销售",
+   "12月17日 Micron",
+   "VIX 是否回落到 20 以下"
+  ],
+  "chain": [
+   "Core PPI 超预期",
+   "加息定价升温",
+   "防御股与成长股同时下调"
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance（AP：How major US stock indexes fared）",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
+    "date": "2026-12-15",
+    "type": "media"
+   },
+   {
+    "name": "Eurasia Business News",
+    "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/",
+    "date": "2026-12-16",
+    "type": "media"
+   },
+   {
+    "name": "Around Prague（部分引 24/7 Wall St.）",
+    "url": "https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-dow-drops-786-points-s-p-500-slips-1-30-as",
+    "date": "2026-12-15",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "vix",
+   "ust2y",
+   "ust10y",
+   "ppi"
+  ],
+  "mover": true,
+  "sector": "AI"
+ },
+ {
+  "id": "e-2026-12-16-us-ppi",
+  "date": "2026-12-15",
+  "published": "2026-12-16",
+  "importance": 4,
+  "category": "Macro",
+  "market": "Macro",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "US PPI（11月）：总指数 −0.1% m/m 符合预期；Core +0.4%，为预期 0.2% 的两倍",
+  "summary": "企业端核心价格压力顽固，1月 FOMC 加息概率约 80%–83%。",
+  "facts": "PPI −0.1% m/m（预期 −0.1%，前值 +0.3%）；Core +0.4%（预期 +0.2%）；剔除食品、能源和贸易服务 +0.4% m/m、+4.9% y/y（Eurasia、Around Prague 引 24/7 Wall St.）。1月加息概率：约83%（Eurasia）/ 80.4%（Around Prague 引 CME FedWatch）。BLS 原文未读取。",
+  "interpretation": "总指数下降来自能源；超级核心同比 4.9% 说明成本压力会向服务价格传导，支持 Fed 2027 年继续加息。",
+  "so_what": "美元借款人对冲宜优先 Cap，保留 Fed 见顶后转向的好处。",
+  "watch": [
+   "2027年1月13日 US CPI",
+   "1月26–27日 FOMC"
+  ],
+  "chain": [
+   "企业投入成本",
+   "服务价格",
+   "CPI 与 Fed 加息"
+  ],
+  "sources": [
+   {
+    "name": "Eurasia Business News",
+    "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/",
+    "date": "2026-12-16",
+    "type": "media"
+   },
+   {
+    "name": "Around Prague（部分引 24/7 Wall St.）",
+    "url": "https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-dow-drops-786-points-s-p-500-slips-1-30-as",
+    "date": "2026-12-15",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "ppi",
+   "fedfunds"
+  ]
+ },
+ {
+  "id": "e-2026-12-16-oracle-rally",
+  "date": "2026-12-15",
+  "published": "2026-12-16",
+  "importance": 4,
+  "category": "Earnings",
+  "market": "Secondary Market",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "TMT",
+   "AI",
+   "Data Centres"
+  ],
+  "companies": [
+   "Oracle",
+   "Nvidia"
+  ],
+  "themes": [
+   "ai-infrastructure-financing"
+  ],
+  "verification": "media",
+  "title": "Oracle 财报后首日 +9.5%–9.9%（约 $108.32），市场为“融资已到位”买单；同日 Nvidia −3.6% 创年内新低",
+  "summary": "FCF 差于预期但股价大涨，说明市场此前定价的是融资缺口风险。",
+  "facts": "Oracle 收约 $108.32（+9.86%，Around Prague；Yahoo +9.53%），盘中最高约 +10.6%（Eurasia）。24/7 Wall St.（经 Around Prague）：收入 $221亿 vs 预期 $213亿；EPS $2.04 vs $1.89；FCF −$240亿 vs 预期约 −$150亿；债务约 $1,350亿。公司称 FY2030 前计划已 fully funded。Nvidia −3.56% 至约 $119.22，年内约 −36%。",
+  "interpretation": "资金在 AI 链内部从 GPU 供应商转向已锁定融资的 Hyperscaler；成本与信用风险向客户和供应商转移。",
+  "so_what": "AI 供应链授信需纳入卖方融资和应收账款期限；Hyperscaler 股权融资降低 IG 供给压力。",
+  "watch": [
+   "Oracle CDS 与债券利差",
+   "12月17日 Micron"
+  ],
+  "chain": [
+   "股权+客户预付+供应商融资",
+   "融资缺口风险下降",
+   "股价重估"
+  ],
+  "sources": [
+   {
+    "name": "Around Prague（部分引 24/7 Wall St.）",
+    "url": "https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-dow-drops-786-points-s-p-500-slips-1-30-as",
+    "date": "2026-12-15",
+    "type": "media"
+   },
+   {
+    "name": "Eurasia Business News",
+    "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/",
+    "date": "2026-12-16",
+    "type": "media"
+   },
+   {
+    "name": "Yahoo Finance（AP：How major US stock indexes fared）",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
+    "date": "2026-12-15",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "mover": true,
+  "sector": "AI"
+ },
+ {
+  "id": "e-2026-12-16-uk-cpi",
+  "date": "2026-12-16",
+  "published": "2026-12-16",
+  "importance": 5,
+  "category": "Macro",
+  "market": "Macro",
+  "geography": "UK",
+  "regions": [
+   "UK"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle",
+   "consumer-spending"
+  ],
+  "verification": "media",
+  "title": "英国11月 CPI 意外持平于 3.6%（预期 3.7%）；Core 2.8%、Services 3.7% 均低于预期",
+  "summary": "燃油价格 −3.7% m/m 拉低通胀；BoE 明天的加息理由进一步变弱。",
+  "facts": "CPI 3.6% y/y（预期 3.7%，前值 3.6%），m/m −0.3%；Core 2.8%（预期 2.9%）；Services 3.7%（预期 3.8%）；商品 3.4%（前值 3.5%）；CPIH 3.6%（前值 3.7%），住房成本 3.7%（前值 4.0%）。燃油 −3.7% m/m；汽油每升 −8.7p 至 166.0p；交通 6.4%（前值 7.5%）；食品 1.5%（前值 0.9%）；服装 0.7%（前值 −0.5%）。ONS Chris Jenkins：fuel prices at the pump more than offsetting a rise in clothing costs。数据前市场对12月17日加息定价约92%，2027年6月前累计约59bps（investingLive 经 MLQ.ai）。Core/Services 预期来自 investingLive 汇总。",
+  "interpretation": "Services 3.7% 与私营工资 3.0% 都没有给加息新弹药；但改善主要来自燃油这一外生项，食品通胀回升。",
+  "so_what": "BoE 可能“鸽派加息”或维持；SONIA 借款人宜分批锁定 Swap 或用 Collar。",
+  "watch": [
+   "12月17日 12:00 BoE 投票分布",
+   "12月18日 UK 零售销售",
+   "CPI 后 Gilt 与英镑走势"
+  ],
+  "chain": [
+   "燃油下降",
+   "CPI 持平",
+   "MPC 维持派增加"
+  ],
+  "sources": [
+   {
+    "name": "Press Association（via Yahoo UK）",
+    "url": "https://uk.news.yahoo.com/inflation-unexpectedly-holds-3-6-071512972.html",
+    "date": "2026-12-16",
+    "type": "media"
+   },
+   {
+    "name": "MLQ.ai",
+    "url": "https://mlq.ai/news/britains-annual-cpi-stays-at-36-in-ons-print-while-core-holds-at-28/",
+    "date": "2026-12-16",
+    "type": "media"
+   },
+   {
+    "name": "Financial Reporter",
+    "url": "https://www.financialreporter.co.uk/uk-inflation-holds-at-36-ahead-of-rate-decision.html",
+    "date": "2026-12-16",
+    "type": "media"
+   },
+   {
+    "name": "ONS CPI bulletin November 2026（未直接读取）",
+    "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
+    "date": "2026-12-16",
+    "type": "official"
+   }
+  ],
+  "indicators": [
+   "ukcpi",
+   "bankrate"
+  ]
+ },
+ {
+  "id": "e-2026-12-16-asia",
+  "date": "2026-12-16",
+  "published": "2026-12-16",
+  "importance": 3,
+  "category": "Markets",
+  "market": "Secondary Market",
+  "geography": "INTL",
+  "regions": [
+   "INTL",
+   "HK",
+   "CN"
+  ],
+  "sectors": [
+   "Semis & Memory"
+  ],
+  "companies": [
+   "Kioxia",
+   "Advantest",
+   "SK Hynix"
+  ],
+  "themes": [
+   "ai-infrastructure-financing"
+  ],
+  "verification": "media",
+  "title": "亚洲周三早盘分化：Nikkei −1.3%、ASX −1.7%、恒指 −0.9%；Kospi +0.6% 收复 5,000、Taiex +1.5%",
+  "summary": "韩台芯片股技术性反弹，日本内存股继续承压。",
+  "facts": "Nikkei 57,419.19（−1.3%）；ASX 200 8,689.90（−1.7%）；恒指 21,929.58（−0.9%）；上证 3,634.16（+0.2%）；Kospi 5,039.02（+0.6%）；Taiex +1.5%。Kioxia −4.6%、Advantest −1.9%、SK Hynix +2.2%。USD/JPY 161.95；EUR/USD 1.0747；Brent $82.19（+0.5%）；美股期货小幅走低（AP 早盘快照）。",
+  "interpretation": "内存链内部分化，Micron 财报将给出方向。",
+  "so_what": "亚洲半导体客户的波动率仍高，库存融资和对冲需求上升。",
+  "watch": [
+   "12月17日 Micron",
+   "12月17–18日 BoJ"
+  ],
+  "chain": [
+   "美股 AI 抛售",
+   "日本内存股承压",
+   "韩台反弹"
+  ],
+  "sources": [
+   {
+    "name": "AP（via News4Jax）",
+    "url": "https://www.news4jax.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/",
+    "date": "2026-12-16",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "brent"
+  ]
+ },
+ {
+  "id": "e-2026-12-16-oil-4m-low",
+  "date": "2026-12-15",
+  "published": "2026-12-16",
+  "importance": 3,
+  "category": "Commodities",
+  "market": "Commodities",
+  "geography": "INTL",
+  "regions": [
+   "INTL",
+   "US"
+  ],
+  "sectors": [
+   "Energy & Resources"
+  ],
+  "companies": [
+   "Exxon Mobil",
+   "Chevron"
+  ],
+  "themes": [],
+  "verification": "media",
+  "title": "油价跌至四个月低位：Brent（2月）结算 $83.17（−1.9%），WTI（1月）$76.08（−1.9%）",
+  "summary": "能源股领跌；油价下跌已体现在英国燃油通胀中。",
+  "facts": "Brent 2月合约结算 $83.17（−$1.61），WTI 1月合约 $76.08（−$1.44），均为8月初以来最低收盘（Eurasia）。Exxon −3.04%、Chevron −2.8%。周三亚洲早盘 Brent $82.19、WTI $76.39（AP，合约口径未核实）。美国汽油均价 $3.39/加仑，周降7.1美分（EIA 经 Around Prague）。",
+  "interpretation": "油价下跌降低各国央行的通胀压力，是本周央行可能比预期鸽派的原因之一。",
+  "so_what": "能源借款人的 RBL 借款基础可能下调；燃料密集型企业（航空、物流、邮轮）成本受益。",
+  "watch": [
+   "OPEC+ 动向",
+   "伊朗—美国海上对峙（标题级未核实）"
+  ],
+  "chain": [
+   "油价下跌",
+   "燃油通胀下降",
+   "央行鹰派程度下降"
+  ],
+  "sources": [
+   {
+    "name": "Eurasia Business News",
+    "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/",
+    "date": "2026-12-16",
+    "type": "media"
+   },
+   {
+    "name": "AP（via News4Jax）",
+    "url": "https://www.news4jax.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/",
+    "date": "2026-12-16",
+    "type": "media"
+   },
+   {
+    "name": "Around Prague（部分引 24/7 Wall St.）",
+    "url": "https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-dow-drops-786-points-s-p-500-slips-1-30-as",
+    "date": "2026-12-15",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "brent",
+   "wti"
+  ]
+ },
+ {
+  "id": "e-2026-12-16-crypto-slump",
+  "date": "2026-12-15",
+  "published": "2026-12-16",
+  "importance": 2,
+  "category": "Markets",
+  "market": "Secondary Market",
+  "geography": "US",
+  "regions": [
+   "US",
+   "INTL"
+  ],
+  "sectors": [
+   "FIG"
+  ],
+  "companies": [],
+  "themes": [],
+  "verification": "media",
+  "title": "Bitcoin 跌至约 $45,100（−2.5% 至 −2.7%）；恐惧与贪婪指数 5；周一现货 BTC ETF 流出 $2.89亿",
+  "summary": "加密资产流动性继续收缩。",
+  "facts": "Bitcoin 约 $45,115（Yahoo，−2.66%）/ 约 $45,176（Around Prague，−2.5%）；Eurasia 称 Fear & Greed 指数为 5，周一现货 Bitcoin ETF 流出 $2.89亿。",
+  "interpretation": "风险偏好下降时加密资产首当其冲；受监管的代币化存款路线相对吸引力上升。",
+  "so_what": "稳定币与链上支付在短期内更多是基础设施和监管议题，而不是收入来源。",
+  "watch": [
+   "现货 ETF 资金流",
+   "GENIUS Act 规则 1月18日生效"
+  ],
+  "chain": [
+   "风险偏好下降",
+   "ETF 流出",
+   "加密资产下跌"
+  ],
+  "sources": [
+   {
+    "name": "Eurasia Business News",
+    "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/",
+    "date": "2026-12-16",
+    "type": "media"
+   },
+   {
+    "name": "Yahoo Finance（AP：How major US stock indexes fared）",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
+    "date": "2026-12-15",
+    "type": "media"
+   },
+   {
+    "name": "Around Prague（部分引 24/7 Wall St.）",
+    "url": "https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-dow-drops-786-points-s-p-500-slips-1-30-as",
+    "date": "2026-12-15",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-16-anthropic-lockup",
+  "date": "2026-12-15",
+  "published": "2026-12-16",
+  "importance": 2,
+  "category": "Markets",
+  "market": "Secondary Market",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "AI",
+   "TMT"
+  ],
+  "companies": [
+   "Anthropic"
+  ],
+  "themes": [
+   "ai-infrastructure-financing"
+  ],
+  "verification": "media",
+  "title": "Anthropic 锁定期周二到期（超过3亿股可流通），首日股价上涨",
+  "summary": "解禁抛压未在首日体现；12月21日纳入 Nasdaq 100。",
+  "facts": "Around Prague 引 24/7 Wall St.：锁定期周二到期，释放超过3亿股；Eurasia 称 Anthropic 当日上涨（幅度未披露）。",
+  "interpretation": "指数纳入的被动买盘在对冲解禁供给。",
+  "so_what": "AI 股二级市场承接能力仍在，有利于后续 AI 公司股权融资窗口。",
+  "watch": [
+   "12月21日 Nasdaq 100 调整生效"
+  ],
+  "chain": [
+   "锁定期到期",
+   "供给增加",
+   "被动买盘对冲"
+  ],
+  "sources": [
+   {
+    "name": "Around Prague（部分引 24/7 Wall St.）",
+    "url": "https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-dow-drops-786-points-s-p-500-slips-1-30-as",
+    "date": "2026-12-15",
+    "type": "media"
+   },
+   {
+    "name": "Eurasia Business News",
+    "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/",
+    "date": "2026-12-16",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-16-hkex-hkd-cnh-futures",
+  "date": "2026-12-16",
+  "published": "2026-12-16",
+  "importance": 2,
+  "category": "Markets",
+  "market": "Derivatives",
+  "geography": "HK",
+  "regions": [
+   "HK",
+   "CN"
+  ],
+  "sectors": [
+   "FIG"
+  ],
+  "companies": [
+   "HKEX"
+  ],
+  "themes": [],
+  "verification": "reported",
+  "title": "港交所计划3月推出港元—离岸人民币（HKD/CNH）期货（标题级，未读取原文）",
+  "summary": "若属实，将为在港企业提供直接的港元—人民币汇率对冲工具。",
+  "facts": "The Standard 标题：HKEX plans to launch HKD-offshore yuan futures in March。发布日期与合约细节未核实。",
+  "interpretation": "丰富香港的人民币离岸产品，配合人民币国际化。",
+  "so_what": "跨境资金池、贸易融资客户可增加汇率对冲选择。",
+  "watch": [
+   "HKEX 正式公告与合约规格"
+  ],
+  "chain": [
+   "产品推出",
+   "对冲工具增加",
+   "离岸人民币流动性"
+  ],
+  "sources": [
+   {
+    "name": "The Standard（标题）",
+    "url": "https://www.thestandard.com.hk/finance/article/351345/HKEX-plans-to-launch-HKDoffshore-yuan-futures-in-March",
+    "date": "2026-12",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
   "id": "e-2026-12-14-us-correction",
   "date": "2026-12-14",
   "published": "2026-12-15",
@@ -292,13 +802,14 @@
    "global-trade"
   ],
   "verification": "reported",
-  "title": "Trump–习近平 G20 Miami 会面，周二私人晚宴继续推动延长1月10日到期的贸易休战；尚未宣布延长",
-  "summary": "白宫对重大突破预期较低；中国持有稀土等筹码，美国国会推进芯片出口管制立法。",
-  "facts": "据 Particle 汇总（引 ABC News、AFP）：两国领导人周日会面，安排周二（12月15日）私人晚宴；白宫称“盘点”而非重大宣布。延长期限与条款未核实。",
+  "title": "Trump–习近平 G20 会面及12月15日 Doral 私人晚宴：未宣布延长1月10日到期的贸易休战，也未宣布 AI 协议",
+  "summary": "晚宴已结束，未宣布延长；USTR Greer 称延长不一定在晚宴后宣布。",
+  "facts": "据 Particle 汇总（引 ABC News、AFP）：两国领导人周日会面，安排周二（12月15日）私人晚宴；白宫称“盘点”而非重大宣布。延长期限与条款未核实。 【12月16日更新】US News America（12月15日22:39 ET）：晚宴在 Trump National Doral 举行，会后未宣布休战延长，也无新的贸易或 AI 协议；转述 Greer 对 Reuters 称延长不一定在晚宴后宣布、仍有时间。Trump 会前称将延长、中国将购买更多农产品，北京未确认。这是两人2026年第四次会面。investingLive 标题称北京表示美方对更多芯片销售持开放态度（原文未读取）。",
   "interpretation": "口头延长与正式文件之间仍有差距；即使休战延长，科技领域摩擦可能升级。",
   "so_what": "中国出口链、跨境贸易融资在1月10日前面临不确定性。",
   "watch": [
-   "12月15日晚宴结果",
+   "白宫/商务部正式公告",
+   "北京关于芯片销售表态原文",
    "1月10日休战到期"
   ],
   "chain": [
@@ -312,9 +823,16 @@
     "url": "https://particle.news/story/trump-and-xi-meet-in-miami-to-seek-extension-of-us-china-trade-truce",
     "date": "2026-12-15",
     "type": "media"
+   },
+   {
+    "name": "US News America",
+    "url": "https://usnewsamerica.com/trump-dines-privately-with-xi-in-doral-as-g20-closes-with-no-tariff-truce-extension-or-ai-agreement-announced/",
+    "date": "2026-12-15",
+    "type": "media"
    }
   ],
-  "indicators": []
+  "indicators": [],
+  "updated": "2026-12-16"
  },
  {
   "id": "e-2026-12-14-anthropic-lockup-ndx",

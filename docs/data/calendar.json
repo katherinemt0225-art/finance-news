@@ -169,7 +169,7 @@
   "prev": "—",
   "consensus": "白宫预期较低",
   "why": "1月10日休战到期前的关键会谈",
-  "status": "预计"
+  "status": "已发生：未宣布延长休战，未宣布 AI 协议"
  },
  {
   "date": "2026-12-15",
@@ -181,7 +181,7 @@
   "prev": "—",
   "consensus": "—",
   "why": "AI 股供给压力",
-  "status": "预计（AP）"
+  "status": "已发生：锁定期周二到期，当日股价上涨"
  },
  {
   "date": "2026-12-15",
@@ -206,8 +206,21 @@
   "prev": "+0.3% m/m（10月）",
   "consensus": "−0.1% m/m；Core +0.2%（Trading Economics）",
   "why": "企业端价格压力",
-  "status": "Confirmed",
+  "status": "已公布：−0.1% m/m（符合预期）；Core +0.4%（预期 +0.2%）",
   "indicator": "ppi"
+ },
+ {
+  "date": "2026-12-16",
+  "time": "",
+  "country": "US",
+  "type": "Economic data",
+  "event": "US Flash PMI（12月，S&P Global）",
+  "importance": "Medium",
+  "prev": "未入库",
+  "consensus": "未入库",
+  "why": "12月企业活动与价格分项",
+  "status": "预计（Eurasia Business News；时间未核实）",
+  "indicator": "pmi"
  },
  {
   "date": "2026-12-16",
@@ -219,7 +232,7 @@
   "prev": "3.6%",
   "consensus": "3.7%（Mirror）/ 3.9%（Trading Economics）",
   "why": "BoE 决议前最后一次通胀数据",
-  "status": "Confirmed",
+  "status": "已公布：3.6%（预期 3.7%）；Core 2.8%、Services 3.7%",
   "indicator": "ukcpi"
  },
  {
@@ -279,7 +292,7 @@
   "event": "BoE MPC 决议",
   "importance": "High",
   "prev": "4.00%",
-  "consensus": "4.25%（Goldman、Deutsche 预计 5-4）；12月15日就业转弱后不确定性上升",
+  "consensus": "4.25%：CPI 前定价约 92%；CPI 3.6% 低于预期、就业转弱后不确定性上升",
   "why": "英镑利率、SONIA、企业贷款成本",
   "status": "Confirmed",
   "indicator": "bankrate"
@@ -332,6 +345,18 @@
   "consensus": "未入库",
   "why": "油价下跌对邮轮燃油成本",
   "status": "预计（Saxo）"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "",
+  "country": "US",
+  "type": "Economic data",
+  "event": "US 消费者信心（12月）",
+  "importance": "Medium",
+  "prev": "未入库",
+  "consensus": "未入库",
+  "why": "消费者情绪与通胀预期",
+  "status": "预计（Around Prague；具体指标与时间未核实）"
  },
  {
   "date": "2026-12-18",
@@ -430,7 +455,7 @@
   "event": "美中贸易休战到期",
   "importance": "High",
   "prev": "—",
-  "consensus": "G20 讨论延长",
+  "consensus": "12月15日晚宴后未宣布延长；USTR 称仍有时间",
   "why": "关税、出口链、贸易融资",
   "status": "预计"
  },

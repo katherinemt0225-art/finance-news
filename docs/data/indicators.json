@@ -297,8 +297,16 @@
   "related": [
    "cpi"
   ],
-  "latest": null,
-  "next": "2026-12-15 13:30（预期 −0.1% m/m，Core +0.2%；前值 +0.3%，Trading Economics）"
+  "latest": {
+   "period": "2026年11月",
+   "actual": "−0.1% m/m（Core +0.4% m/m；剔除食品、能源、贸易服务 +0.4% m/m、+4.9% y/y）",
+   "consensus": "−0.1%（Core +0.2%）",
+   "previous": "+0.3% m/m（10月，TE 口径）",
+   "surprise": "总指数符合预期；Core 高于预期 0.2pp",
+   "released": "2026-12-15",
+   "source": "BLS（经 Eurasia Business News、Around Prague 转述；原文未读取）"
+  },
+  "next": "2027-01（12月数据，日期待 BLS 确认）"
  },
  {
   "id": "gdp_us",
@@ -461,13 +469,13 @@
    "fedfunds"
   ],
   "latest": {
-   "period": "2026-12-14 收盘",
-   "actual": "4.72%",
+   "period": "2026-12-15 收盘",
+   "actual": "4.689%",
    "consensus": "—",
-   "previous": "4.74%（12月11日）",
-   "surprise": "−2bps",
-   "released": "2026-12-14",
-   "source": "CEO Economy（媒体）"
+   "previous": "4.72%（12月14日）",
+   "surprise": "约 −3bps",
+   "released": "2026-12-15",
+   "source": "WSJ（经 Eurasia Business News）"
   },
   "next": null
  },
@@ -506,13 +514,13 @@
    "ust2y"
   ],
   "latest": {
-   "period": "2026-12-14 收盘",
-   "actual": "4.86%",
+   "period": "2026-12-15 收盘",
+   "actual": "4.838%",
    "consensus": "—",
-   "previous": "4.88%（12月11日）",
-   "surprise": "−2bps（AP 报 4.85%）",
-   "released": "2026-12-14",
-   "source": "CEO Economy（媒体）"
+   "previous": "4.86%（12月14日）",
+   "surprise": "约 −2bps",
+   "released": "2026-12-15",
+   "source": "WSJ（经 Eurasia Business News）；Yahoo 4.839%"
   },
   "next": null
  },
@@ -554,10 +562,10 @@
   "latest": {
    "period": "截至 2026-12-07",
    "actual": "4.00%",
-   "consensus": "12月17日加息 25bps 至 4.25%：Goldman、Deutsche 预计 5-4（12月14日）；市场定价约 75%（Investing.com）至近 90%（Trading Economics）",
+   "consensus": "12月17日加息 25bps 至 4.25%：CPI 前市场定价约 92%、2027年6月前累计约 59bps（investingLive 经 MLQ.ai，12月16日）；CPI 低于预期后定价变化未核实",
    "previous": "—",
    "surprise": "—",
-   "released": "2026-12-14",
+   "released": "2026-12-16",
    "source": "BoE；Investing.com、Trading Economics"
   },
   "next": "2026-12-17 12:00"
@@ -629,8 +637,16 @@
   "related": [
    "bankrate"
   ],
-  "latest": null,
-  "next": "2026-12-16 07:00（前值 3.6%；预期 3.7%（Mirror）/ 3.9%（Trading Economics），口径冲突）"
+  "latest": {
+   "period": "2026年11月",
+   "actual": "3.6% y/y；−0.3% m/m（Core 2.8%，Services 3.7%，CPIH 3.6%）",
+   "consensus": "3.7%（PA）；Core 2.9%、Services 3.8%（investingLive）",
+   "previous": "3.6%（Core 2.8%，Services 3.7%，CPIH 3.7%）",
+   "surprise": "低于预期 0.1pp",
+   "released": "2026-12-16",
+   "source": "ONS（经 Press Association、MLQ.ai、Financial Reporter 转述）"
+  },
+  "next": "2027-01（12月数据，日期待 ONS 确认）"
  },
  {
   "id": "ukgdp",
@@ -957,13 +973,13 @@
    "wti"
   ],
   "latest": {
-   "period": "2026-12-15 亚洲早盘",
-   "actual": "$84.85",
+   "period": "2026-12-15 结算（2月合约）",
+   "actual": "$83.17",
    "consensus": "—",
-   "previous": "$84.77（12月11日收盘）",
-   "surprise": "+0.1%",
+   "previous": "$84.78",
+   "surprise": "−1.9%；8月初以来最低收盘（12月16日亚洲早盘 AP 报 $82.19）",
    "released": "2026-12-15",
-   "source": "AP"
+   "source": "Eurasia Business News；AP"
   },
   "next": null
  },
@@ -999,13 +1015,13 @@
    "brent"
   ],
   "latest": {
-   "period": "2026-12-15 亚洲早盘",
-   "actual": "$77.72",
+   "period": "2026-12-15 结算（1月合约）",
+   "actual": "$76.08",
    "consensus": "—",
-   "previous": "约 $77.5（前一交易日）",
-   "surprise": "+0.3%",
+   "previous": "$77.52",
+   "surprise": "−1.9%；8月初以来最低收盘",
    "released": "2026-12-15",
-   "source": "AP"
+   "source": "Eurasia Business News"
   },
   "next": null
  },
@@ -1163,13 +1179,13 @@
   ],
   "related": [],
   "latest": {
-   "period": "2026-12-14 收盘",
-   "actual": "24.61",
+   "period": "2026-12-15 收盘",
+   "actual": "25.32",
    "consensus": "—",
-   "previous": "23.25",
-   "surprise": "+1.36 点（+5.85%）",
-   "released": "2026-12-14",
-   "source": "CEO Economy"
+   "previous": "24.61",
+   "surprise": "+0.71 点（Around Prague 报 25.40）",
+   "released": "2026-12-15",
+   "source": "Yahoo Finance"
   },
   "next": null
  },
