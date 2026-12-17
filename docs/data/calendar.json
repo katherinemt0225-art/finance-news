@@ -219,7 +219,7 @@
   "prev": "未入库",
   "consensus": "未入库",
   "why": "12月企业活动与价格分项",
-  "status": "预计（Eurasia Business News；时间未核实）",
+  "status": "已过日期：结果未核实",
   "indicator": "pmi"
  },
  {
@@ -245,7 +245,7 @@
   "prev": "—",
   "consensus": "—",
   "why": "年底政策方向",
-  "status": "预计"
+  "status": "已发生：内容未核实"
  },
  {
   "date": "2026-12-16",
@@ -257,7 +257,7 @@
   "prev": "+0.2% m/m（10月）",
   "consensus": "0.0%（Trading Economics）",
   "why": "美国消费是否失速",
-  "status": "Confirmed（AP 称周三公布；时间未核实）"
+  "status": "已公布：0.0% m/m（符合预期，前值+0.2%）；汽油拖累，其他品类强劲"
  },
  {
   "date": "2026-12-17",
@@ -267,7 +267,7 @@
   "event": "BoJ 会议（至12月18日）",
   "importance": "High",
   "prev": "1.25%（推算，未核实）",
-  "consensus": "1.50%（Trading Economics）",
+  "consensus": "1.50%（媒体称70位经济学家全部预期加息）；12月18日公布",
   "why": "日本利率、日元及 carry trade；Q4 Tankan 27（Q3 24）",
   "status": "Confirmed"
  },
@@ -292,7 +292,7 @@
   "event": "BoE MPC 决议",
   "importance": "High",
   "prev": "4.00%",
-  "consensus": "4.25%：CPI 前定价约 92%；CPI 3.6% 低于预期、就业转弱后不确定性上升",
+  "consensus": "4.25%？Reuters调查30/56预期维持；市场CPI前约86%–90%加息；Barclays 5-4维持、ING 6-3加息",
   "why": "英镑利率、SONIA、企业贷款成本",
   "status": "Confirmed",
   "indicator": "bankrate"
@@ -395,6 +395,18 @@
   "why": "含建筑业数据错误修订",
   "status": "Confirmed（据媒体转述 ONS）",
   "indicator": "ukgdp"
+ },
+ {
+  "date": "2027-01-01",
+  "time": "",
+  "country": "UK",
+  "type": "Policy",
+  "event": "英国能源价格上限上调（媒体称超过25%）",
+  "importance": "High",
+  "prev": "—",
+  "consensus": "—",
+  "why": "Q1 CPI、家庭可支配收入、BoE路径",
+  "status": "预计（Morningstar）"
  },
  {
   "date": "2027-01-05",

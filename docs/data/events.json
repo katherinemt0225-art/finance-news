@@ -1,5 +1,466 @@
 [
  {
+  "id": "e-2026-12-17-us-rebound",
+  "date": "2026-12-16",
+  "published": "2026-12-17",
+  "importance": 5,
+  "category": "Markets",
+  "market": "Secondary Market",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "AI",
+   "Semis & Memory"
+  ],
+  "companies": [
+   "AMD",
+   "Micron",
+   "Nvidia",
+   "Broadcom"
+  ],
+  "themes": [
+   "ai-infrastructure-financing",
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "12月16日美股反弹：S&P 500 +1.2%（11月下旬以来最大单日涨幅），Nasdaq +1.5%，Dow +0.4%",
+  "summary": "AI芯片超跌后领涨，三天来首次上涨；10Y仍约4.85%。",
+  "facts": "AP：S&P +1.2%、Nasdaq +1.5%、Dow +0.4%；AMD +9.2%、Micron +7.9%、Nvidia +3.4%、Broadcom +3.1%。盘中（Around Prague）：Russell 2000 −0.22%、VIX 25.24、10Y约4.85%、Costco −0.9%、Walmart −0.7%。收盘点位未取得。",
+  "interpretation": "窄幅、芯片主导的技术性反弹，缺少利率支撑。",
+  "so_what": "发行窗口暂时改善，但波动仍高（VIX约25）。",
+  "watch": [
+   "12月17日 Micron财报",
+   "10Y能否回落",
+   "VIX是否跌破20"
+  ],
+  "chain": [
+   "芯片超跌",
+   "空头回补",
+   "Nasdaq反弹"
+  ],
+  "sources": [
+   {
+    "name": "AP（经News4Jax）：Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
+    "url": "https://www.news4jax.com/business/2026/12/17/asian-shares-advance-led-by-tech-stocks-after-wall-street-rallies-to-its-best-day-in-weeks/",
+    "date": "2026-12-17",
+    "type": "media"
+   },
+   {
+    "name": "Around Prague（盘中，引Yahoo Finance、24/7 Wall St.）",
+    "url": "https://aroundprague.cz/en/news/us/stock-market-today-nasdaq-rises-1-and-s-p-500-gains-0-5-as-dow-slips-66-points",
+    "date": "2026-12-16",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "vix",
+   "ust10y"
+  ],
+  "mover": true,
+  "sector": "Semis & Memory"
+ },
+ {
+  "id": "e-2026-12-17-us-retail-sales",
+  "date": "2026-12-16",
+  "published": "2026-12-17",
+  "importance": 4,
+  "category": "Macro",
+  "market": "Macro",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "consumer-spending",
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "US 11月零售销售 0.0% m/m，符合预期（前值 +0.2%）",
+  "summary": "汽油价格下跌拖累总数，其他品类支出强劲。",
+  "facts": "Reuters标题：unchanged in November as expected；AP标题：lower gas prices masked strong spending elsewhere；Breitbart标题称核心零售much stronger than expected（数值未核实）。预期0.0%、前值+0.2%为Trading Economics口径。",
+  "interpretation": "价格效应而非销量放缓，消费韧性不削弱Fed 1月加息理由。",
+  "so_what": "美国消费类客户需求平稳；浮息成本继续上升。",
+  "watch": [
+   "Control Group数值",
+   "12月18日消费者信心"
+  ],
+  "chain": [
+   "油价下跌",
+   "加油站销售下降",
+   "总数持平"
+  ],
+  "sources": [
+   {
+    "name": "Reuters经KFGO：US retail sales unchanged in November as expected",
+    "url": "https://kfgo.com/2026/12/16/us-retail-sales-unchanged-in-november-as-expected/",
+    "date": "2026-12-16",
+    "type": "media"
+   },
+   {
+    "name": "AP经News4Jax：Retail sales flatten in November…",
+    "url": "https://news4jax.com/business/2026/12/16/retail-sales-flatten-in-november-from-october-but-lower-gas-prices-masked-strong-spending-elsewhere",
+    "date": "2026-12-16",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-17-micron-apple",
+  "date": "2026-12-16",
+  "published": "2026-12-17",
+  "importance": 3,
+  "category": "Companies",
+  "market": "Secondary Market",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "Semis & Memory",
+   "TMT"
+  ],
+  "companies": [
+   "Micron",
+   "Apple"
+  ],
+  "themes": [
+   "ai-infrastructure-financing"
+  ],
+  "verification": "media",
+  "title": "Micron扩大与Apple合作，股价+7.9%；今晚公布财报",
+  "summary": "缓解客户集中担忧，财报前预期门槛提高。",
+  "facts": "AP：Micron +7.9%，“announced it was expanding its partnership with Apple”，财报12月17日公布。合作条款未核实。",
+  "interpretation": "内存需求叙事从数据中心HBM扩展到终端AI设备。",
+  "so_what": "AI供应链授信：关注客户集中度变化。",
+  "watch": [
+   "HBM收入与2027年供给",
+   "毛利率与Capex"
+  ],
+  "chain": [
+   "Apple合作",
+   "需求可见度",
+   "股价重估"
+  ],
+  "sources": [
+   {
+    "name": "AP（经News4Jax）：Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
+    "url": "https://www.news4jax.com/business/2026/12/17/asian-shares-advance-led-by-tech-stocks-after-wall-street-rallies-to-its-best-day-in-weeks/",
+    "date": "2026-12-17",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "mover": true,
+  "sector": "Semis & Memory"
+ },
+ {
+  "id": "e-2026-12-17-asia",
+  "date": "2026-12-17",
+  "published": "2026-12-17",
+  "importance": 4,
+  "category": "Markets",
+  "market": "Secondary Market",
+  "geography": "INTL",
+  "regions": [
+   "INTL",
+   "HK",
+   "CN"
+  ],
+  "sectors": [
+   "Semis & Memory",
+   "AI"
+  ],
+  "companies": [
+   "SoftBank",
+   "Tokyo Electron",
+   "TSMC",
+   "SK Hynix",
+   "Samsung Electronics"
+  ],
+  "themes": [
+   "ai-infrastructure-financing",
+   "global-trade"
+  ],
+  "verification": "media",
+  "title": "亚洲周四早盘：Nikkei +2.7%、Taiex +3.8%、Kospi +1.4%；恒指 −0.2%、上证 −0.1%",
+  "summary": "AI硬件链跟随美股反弹，中国内需链落后。",
+  "facts": "AP：Nikkei 59,622.85（+2.7%）、Kospi 5,109.56（+1.4%）、Taiex +3.8%、ASX 8,734.30（+0.1%）、恒指21,916.82（−0.2%）、上证3,617.75（−0.1%）；SoftBank +9.9%、Tokyo Electron +4.6%、TSMC +3.5%、SK Hynix +3.4%。USD/JPY 162.12，EUR/USD 1.0679。",
+  "interpretation": "港股/A股与日韩台分化反映中国内需与休战未决。",
+  "so_what": "中国出口链风险仍集中在1月10日。",
+  "watch": [
+   "BoJ周五决议",
+   "恒指能否守住21,900"
+  ],
+  "chain": [
+   "美股芯片反弹",
+   "日韩台跟涨",
+   "港股落后"
+  ],
+  "sources": [
+   {
+    "name": "AP（经News4Jax）：Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
+    "url": "https://www.news4jax.com/business/2026/12/17/asian-shares-advance-led-by-tech-stocks-after-wall-street-rallies-to-its-best-day-in-weeks/",
+    "date": "2026-12-17",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-17-oil-rebound",
+  "date": "2026-12-17",
+  "published": "2026-12-17",
+  "importance": 3,
+  "category": "Commodities",
+  "market": "Commodities",
+  "geography": "INTL",
+  "regions": [
+   "INTL"
+  ],
+  "sectors": [
+   "Energy & Resources"
+  ],
+  "companies": [],
+  "themes": [
+   "global-trade"
+  ],
+  "verification": "media",
+  "title": "油价两天反弹约6%：Brent周四早盘 +2.1% 至 $88.02，WTI $79.91",
+  "summary": "从四个月低位快速回升，原因未核实。",
+  "facts": "AP（12月17日亚洲早盘）：Brent +2.1%至$88.02，WTI +2%至$79.91。周三盘中WTI +2.2%至$77.76（Around Prague）。12月15日Brent结算$83.17。",
+  "interpretation": "削弱英国等地“燃油拉低通胀”的叙事，给鹰派委员论据。",
+  "so_what": "能源借款人：反弹窗口可做远期对冲。",
+  "watch": [
+   "反弹原因",
+   "BoE是否提及能源"
+  ],
+  "chain": [
+   "油价回升",
+   "通胀预期",
+   "央行偏鹰"
+  ],
+  "sources": [
+   {
+    "name": "AP（经News4Jax）：Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
+    "url": "https://www.news4jax.com/business/2026/12/17/asian-shares-advance-led-by-tech-stocks-after-wall-street-rallies-to-its-best-day-in-weeks/",
+    "date": "2026-12-17",
+    "type": "media"
+   },
+   {
+    "name": "Around Prague（盘中，引Yahoo Finance、24/7 Wall St.）",
+    "url": "https://aroundprague.cz/en/news/us/stock-market-today-nasdaq-rises-1-and-s-p-500-gains-0-5-as-dow-slips-66-points",
+    "date": "2026-12-16",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "brent",
+   "wti"
+  ]
+ },
+ {
+  "id": "e-2026-12-17-boe-preview",
+  "date": "2026-12-17",
+  "published": "2026-12-17",
+  "importance": 5,
+  "category": "Policy",
+  "market": "Rates",
+  "geography": "UK",
+  "regions": [
+   "UK"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "expectation",
+  "title": "BoE今天12:00决议：Reuters调查30/56预期维持4.00%，市场CPI前约86%–90%定价加息",
+  "summary": "经济学家与市场罕见分歧，Bailey为摇摆票。",
+  "facts": "Reuters 12月8–10日调查：30人维持、26人加息；GEMM 8/15预期加息。Barclays预计5-4维持；ING预计6-3加息。11月为8-1加息。Morningstar：衍生品约86%加息，并隐含2027年2–4月继续加息；1月1日能源账单上涨超25%。CPI后定价未核实。",
+  "interpretation": "最可能是鸽派加息；若维持则定价落空，短端大幅下行。",
+  "so_what": "SONIA借款人：决议后再分批锁定Swap。",
+  "watch": [
+   "投票分布",
+   "前瞻指引措辞",
+   "12月18日零售销售"
+  ],
+  "chain": [
+   "CPI低于预期 vs 能源账单上调",
+   "MPC分裂",
+   "SONIA曲线波动"
+  ],
+  "sources": [
+   {
+    "name": "Global Banking & Finance Review（Reuters调查）",
+    "url": "https://www.globalbankingandfinance.com/boe-hold-rates-4-00-december-17-narrow-majority-economists/",
+    "date": "2026-12-10",
+    "type": "media"
+   },
+   {
+    "name": "Morningstar：Will the BoE raise rates to 4.25% this week?（发布日期未标注，CPI前）",
+    "url": "https://global.morningstar.com/en-gb/economy/will-bank-england-raise-interest-rates-425-this-week",
+    "date": "2026-12-14",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "bankrate",
+   "sonia",
+   "ukcpi"
+  ]
+ },
+ {
+  "id": "e-2026-12-17-boj-ecb",
+  "date": "2026-12-17",
+  "published": "2026-12-17",
+  "importance": 4,
+  "category": "Policy",
+  "market": "Rates",
+  "geography": "INTL",
+  "regions": [
+   "INTL"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "expectation",
+  "title": "ECB今天预计加至2.75%；BoJ周五预计加至1.5%（31年高位）",
+  "summary": "三大央行同周收紧，日元与套息交易为关注点。",
+  "facts": "ECB 13:15，预计+25bps至2.75%（此前入库）。BoJ 12月17–18日会议，媒体标题称70位经济学家全部预期加息、新委员偏鸽或放缓2027年节奏（标题级）。USD/JPY 162.12（AP）。",
+  "interpretation": "BoJ风险在指引：偏鹰则日元走强、套息平仓。",
+  "so_what": "欧元借款人融资成本上升；关注日元波动对亚洲客户的影响。",
+  "watch": [
+   "BoJ 2027年指引",
+   "USD/JPY 163"
+  ],
+  "chain": [
+   "BoJ加息",
+   "日元走强",
+   "套息平仓"
+  ],
+  "sources": [
+   {
+    "name": "investingLive（标题）：All 70 economists expect a BOJ hike this month",
+    "url": "https://investinglive.com/central-banks/all-70-economists-expect-a-boj-hike-this-month-but-dovish-board-picks-could-slow-2027",
+    "date": "2026-12-15",
+    "type": "reported"
+   },
+   {
+    "name": "AP（经News4Jax）：Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
+    "url": "https://www.news4jax.com/business/2026/12/17/asian-shares-advance-led-by-tech-stocks-after-wall-street-rallies-to-its-best-day-in-weeks/",
+    "date": "2026-12-17",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "ecbrate"
+  ]
+ },
+ {
+  "id": "e-2026-12-17-crypto-gold",
+  "date": "2026-12-16",
+  "published": "2026-12-17",
+  "importance": 2,
+  "category": "Markets",
+  "market": "Secondary Market",
+  "geography": "INTL",
+  "regions": [
+   "US",
+   "INTL"
+  ],
+  "sectors": [
+   "FIG"
+  ],
+  "companies": [],
+  "themes": [
+   "credit-cycle"
+  ],
+  "verification": "media",
+  "title": "Bitcoin跌至约$43,100（24小时−4.2%），黄金期货盘中−2.0%至$3,661.90",
+  "summary": "股市反弹而加密和黄金同时下跌。",
+  "facts": "Around Prague（12月16日盘中）：Bitcoin约$43,111（−4.2%），金期货$3,661.90（−2.0%）。",
+  "interpretation": "流动性向AI权重股集中。",
+  "so_what": "代币化/稳定币业务短期情绪偏弱，受监管存款代币相对吸引力上升。",
+  "watch": [
+   "Bitcoin $40,000"
+  ],
+  "chain": [
+   "流动性集中",
+   "加密下跌"
+  ],
+  "sources": [
+   {
+    "name": "Around Prague（盘中，引Yahoo Finance、24/7 Wall St.）",
+    "url": "https://aroundprague.cz/en/news/us/stock-market-today-nasdaq-rises-1-and-s-p-500-gains-0-5-as-dow-slips-66-points",
+    "date": "2026-12-16",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-17-tokenised-deposits-context",
+  "date": "2026-12-17",
+  "published": "2026-12-17",
+  "importance": 2,
+  "category": "Banking",
+  "market": "Banking",
+  "geography": "UK",
+  "regions": [
+   "UK",
+   "US"
+  ],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "companies": [
+   "Monument Bank",
+   "Wells Fargo"
+  ],
+  "themes": [
+   "digital-infrastructure"
+  ],
+  "verification": "media",
+  "title": "背景：代币化存款两条路线——Monument零售英镑存款（Midnight公链）与Wells Fargo企业跨境支付",
+  "summary": "今日无新银行产品；整理近期代币化存款进展。",
+  "facts": "Monument Bank 11月16日推出代币化12个月定期存款，5.20% AER，上限约£2.5亿，受FSCS保护。Wells Fargo 8月宣布2026年秋季为部分企业客户推出美元—英镑代币化存款，2027年扩大（是否上线未核实）。",
+  "interpretation": "企业Treasury的24/7结算和可编程支付是公司银行竞争的新维度。",
+  "so_what": "Transaction Banking：评估代币化存款对企业客户的需求。",
+  "watch": [
+   "Wells Fargo是否已上线",
+   "英国其他银行跟进"
+  ],
+  "chain": [
+   "代币化存款",
+   "24/7结算",
+   "企业资金管理"
+  ],
+  "sources": [
+   {
+    "name": "The Paypers：Monument Bank launches tokenised retail deposits on Midnight",
+    "url": "https://thepaypers.com/crypto-web3-and-cbdc/news/monument-bank-launches-tokenised-retail-deposits-on-midnight",
+    "date": "2026-11-16",
+    "type": "media"
+   },
+   {
+    "name": "The Paypers：Wells Fargo to launch tokenised deposits for corporates",
+    "url": "https://thepaypers.com/crypto-web3-and-cbdc/news/wells-fargo-to-launch-tokenised-deposits-for-corporates",
+    "date": "2026-08-06",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
   "id": "e-2026-12-16-us-selloff",
   "date": "2026-12-15",
   "published": "2026-12-16",

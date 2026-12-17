@@ -1,5 +1,68 @@
 [
  {
+  "date": "2026-12-17",
+  "title": "Market & AI Intelligence Report",
+  "subtitle": "2026年12月17日｜星期四｜09:00 UK Time · 覆盖 12月16日早—12月17日早",
+  "file": "briefings/2026-12-17.html",
+  "headline": "S&P +1.2% 芯片领涨反弹 × US零售0.0%符合预期 × BoE今天加息/维持分歧 × Brent两天反弹约6%",
+  "regime": {
+   "label": "技术性反弹（AI芯片超跌修复，贴现率压力未解）",
+   "basis": "Interpretation（基于报告事实，非模型打分）",
+   "evidence": [
+    "12月16日 S&P +1.2%、Nasdaq +1.5%，AMD +9.2%、Micron +7.9%",
+    "10Y 仍约 4.85%，防御股盘中下跌",
+    "亚洲周四：Nikkei +2.7%、Taiex +3.8%，恒指 −0.2%",
+    "BoE 今天决议：经济学家 30/56 预期维持，市场约九成定价加息"
+   ]
+  },
+  "missed": [
+   "美股周三：S&P +1.2%（11月下旬以来最大涨幅）、Nasdaq +1.5%、Dow +0.4%",
+   "AMD +9.2%、Micron +7.9%（扩大与Apple合作）、Nvidia +3.4%",
+   "US 11月零售销售 0.0%（符合预期），剔除汽油支出强劲",
+   "Brent 周四早盘 $88.02（+2.1%），两天反弹约6%",
+   "亚洲：Nikkei +2.7%至59,622.85、SoftBank +9.9%；恒指 −0.2%",
+   "Bitcoin 约 $43,100（−4.2%）",
+   "今天：BoE 12:00、ECB 13:15、Micron 盘后；BoJ 周五"
+  ],
+  "banking": [
+   {
+    "sector": "英国中型企业（SONIA借款）",
+    "change": "BoE 加息/维持分歧大",
+    "opportunity": "决议后分批锁定 Swap、Collar",
+    "risk": "利率路径不确定"
+   },
+   {
+    "sector": "英国零售与消费（ABL）",
+    "change": "1月能源账单上涨超25%",
+    "opportunity": "季节性额度延期至Q1",
+    "risk": "圣诞后需求回落、NOLV下降"
+   },
+   {
+    "sector": "Semis & Memory / AI供应链",
+    "change": "芯片单日大反弹，波动加剧",
+    "opportunity": "应收账款与设备融资",
+    "risk": "股权融资窗口不稳"
+   },
+   {
+    "sector": "Energy & Resources",
+    "change": "Brent两天反弹约6%",
+    "opportunity": "远期价格对冲",
+    "risk": "RBL借款基础重估"
+   },
+   {
+    "sector": "Banks / FIG（Transaction Banking）",
+    "change": "代币化存款路线分化",
+    "opportunity": "企业24/7支付与跨境结算",
+    "risk": "运营与技术风险"
+   }
+  ],
+  "knowledge": {
+   "term": "Control Group",
+   "zh": "核心零售控制组",
+   "text": "零售销售中剔除汽车、汽油、建材和餐饮后的部分，直接用于估算GDP中的个人消费。11月零售总数0.0%，但汽油价格下跌是主要拖累——看Control Group才能判断消费者是否真的在收缩。"
+  }
+ },
+ {
   "date": "2026-12-16",
   "title": "Market & AI Intelligence Report",
   "subtitle": "2026年12月16日｜星期三｜09:00 UK Time · 覆盖 12月15日早—12月16日早",

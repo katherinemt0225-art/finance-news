@@ -562,11 +562,11 @@
   "latest": {
    "period": "截至 2026-12-07",
    "actual": "4.00%",
-   "consensus": "12月17日加息 25bps 至 4.25%：CPI 前市场定价约 92%、2027年6月前累计约 59bps（investingLive 经 MLQ.ai，12月16日）；CPI 低于预期后定价变化未核实",
+   "consensus": "12月17日：Reuters 12月8–10日调查30/56预期维持4.00%、26/56预期加至4.25%；GEMM 8/15预期加息；衍生品CPI前约86%–90%加息（Morningstar、Reuters）；CPI后定价未核实",
    "previous": "—",
    "surprise": "—",
-   "released": "2026-12-16",
-   "source": "BoE；Investing.com、Trading Economics"
+   "released": "2026-12-17",
+   "source": "BoE；Reuters调查经Global Banking & Finance Review；Morningstar"
   },
   "next": "2026-12-17 12:00"
  },
@@ -973,13 +973,13 @@
    "wti"
   ],
   "latest": {
-   "period": "2026-12-15 结算（2月合约）",
-   "actual": "$83.17",
+   "period": "2026-12-17 亚洲早盘",
+   "actual": "$88.02",
    "consensus": "—",
-   "previous": "$84.78",
-   "surprise": "−1.9%；8月初以来最低收盘（12月16日亚洲早盘 AP 报 $82.19）",
-   "released": "2026-12-15",
-   "source": "Eurasia Business News；AP"
+   "previous": "$83.17（12月15日结算）",
+   "surprise": "+2.1%；两天累计约+5.8%（自行计算，合约月份可能不同）",
+   "released": "2026-12-17",
+   "source": "AP"
   },
   "next": null
  },
@@ -1015,13 +1015,13 @@
    "brent"
   ],
   "latest": {
-   "period": "2026-12-15 结算（1月合约）",
-   "actual": "$76.08",
+   "period": "2026-12-17 亚洲早盘",
+   "actual": "$79.91",
    "consensus": "—",
-   "previous": "$77.52",
-   "surprise": "−1.9%；8月初以来最低收盘",
-   "released": "2026-12-15",
-   "source": "Eurasia Business News"
+   "previous": "$76.08（12月15日结算）",
+   "surprise": "+2%；周三盘中$77.76",
+   "released": "2026-12-17",
+   "source": "AP；Around Prague"
   },
   "next": null
  },
@@ -1179,13 +1179,13 @@
   ],
   "related": [],
   "latest": {
-   "period": "2026-12-15 收盘",
-   "actual": "25.32",
+   "period": "2026-12-16 盘中",
+   "actual": "25.24",
    "consensus": "—",
-   "previous": "24.61",
-   "surprise": "+0.71 点（Around Prague 报 25.40）",
-   "released": "2026-12-15",
-   "source": "Yahoo Finance"
+   "previous": "25.32",
+   "surprise": "收盘未核实",
+   "released": "2026-12-16",
+   "source": "Around Prague（Yahoo Finance）"
   },
   "next": null
  },
