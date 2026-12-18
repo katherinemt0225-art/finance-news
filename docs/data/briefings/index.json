@@ -1,5 +1,68 @@
 [
  {
+  "date": "2026-12-18",
+  "title": "Market & AI Intelligence Report",
+  "subtitle": "2026年12月18日｜星期五｜09:00 UK Time · 覆盖 12月17日早—12月18日早",
+  "file": "briefings/2026-12-18.html",
+  "headline": "BoE 5-4意外维持4% × S&P +3.2% Nvidia +11.9% × Micron收入$63.6bn × ECB 2.75%、BoJ 1.5% × US 10Y 4.99%",
+  "regime": {
+   "label": "央行分化 + AI芯片暴力反弹（利率未配合）",
+   "basis": "Interpretation（基于报告事实，非模型打分）",
+   "evidence": [
+    "BoE 5-4维持4.00%，但称2月可能加息；ECB加至2.75%、BoJ加至1.5%",
+    "12月17日 S&P +3.2%、Nasdaq +4.1%，Nvidia +11.9%",
+    "US 10Y 从4.90%升至4.99%",
+    "Micron FQ1-27收入$63.61bn，FQ2指引$68.0bn"
+   ]
+  },
+  "missed": [
+   "BoE 5-4维持4.00%（Greene、Lombardelli、Mann、Pill主张加息），GBP/USD约1.2732",
+   "ECB存款利率+25bps至2.75%；BoJ周五加至1.5%",
+   "美股周四：S&P +3.2%（年内第二好）、Nasdaq +4.1%、Dow +2.2%；Nvidia +11.9%（Lutnick作证）",
+   "Micron FQ1-27收入$63.61bn、Non-GAAP EPS $39.93，FQ2指引$68.0bn",
+   "US 10Y 4.99%；首次申领18.1万（预期19.5万）",
+   "英国11月零售销量+0.3%（预期−0.2%），12月消费者信心−22",
+   "亚洲周五早盘：Nikkei 60,487.55（+1.2%），恒指+0.8%"
+  ],
+  "banking": [
+   {
+    "sector": "英国中型企业（SONIA借款）",
+    "change": "BoE 5-4维持，2月仍可能加息",
+    "opportunity": "短端回落时分批锁定Swap/Collar",
+    "risk": "2月加息落地冲击未对冲敞口"
+   },
+   {
+    "sector": "英国零售与消费（ABL）",
+    "change": "11月销量超预期但信心−22",
+    "opportunity": "季节性额度延期至Q1",
+    "risk": "1月能源账单+26%、库存NOLV下降"
+   },
+   {
+    "sector": "Semis & Memory / AI供应链",
+    "change": "Micron纪录业绩、$250亿美国工厂",
+    "opportunity": "项目与设备融资",
+    "risk": "周期高点毛利率"
+   },
+   {
+    "sector": "Data Centres / neocloud",
+    "change": "Nvidia反弹但10Y近5%",
+    "opportunity": "GPU抵押与建设贷款",
+    "risk": "再融资成本上升"
+   },
+   {
+    "sector": "Banks / FIG",
+    "change": "美国Basel III最终规则（标题级）",
+    "opportunity": "资本释放后的贷款与fund finance",
+    "risk": "细节未核实"
+   }
+  ],
+  "knowledge": {
+   "term": "Hawkish Hold",
+   "zh": "鹰派维持",
+   "text": "央行不调整利率，但在声明中保留或强调未来加息的可能。BoE 12月以5-4维持4%，同时写明“as soon as February”可能再加息——结果偏鸽，表态偏鹰，所以利率路径的不确定性并没有因为“不加息”而消失。"
+  }
+ },
+ {
   "date": "2026-12-17",
   "title": "Market & AI Intelligence Report",
   "subtitle": "2026年12月17日｜星期四｜09:00 UK Time · 覆盖 12月16日早—12月17日早",

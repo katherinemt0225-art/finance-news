@@ -514,13 +514,13 @@
    "ust2y"
   ],
   "latest": {
-   "period": "2026-12-15 收盘",
-   "actual": "4.838%",
+   "period": "2026-12-17 晚",
+   "actual": "4.99%",
    "consensus": "—",
-   "previous": "4.86%（12月14日）",
-   "surprise": "约 −2bps",
-   "released": "2026-12-15",
-   "source": "WSJ（经 Eurasia Business News）；Yahoo 4.839%"
+   "previous": "4.90%（12月16日晚）",
+   "surprise": "约 +9bps",
+   "released": "2026-12-17",
+   "source": "AP"
   },
   "next": null
  },
@@ -560,15 +560,15 @@
    "ukcpi"
   ],
   "latest": {
-   "period": "截至 2026-12-07",
-   "actual": "4.00%",
-   "consensus": "12月17日：Reuters 12月8–10日调查30/56预期维持4.00%、26/56预期加至4.25%；GEMM 8/15预期加息；衍生品CPI前约86%–90%加息（Morningstar、Reuters）；CPI后定价未核实",
-   "previous": "—",
-   "surprise": "—",
+   "period": "2026年12月17日 MPC",
+   "actual": "4.00%（维持；投票5-4，Greene、Lombardelli、Mann、Pill主张+25bps）",
+   "consensus": "决议前市场约75%加息（Reuters经FXStreet）；Reuters调查30/56预期维持",
+   "previous": "4.00%（11月+25bps）",
+   "surprise": "市场定价落空（鸽派）；纪要称“as soon as February”可能加息",
    "released": "2026-12-17",
-   "source": "BoE；Reuters调查经Global Banking & Finance Review；Morningstar"
+   "source": "Bank of England；FXStreet"
   },
-  "next": "2026-12-17 12:00"
+  "next": "2027-02-04 12:00"
  },
  {
   "id": "sonia",
@@ -763,8 +763,16 @@
   "related": [
    "brc"
   ],
-  "latest": null,
-  "next": "2026-12-18 07:00"
+  "latest": {
+   "period": "2026年11月",
+   "actual": "+0.3% m/m（volume）",
+   "consensus": "−0.2%（Reuters调查）",
+   "previous": "未核实",
+   "surprise": "高于预期 0.5pp",
+   "released": "2026-12-18",
+   "source": "ONS（经Reuters/Global Banking & Finance Review）"
+  },
+  "next": "2027-01（12月数据，日期待 ONS 确认）"
  },
  {
   "id": "brc",
@@ -887,15 +895,15 @@
    "hicp"
   ],
   "latest": {
-   "period": "截至 2026-12-01",
-   "actual": "2.50%",
-   "consensus": "12月17日加息 25bps 至 2.75%（年内第三次）；欧元远期指向 2027 年底约 3.03%",
-   "previous": "—",
-   "surprise": "—",
-   "released": "2026-12-01",
-   "source": "报告引用 WSJ 市场定价"
+   "period": "2026年12月17日",
+   "actual": "2.75%（+25bps，年内第三次）",
+   "consensus": "2.75%",
+   "previous": "2.50%",
+   "surprise": "符合预期",
+   "released": "2026-12-17",
+   "source": "Quartz；Nacionale（ECB原文未读）"
   },
-  "next": "2026-12-17"
+  "next": "2027-01（日期待 ECB 确认）"
  },
  {
   "id": "cn_trade",
@@ -973,12 +981,12 @@
    "wti"
   ],
   "latest": {
-   "period": "2026-12-17 亚洲早盘",
-   "actual": "$88.02",
+   "period": "2026-12-18 亚洲早盘",
+   "actual": "$89.56",
    "consensus": "—",
-   "previous": "$83.17（12月15日结算）",
-   "surprise": "+2.1%；两天累计约+5.8%（自行计算，合约月份可能不同）",
-   "released": "2026-12-17",
+   "previous": "$88.02（12月17日亚洲早盘）",
+   "surprise": "−0.1%；较12月15日结算$83.17约+7.7%（自行计算）",
+   "released": "2026-12-18",
    "source": "AP"
   },
   "next": null
@@ -1015,13 +1023,13 @@
    "brent"
   ],
   "latest": {
-   "period": "2026-12-17 亚洲早盘",
-   "actual": "$79.91",
+   "period": "2026-12-18 亚洲早盘",
+   "actual": "$81.40",
    "consensus": "—",
-   "previous": "$76.08（12月15日结算）",
-   "surprise": "+2%；周三盘中$77.76",
-   "released": "2026-12-17",
-   "source": "AP；Around Prague"
+   "previous": "$79.91（12月17日亚洲早盘）",
+   "surprise": "−0.1%",
+   "released": "2026-12-18",
+   "source": "AP"
   },
   "next": null
  },
@@ -1060,13 +1068,13 @@
    "dxy"
   ],
   "latest": {
-   "period": "上周（截至 2026-12-07）",
-   "actual": "曾跌至 20 个月低位（具体报价未入库）",
+   "period": "2026-12-17 BoE决议后",
+   "actual": "1.2732",
    "consensus": "—",
    "previous": "—",
-   "surprise": "—",
-   "released": "2026-12-07",
-   "source": "Reuters"
+   "surprise": "−0.17%（当日）",
+   "released": "2026-12-17",
+   "source": "FXStreet"
   },
   "next": null
  },

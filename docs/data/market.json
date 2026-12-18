@@ -18245,10 +18245,11 @@
    "name": "BoE Bank Rate",
    "value": 4.0,
    "unit": "%",
-   "asof": "2026-12-07",
+   "asof": "2026-12-17",
    "source": "Bank of England",
    "indicator": "bankrate",
-   "region": "UK"
+   "region": "UK",
+   "note": "12月17日维持4.00%（5-4，四人主张加至4.25%）；下次2027年2月4日"
   },
   {
    "group": "Rates",

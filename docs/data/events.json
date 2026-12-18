@@ -1,5 +1,574 @@
 [
  {
+  "id": "e-2026-12-18-boe-hold",
+  "date": "2026-12-17",
+  "published": "2026-12-18",
+  "importance": 5,
+  "category": "Central Bank",
+  "market": "Rates",
+  "geography": "UK",
+  "regions": [
+   "UK"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "official",
+  "title": "BoE 以 5-4 维持 Bank Rate 4.00%，四人主张加至4.25%；纪要称2月可能再加息",
+  "summary": "与市场约75%加息定价相反；通胀峰值预测从约5%下调至约4%。",
+  "facts": "维持：Bailey、Breeden、Dhingra、Ramsden、Taylor；加息25bps：Greene、Lombardelli、Mann、Pill。MPS：证据“does not justify a back-to-back increase”，但“a further increase as soon as February is possible”。11月CPI 3.6%、服务业3.7%；CPI预计2027年年中升至约4%（11月报告约5%）；Ofgem 1–3月价格上限约+26%至£2,166；Q3 GDP +0.7%；12月flash综合PMI大幅下降。决议前市场约75%加息（Reuters经FXStreet）；GBP/USD 1.2732（−0.17%）。下次决议2027年2月4日。",
+  "interpretation": "鹰派维持：通胀峰值下调和PMI走弱让Bailey转向维持，但四票加息、明确保留2月选项。",
+  "so_what": "SONIA短端回落提供对冲窗口，但加息周期未结束；英镑相对ECB/BoJ利差收窄。",
+  "watch": [
+   "2月加息定价",
+   "1月公布的12月CPI与工资",
+   "油价是否维持$90附近"
+  ],
+  "chain": [
+   "通胀峰值预测下调",
+   "5-4维持",
+   "SONIA短端回落",
+   "GBP走弱"
+  ],
+  "sources": [
+   {
+    "name": "Bank of England：Monetary Policy Summary and Minutes, December 2026",
+    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+    "date": "2026-12-17",
+    "type": "official"
+   },
+   {
+    "name": "FXStreet：Bank of England holds interest rate unchanged at 4% vs. 4.25% expected",
+    "url": "https://www.fxstreet.com/news/boe-expected-to-hike-interest-rate-to-425-as-markets-monitor-policy-clues-202612170800",
+    "date": "2026-12-17",
+    "type": "media"
+   },
+   {
+    "name": "Quartz：Bank of England holds rates at 4% as ECB raises rates 25 basis points",
+    "url": "https://qz.com/bank-england-holds-rate-ecb-raises-121726",
+    "date": "2026-12-17",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "bankrate",
+   "ukcpi",
+   "gbpusd",
+   "sonia"
+  ]
+ },
+ {
+  "id": "e-2026-12-18-ecb-hike",
+  "date": "2026-12-17",
+  "published": "2026-12-18",
+  "importance": 4,
+  "category": "Central Bank",
+  "market": "Rates",
+  "geography": "EU",
+  "regions": [
+   "INTL"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "ECB 加息25bps，存款利率升至2.75%（年内第三次）",
+  "summary": "三大政策利率各加25bps；指引与员工预测未核实。",
+  "facts": "Quartz：ECB “raised all three of its key rates” by 25bps；Nacionale：存款利率升至2.75%。Lagarde指引、2027–28员工预测：未核实。",
+  "interpretation": "符合预期；BoE与ECB方向分化，EUR/GBP受支撑。",
+  "so_what": "欧元浮息借款成本继续上升；英国进口商面临EUR/GBP上行风险。",
+  "watch": [
+   "1月6日欧元区CPI flash",
+   "ECB 2027年路径"
+  ],
+  "chain": [
+   "ECB加息",
+   "€STR/EURIBOR上行",
+   "欧洲借款人偿息压力"
+  ],
+  "sources": [
+   {
+    "name": "Quartz：Bank of England holds rates at 4% as ECB raises rates 25 basis points",
+    "url": "https://qz.com/bank-england-holds-rate-ecb-raises-121726",
+    "date": "2026-12-17",
+    "type": "media"
+   },
+   {
+    "name": "Nacionale（盘中，转述NBC、Yahoo Finance）：Why is the market up today? Nvidia jumps",
+    "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-up-today-december-17-nvidia-lutnick-hearing-chip-rally",
+    "date": "2026-12-17",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "ecbrate",
+   "hicp"
+  ]
+ },
+ {
+  "id": "e-2026-12-18-boj-hike",
+  "date": "2026-12-18",
+  "published": "2026-12-18",
+  "importance": 4,
+  "category": "Central Bank",
+  "market": "Rates",
+  "geography": "JP",
+  "regions": [
+   "INTL"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "BoJ 加息至1.5%，年内第三次；USD/JPY 161.08",
+  "summary": "投票、指引与异议未核实。",
+  "facts": "AP：BoJ把基准利率上调至1.5%，为年内第三次加息；美元兑日元从161.52降至161.08。investingLive此前标题称“2% in sight by June”（标题级）。",
+  "interpretation": "日元仅小幅走强，实际利率仍为负，套息交易未被迫平仓。",
+  "so_what": "日元融资客户与亚洲套息敞口：关注2027年指引。",
+  "watch": [
+   "BoJ声明与Ueda记者会",
+   "USD/JPY是否跌破160"
+  ],
+  "chain": [
+   "BoJ加息",
+   "日元小幅走强",
+   "套息交易维持"
+  ],
+  "sources": [
+   {
+    "name": "AP（经ClickOrlando）：Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
+    "url": "https://www.clickorlando.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
+    "date": "2026-12-18",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-18-us-rally",
+  "date": "2026-12-17",
+  "published": "2026-12-18",
+  "importance": 5,
+  "category": "Markets",
+  "market": "Secondary Market",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "AI",
+   "Semis & Memory"
+  ],
+  "companies": [
+   "Nvidia",
+   "AMD",
+   "Broadcom"
+  ],
+  "themes": [
+   "ai-infrastructure-financing",
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "12月17日美股：S&P 500 +3.2%（年内第二好单日）、Nasdaq +4.1%、Dow +2.2%；Nvidia +11.9%",
+  "summary": "8月以来首次连续两天涨幅≥1%；但10Y从4.90%升至4.99%。",
+  "facts": "AP：S&P +3.2%、Nasdaq +4.1%、Dow +2.2%；Nvidia +11.9%为最大贡献；10Y 4.99%（前4.90%）；周五美股期货小跌。盘中AMD约+5%、Broadcom约+3%（Nacionale）。收盘点位未取得。",
+  "interpretation": "监管尾部风险下降+空头回补驱动，缺少利率配合。",
+  "so_what": "发行窗口改善，但长端利率逼近5%限制估值扩张。",
+  "watch": [
+   "10Y能否守住5%以下",
+   "12月18日Triple Witching",
+   "12月21日Nasdaq 100调整"
+  ],
+  "chain": [
+   "Lutnick作证",
+   "Nvidia回补",
+   "芯片联动",
+   "S&P +3.2%"
+  ],
+  "sources": [
+   {
+    "name": "AP（经ClickOrlando）：Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
+    "url": "https://www.clickorlando.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
+    "date": "2026-12-18",
+    "type": "media"
+   },
+   {
+    "name": "Nacionale（盘中，转述NBC、Yahoo Finance）：Why is the market up today? Nvidia jumps",
+    "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-up-today-december-17-nvidia-lutnick-hearing-chip-rally",
+    "date": "2026-12-17",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "ust10y",
+   "vix"
+  ],
+  "mover": true,
+  "sector": "Semis & Memory"
+ },
+ {
+  "id": "e-2026-12-18-nvidia-lutnick",
+  "date": "2026-12-17",
+  "published": "2026-12-18",
+  "importance": 4,
+  "category": "Policy",
+  "market": "Secondary Market",
+  "geography": "US",
+  "regions": [
+   "US",
+   "CN"
+  ],
+  "sectors": [
+   "AI",
+   "Semis & Memory"
+  ],
+  "companies": [
+   "Nvidia",
+   "Anthropic"
+  ],
+  "themes": [
+   "ai-regulation",
+   "global-trade"
+  ],
+  "verification": "media",
+  "title": "Lutnick 参议院作证：称Jensen Huang“did not put our national security at risk”，Nvidia +11.9%",
+  "summary": "芯片流入中国调查中，行政部门把焦点放在中间商Megaspeed。",
+  "facts": "Nacionale转述NBC：Lutnick称芯片“unlikely”由Nvidia直接流向Megaspeed，部分Megaspeed采购流向中国，“not all of it”；预计Alice Huang与Kang Wei“very soon”被起诉（尚未起诉）。另据报道Anthropic洽谈约$170亿Nvidia硬件（未确认）。",
+  "interpretation": "最坏情景（对Nvidia直接处罚）概率下降，但国会审查与起诉可能带来新披露。",
+  "so_what": "AI硬件客户的监管尾部风险暂缓。",
+  "watch": [
+   "是否正式起诉",
+   "国会出口管制立法",
+   "Anthropic采购是否确认"
+  ],
+  "chain": [
+   "作证措辞温和",
+   "监管风险下降",
+   "Nvidia大涨"
+  ],
+  "sources": [
+   {
+    "name": "Nacionale（盘中，转述NBC、Yahoo Finance）：Why is the market up today? Nvidia jumps",
+    "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-up-today-december-17-nvidia-lutnick-hearing-chip-rally",
+    "date": "2026-12-17",
+    "type": "media"
+   },
+   {
+    "name": "AP（经ClickOrlando）：Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
+    "url": "https://www.clickorlando.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
+    "date": "2026-12-18",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-18-micron-q1fy27",
+  "date": "2026-12-17",
+  "published": "2026-12-18",
+  "importance": 5,
+  "category": "Earnings",
+  "market": "Secondary Market",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "Semis & Memory",
+   "AI"
+  ],
+  "companies": [
+   "Micron"
+  ],
+  "themes": [
+   "ai-infrastructure-financing"
+  ],
+  "verification": "official",
+  "title": "Micron FQ1-27：收入$63.61bn（环比+17%），Non-GAAP EPS $39.93；FQ2指引$68.0bn±$1.5bn",
+  "summary": "收入与EPS均高于自身指引上限；毛利率约87%；回购授权+$36bn。",
+  "facts": "FQ1-27（截至12月3日）：收入$63.61bn（FQ4-26 $54.23bn，FQ1-26 $13.64bn）；Non-GAAP毛利率87.0%；Non-GAAP EPS $39.93、GAAP $41.19。FQ2指引：收入$68.0bn±$1.5bn、毛利率约87%、Non-GAAP EPS $43.50±$1.00。净资本开支$11.73bn，调整后FCF $36.52bn，现金及投资$119.15bn。新闻稿未提HBM或sold out。媒体称宣布纽约Marcy $250亿HBM封装厂（公司称18,000岗位）。盘后股价与一致预期未核实。",
+  "interpretation": "AI数据中心资本开支向上游内存的转移仍在加速；87%毛利率具周期高点特征。",
+  "so_what": "上游现金极其充裕，信用风险集中在下游云厂商与neocloud。",
+  "watch": [
+   "盘后/周五股价反应",
+   "HBM供给与2027价格",
+   "美国工厂融资结构"
+  ],
+  "chain": [
+   "AI capex",
+   "内存供给紧张",
+   "Micron纪录利润"
+  ],
+  "sources": [
+   {
+    "name": "Micron 8-K Exhibit 99.1：FQ1-27 results press release（SEC）",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+    "date": "2026-12-17",
+    "type": "official"
+   },
+   {
+    "name": "Nacionale（盘中，转述NBC、Yahoo Finance）：Why is the market up today? Nvidia jumps",
+    "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-up-today-december-17-nvidia-lutnick-hearing-chip-rally",
+    "date": "2026-12-17",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "mover": true,
+  "sector": "Semis & Memory"
+ },
+ {
+  "id": "e-2026-12-18-uk-retail",
+  "date": "2026-12-18",
+  "published": "2026-12-18",
+  "importance": 4,
+  "category": "Economic Data",
+  "market": "Macro",
+  "geography": "UK",
+  "regions": [
+   "UK"
+  ],
+  "sectors": [
+   "Consumer & Retail"
+  ],
+  "companies": [
+   "Kingfisher",
+   "Currys"
+  ],
+  "themes": [
+   "consumer-spending"
+  ],
+  "verification": "media",
+  "title": "英国11月零售销量 +0.3% m/m，Reuters调查预期 −0.2%",
+  "summary": "Black Friday带动；12月消费者信心 −22。",
+  "facts": "Reuters经GBAF：11月零售销量+0.3% m/m，多数受访经济学家预期−0.2%。同篇：12月消费者信心−22（调查机构未标明）；Kingfisher上调全年利润预期，Currys放缓；1月能源价格上限上调约26%。前值、同比、剔除燃油：未核实。",
+  "interpretation": "促销把需求从12月借到11月；消费未崩溃略增2月加息理由。",
+  "so_what": "零售ABL：Q1能源账单冲击下保守估计库存变现。",
+  "watch": [
+   "12月零售（1月公布）",
+   "圣诞交易更新"
+  ],
+  "chain": [
+   "Black Friday促销",
+   "11月销量上升",
+   "12月需求透支风险"
+  ],
+  "sources": [
+   {
+    "name": "Reuters（经Global Banking & Finance Review）：UK retail sales show surprise rise in November, ONS says",
+    "url": "https://www.globalbankingandfinance.com/uk-retail-sales-show-surprise-rise-november-ons/",
+    "date": "2026-12-18",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "ukretail"
+  ]
+ },
+ {
+  "id": "e-2026-12-18-us-claims",
+  "date": "2026-12-17",
+  "published": "2026-12-18",
+  "importance": 3,
+  "category": "Economic Data",
+  "market": "Macro",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "US首次申领失业金18.1万，低于预期19.5万；新屋开工与费城联储偏弱",
+  "summary": "就业韧性与10Y上行一致。",
+  "facts": "Yahoo Finance经Nacionale：截至12月12日当周首次申领18.1万（预期19.5万）。AP：新屋开工低于预期，费城联储制造业增长意外放缓（数值未核实）。",
+  "interpretation": "低裁员、低招聘；不足以让Fed停止加息。",
+  "so_what": "浮息美元借款人：1月FOMC再加息风险仍在。",
+  "watch": [
+   "1月8日NFP",
+   "1月27日FOMC"
+  ],
+  "chain": [
+   "申领下降",
+   "就业韧性",
+   "10Y上行"
+  ],
+  "sources": [
+   {
+    "name": "Nacionale（盘中，转述NBC、Yahoo Finance）：Why is the market up today? Nvidia jumps",
+    "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-up-today-december-17-nvidia-lutnick-hearing-chip-rally",
+    "date": "2026-12-17",
+    "type": "media"
+   },
+   {
+    "name": "AP（经ClickOrlando）：Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
+    "url": "https://www.clickorlando.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
+    "date": "2026-12-18",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "ust10y"
+  ]
+ },
+ {
+  "id": "e-2026-12-18-asia",
+  "date": "2026-12-18",
+  "published": "2026-12-18",
+  "importance": 3,
+  "category": "Markets",
+  "market": "Secondary Market",
+  "geography": "Asia",
+  "regions": [
+   "INTL",
+   "HK",
+   "CN"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "亚洲周五早盘：Nikkei +1.2%至60,487.55，恒指 +0.8%至22,052.81，上证 +0.3%",
+  "summary": "Taiex −0.1%；跟涨幅度远小于美股。",
+  "facts": "AP：Nikkei +1.2%至60,487.55；ASX +0.5%至8,769.40；Kospi +0.3%至5,170.90；恒指+0.8%至22,052.81；上证+0.3%至3,626.22；Taiex −0.1%；Sensex −0.4%。Brent $89.56、WTI $81.40（均−0.1%）；EUR/USD 1.0732。",
+  "interpretation": "周四亚洲已提前反弹；BoJ加息日日本估值扩张受限。",
+  "so_what": "港股反弹有限，香港客户估值环境改善不大。",
+  "watch": [
+   "收盘表现",
+   "USD/JPY"
+  ],
+  "chain": [
+   "美股大涨",
+   "亚洲温和跟涨"
+  ],
+  "sources": [
+   {
+    "name": "AP（经ClickOrlando）：Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
+    "url": "https://www.clickorlando.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
+    "date": "2026-12-18",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "brent",
+   "wti"
+  ]
+ },
+ {
+  "id": "e-2026-12-18-basel-endgame",
+  "date": "2026-12-18",
+  "published": "2026-12-18",
+  "importance": 4,
+  "category": "Regulation",
+  "market": "Banking",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "companies": [],
+  "themes": [
+   "credit-cycle",
+   "private-credit"
+  ],
+  "verification": "reported",
+  "title": "美国Basel III Endgame最终规则落地（标题级）：Fed、OCC、FDIC批准，Fed投票有分歧，2028年实施",
+  "summary": "细节、日期与资本影响未核实。",
+  "facts": "ABA Banking Journal（2026年12月）标题“Bank regulators approve revised capital requirements”；The Paypers标题称Fed、OCC、FDIC在Fed投票分歧后最终敲定；其他标题称2028年实施。ABA页面无法读取。",
+  "interpretation": "资本规划不确定性收窄；对私募信贷与fund finance的风险权重是关键。",
+  "so_what": "大型银行资本释放的可能性；需待原文核实。",
+  "watch": [
+   "规则原文与CET1影响",
+   "Fed反对票理由",
+   "PRA Basel 3.1对比"
+  ],
+  "chain": [
+   "最终规则",
+   "资本要求明确",
+   "回购/贷款能力"
+  ],
+  "sources": [
+   {
+    "name": "ABA Banking Journal（标题，页面未能读取）：Bank regulators approve revised capital requirements",
+    "url": "https://bankingjournal.aba.com/2026/12/banking-regulators-approve-revised-capital-requirements/",
+    "date": "2026-12",
+    "type": "media"
+   },
+   {
+    "name": "The Paypers（标题）：Fed, OCC, and FDIC finalise Basel III bank capital rules",
+    "url": "https://thepaypers.com/regulations/news/us-regulators-finalise-bank-capital-overhaul-after-split-fed-vote",
+    "date": "2026-12",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-18-china-yield",
+  "date": "2026-12-16",
+  "published": "2026-12-18",
+  "importance": 3,
+  "category": "Markets",
+  "market": "Rates",
+  "geography": "CN",
+  "regions": [
+   "CN"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "reported",
+  "title": "中国10年期国债收益率因PBOC宽松预期跌破1.5%（标题级）",
+  "summary": "中美10Y利差约350bps。",
+  "facts": "Bloomberg 12月16日标题（原文未读）。US 10Y 4.99%（AP）。中美利差为自行计算的近似值。",
+  "interpretation": "中美利率方向相反，人民币承压。",
+  "so_what": "中国企业美元融资相对更贵，境内再融资动力上升。",
+  "watch": [
+   "12月LPR",
+   "降准降息",
+   "1月10日休战到期"
+  ],
+  "chain": [
+   "宽松预期",
+   "中国利率下行",
+   "利差扩大",
+   "人民币承压"
+  ],
+  "sources": [
+   {
+    "name": "Bloomberg（标题，原文未读）：China's 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/china-s-10-year-bond-yield-drops-below-1-5-on-pboc-easing-bets",
+    "date": "2026-12-16",
+    "type": "media"
+   },
+   {
+    "name": "AP（经ClickOrlando）：Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
+    "url": "https://www.clickorlando.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
+    "date": "2026-12-18",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "lpr"
+  ]
+ },
+ {
   "id": "e-2026-12-17-us-rebound",
   "date": "2026-12-16",
   "published": "2026-12-17",
@@ -134,7 +703,7 @@
   "verification": "media",
   "title": "Micron扩大与Apple合作，股价+7.9%；今晚公布财报",
   "summary": "缓解客户集中担忧，财报前预期门槛提高。",
-  "facts": "AP：Micron +7.9%，“announced it was expanding its partnership with Apple”，财报12月17日公布。合作条款未核实。",
+  "facts": "AP：Micron +7.9%，“announced it was expanding its partnership with Apple”，财报12月17日公布。合作条款未核实。 【结果】FQ1-27收入$63.61bn，FQ2指引$68.0bn（见 e-2026-12-18-micron-q1fy27）。",
   "interpretation": "内存需求叙事从数据中心HBM扩展到终端AI设备。",
   "so_what": "AI供应链授信：关注客户集中度变化。",
   "watch": [
@@ -282,7 +851,7 @@
   "verification": "expectation",
   "title": "BoE今天12:00决议：Reuters调查30/56预期维持4.00%，市场CPI前约86%–90%定价加息",
   "summary": "经济学家与市场罕见分歧，Bailey为摇摆票。",
-  "facts": "Reuters 12月8–10日调查：30人维持、26人加息；GEMM 8/15预期加息。Barclays预计5-4维持；ING预计6-3加息。11月为8-1加息。Morningstar：衍生品约86%加息，并隐含2027年2–4月继续加息；1月1日能源账单上涨超25%。CPI后定价未核实。",
+  "facts": "Reuters 12月8–10日调查：30人维持、26人加息；GEMM 8/15预期加息。Barclays预计5-4维持；ING预计6-3加息。11月为8-1加息。Morningstar：衍生品约86%加息，并隐含2027年2–4月继续加息；1月1日能源账单上涨超25%。CPI后定价未核实。 【结果（12月17日）】BoE 5-4维持4.00%，Greene、Lombardelli、Mann、Pill主张加息；纪要称2月可能加息（见 e-2026-12-18-boe-hold）。",
   "interpretation": "最可能是鸽派加息；若维持则定价落空，短端大幅下行。",
   "so_what": "SONIA借款人：决议后再分批锁定Swap。",
   "watch": [
@@ -334,7 +903,7 @@
   "verification": "expectation",
   "title": "ECB今天预计加至2.75%；BoJ周五预计加至1.5%（31年高位）",
   "summary": "三大央行同周收紧，日元与套息交易为关注点。",
-  "facts": "ECB 13:15，预计+25bps至2.75%（此前入库）。BoJ 12月17–18日会议，媒体标题称70位经济学家全部预期加息、新委员偏鸽或放缓2027年节奏（标题级）。USD/JPY 162.12（AP）。",
+  "facts": "ECB 13:15，预计+25bps至2.75%（此前入库）。BoJ 12月17–18日会议，媒体标题称70位经济学家全部预期加息、新委员偏鸽或放缓2027年节奏（标题级）。USD/JPY 162.12（AP）。 【结果】ECB存款利率加至2.75%（12月17日）；BoJ加至1.5%（12月18日，AP）。",
   "interpretation": "BoJ风险在指引：偏鹰则日元走强、套息平仓。",
   "so_what": "欧元借款人融资成本上升；关注日元波动对亚洲客户的影响。",
   "watch": [
