@@ -307,7 +307,7 @@
   "prev": "—",
   "consensus": "未入库",
   "why": "AI 内存需求、利润率及指引；同日 Nike、Accenture 财报",
-  "status": "已公布：收入$63.61bn，Non-GAAP EPS $39.93；FQ2指引$68.0bn±$1.5bn；Nike、Accenture结果未核实"
+  "status": "已公布：收入$63.61bn，Non-GAAP EPS $39.93；FQ2指引$68.0bn±$1.5bn；12月18日股价−6.2%。Nike：收入−11%至$11.0bn、大中华区−29%（媒体），股价−6.65%；Accenture结果未核实"
  },
  {
   "date": "2026-12-17",
@@ -319,7 +319,7 @@
   "prev": "1.25%",
   "consensus": "1.50%（媒体称70位经济学家全部预期加息）；12月18日公布",
   "why": "日本利率、日元及 carry trade；Q4 Tankan 27（Q3 24）",
-  "status": "已公布：加至1.5%（AP，年内第三次）；投票与指引未核实"
+  "status": "已公布：加至1.5%（7-2，Asada、Sato主张维持）；12月21日生效"
  },
  {
   "date": "2026-12-17",
@@ -369,7 +369,7 @@
   "prev": "—",
   "consensus": "—",
   "why": "成交量与波动放大",
-  "status": "预计（媒体）"
+  "status": "已发生：S&P +1.45%，VIX 17.39"
  },
  {
   "date": "2026-12-18",
@@ -381,7 +381,7 @@
   "prev": "—",
   "consensus": "未入库",
   "why": "油价下跌对邮轮燃油成本",
-  "status": "预计（Saxo）"
+  "status": "已公布：业绩超预期、股息+33%，股价+6.5%"
  },
  {
   "date": "2026-12-18",
@@ -393,7 +393,20 @@
   "prev": "未入库",
   "consensus": "未入库",
   "why": "消费者情绪与通胀预期",
-  "status": "预计（Around Prague；具体指标与时间未核实）"
+  "status": "已公布：UMich 12月终值56.4（预期55.7，11月51.5）；1年通胀预期3.5%"
+ },
+ {
+  "date": "2026-12-21",
+  "time": "01:30",
+  "country": "CN",
+  "type": "Central bank",
+  "event": "中国 LPR（12月）",
+  "importance": "High",
+  "prev": "1Y 3.0%；5Y+ 3.5%",
+  "consensus": "未入库",
+  "why": "中国贷款定价与宽松节奏",
+  "status": "已公布：均不变，连续第19个月（媒体）",
+  "indicator": "lpr"
  },
  {
   "date": "2026-12-21",
@@ -405,7 +418,7 @@
   "prev": "—",
   "consensus": "—",
   "why": "被动资金调仓",
-  "status": "Confirmed（AP）"
+  "status": "已生效（Anthropic 12月18日+12.78%）"
  },
  {
   "date": "2026-12-22",
@@ -415,10 +428,47 @@
   "event": "UK Quarterly National Accounts（Q3）",
   "importance": "Medium",
   "prev": "—",
-  "consensus": "未入库",
+  "consensus": "首次估计 +0.7% q/q",
   "why": "含建筑业数据错误修订",
   "status": "Confirmed（据媒体转述 ONS）",
   "indicator": "ukgdp"
+ },
+ {
+  "date": "2026-12-22",
+  "time": "15:00",
+  "country": "US",
+  "type": "Economic data",
+  "event": "US Conference Board 消费者信心（12月）",
+  "importance": "Medium",
+  "prev": "未入库",
+  "consensus": "未入库",
+  "why": "消费与劳动力市场感受",
+  "status": "预计（The Closing Print）"
+ },
+ {
+  "date": "2026-12-23",
+  "time": "13:30",
+  "country": "US",
+  "type": "Economic data",
+  "event": "US PCE（11月）、Q3 GDP 终值、耐用品订单",
+  "importance": "High",
+  "prev": "未入库",
+  "consensus": "未入库",
+  "why": "Fed 首选通胀指标；1月 FOMC 前",
+  "status": "预计（The Closing Print；The Company Chronicle 日期分配不同，待官方确认）",
+  "indicator": "pce"
+ },
+ {
+  "date": "2026-12-24",
+  "time": "13:30",
+  "country": "US",
+  "type": "Economic data",
+  "event": "US 首次申领失业金；美股18:00提前收市",
+  "importance": "Medium",
+  "prev": "18.1万",
+  "consensus": "未入库",
+  "why": "假期前流动性与劳动力市场",
+  "status": "预计（The Closing Print）"
  },
  {
   "date": "2026-12-24",
@@ -431,6 +481,18 @@
   "consensus": "—",
   "why": "年底流动性下降、波动放大",
   "status": "预计"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "",
+  "country": "JP",
+  "type": "Central bank",
+  "event": "BoJ 12月会议意见摘要",
+  "importance": "Medium",
+  "prev": "—",
+  "consensus": "—",
+  "why": "7-2投票后下一次加息时点",
+  "status": "Confirmed（investingLive）"
  },
  {
   "date": "2027-01-01",
@@ -503,7 +565,7 @@
   "event": "美中贸易休战到期",
   "importance": "High",
   "prev": "—",
-  "consensus": "12月15日晚宴后未宣布延长；USTR 称仍有时间",
+  "consensus": "中方12月18日确认推进进一步延期；长度未定，分析师预计约1个月",
   "why": "关税、出口链、贸易融资",
   "status": "预计"
  },

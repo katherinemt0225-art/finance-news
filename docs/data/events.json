@@ -1,5 +1,731 @@
 [
  {
+  "id": "e-2026-12-21-us-friday-close",
+  "date": "2026-12-18",
+  "published": "2026-12-21",
+  "importance": 5,
+  "category": "Markets",
+  "market": "Secondary Market",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "美股周五续涨：S&P 500 +1.45%至7,301.33，Nasdaq +1.92%；本周 S&P +3.3%、Nasdaq +5.5%，为2025年4月以来最好三日表现",
+  "summary": "VIX 从周二25.40降至17.39；S&P 距历史高点约6.6%。",
+  "facts": "12月18日收盘：S&P 500 7,301.33（+1.45%）、Nasdaq 24,888.18（+1.92%）、Dow 49,574.63（+1.23%）、Russell 2000 2,687.17（+0.72%）。周涨幅：S&P +3.33%、Nasdaq +5.51%、Dow +1.19%。自周二低点6,893.46以来S&P约+5.9%。VIX 17.39（周四20.29）。XLC +2.58%最好、XLV +0.13%最弱；上涨/下跌405/97。AP：S&P距历史高点6.6%，本周早些时候一度低近12%。",
+  "interpretation": "波动率驱动的反弹：VIX快速回落带动系统性资金加仓，上涨面广；但同期10Y上行10bps，属于风险溢价压缩而非贴现率改善。",
+  "so_what": "估值安全垫变薄，下一次利率数据冲击（PCE、NFP、CPI）时回撤风险上升。",
+  "watch": [
+   "12月23日 PCE",
+   "1月8日 NFP",
+   "VIX能否维持在20以下"
+  ],
+  "chain": [
+   "VIX 25→17",
+   "系统性资金加仓",
+   "广泛上涨",
+   "10Y仍上行"
+  ],
+  "sources": [
+   {
+    "name": "The Closing Print：Post-Market & Weekly Summary（2026-12-18）",
+    "url": "https://www.theclosingprint.net/2026/12/post-market-summary-2026-12-18/",
+    "date": "2026-12-18",
+    "type": "media"
+   },
+   {
+    "name": "The Company Chronicle：Stocks close higher a third day: Nasdaq up 1.9%, S&P 500 gains 3.3% on the week",
+    "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
+    "date": "2026-12-18",
+    "type": "media"
+   },
+   {
+    "name": "AP（Elaine Kurtenbach，经 ClickOrlando）：Asian shares advance after US stocks rally to their best 3-day stretch since two Aprils ago",
+    "url": "https://www.clickorlando.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rally-to-their-best-3-day-stretch-since-two-aprils-ago/",
+    "date": "2026-12-21",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "vix",
+   "ust10y"
+  ],
+  "mover": true
+ },
+ {
+  "id": "e-2026-12-21-us-yields-week",
+  "date": "2026-12-18",
+  "published": "2026-12-21",
+  "importance": 4,
+  "category": "Markets",
+  "market": "Rates",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "US 10Y 周五收于4.98%、2Y 4.81%；周内分别+10bps、+7bps",
+  "summary": "股市大涨一周，美债收益率反而上行。",
+  "facts": "The Closing Print：10Y 4.98%（+1bp，周四4.97%），2Y 4.81%（持平）；周初10Y 4.88%、2Y 4.74%。The Company Chronicle 称周四10Y为4.99%，周五小幅回落——两家来源对周四收盘不一致。DXY 约106.1–106.4（来源不一致）。",
+  "interpretation": "就业韧性、全球央行加息与Fed 2027年加息路径共同支撑长端；股债分化延续。",
+  "so_what": "浮息借款人和再融资成本没有因股市反弹而改善。",
+  "watch": [
+   "10Y是否突破5%",
+   "12月23日 PCE"
+  ],
+  "chain": [
+   "Fed路径偏鹰",
+   "2Y/10Y上行",
+   "融资成本高位"
+  ],
+  "sources": [
+   {
+    "name": "The Closing Print：Post-Market & Weekly Summary（2026-12-18）",
+    "url": "https://www.theclosingprint.net/2026/12/post-market-summary-2026-12-18/",
+    "date": "2026-12-18",
+    "type": "media"
+   },
+   {
+    "name": "The Company Chronicle：Stocks close higher a third day: Nasdaq up 1.9%, S&P 500 gains 3.3% on the week",
+    "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
+    "date": "2026-12-18",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "ust10y",
+   "ust2y",
+   "dxy"
+  ]
+ },
+ {
+  "id": "e-2026-12-21-micron-selloff",
+  "date": "2026-12-18",
+  "published": "2026-12-21",
+  "importance": 4,
+  "category": "Markets",
+  "market": "Secondary Market",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "Semis & Memory",
+   "AI"
+  ],
+  "companies": [
+   "Micron",
+   "Sandisk",
+   "Western Digital"
+  ],
+  "themes": [
+   "ai-infrastructure-financing"
+  ],
+  "verification": "media",
+  "title": "Micron 纪录业绩后周五 −6.2%至$806.37，内存链普跌；SOX 仅+0.14%",
+  "summary": "利好出尽：FQ2指引环比增速约7%，低于FQ1约17%（媒体自算）。",
+  "facts": "Micron 收$806.37（周四$859.81，12月15日$743.26）。Sandisk −4.38%、Western Digital −3.93%、Teradyne −3.81%、内存ETF −5.50%；Nvidia +2.5%至$141.22、AMD +1.1%、SOX +0.14%至10,194.41。原因：AP称股价需“nearly perfectly”表现；CP提及出口管制、中国疲弱与数据中心规则；CC指出FQ2指引中值环比约+6.9%。",
+  "interpretation": "市场交易增长二阶导：收入创纪录但增速放缓，87%毛利率接近周期顶部特征。",
+  "so_what": "内存上游现金流强但估值对周期拐点敏感；股权抵押融资需更保守LTV。",
+  "watch": [
+   "内存现货价格",
+   "Micron FQ2实际增速",
+   "AI capex指引"
+  ],
+  "chain": [
+   "纪录业绩",
+   "指引增速放缓",
+   "利好出尽",
+   "内存链跟跌"
+  ],
+  "sources": [
+   {
+    "name": "The Company Chronicle：Stocks close higher a third day: Nasdaq up 1.9%, S&P 500 gains 3.3% on the week",
+    "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
+    "date": "2026-12-18",
+    "type": "media"
+   },
+   {
+    "name": "The Closing Print：Post-Market & Weekly Summary（2026-12-18）",
+    "url": "https://www.theclosingprint.net/2026/12/post-market-summary-2026-12-18/",
+    "date": "2026-12-18",
+    "type": "media"
+   },
+   {
+    "name": "AP（Elaine Kurtenbach，经 ClickOrlando）：Asian shares advance after US stocks rally to their best 3-day stretch since two Aprils ago",
+    "url": "https://www.clickorlando.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rally-to-their-best-3-day-stretch-since-two-aprils-ago/",
+    "date": "2026-12-21",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "mover": true,
+  "sector": "Semis & Memory"
+ },
+ {
+  "id": "e-2026-12-21-umich-final",
+  "date": "2026-12-18",
+  "published": "2026-12-21",
+  "importance": 3,
+  "category": "Economic Data",
+  "market": "Macro",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "consumer-spending",
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "UMich 12月终值56.4（初值55.7、11月51.5）；1年通胀预期3.5%、5–10年3.2%",
+  "summary": "信心升至2月以来最高；同日LEI −0.5%、Q3经常账户赤字$361.4bn。",
+  "facts": "UMich 12月终值56.4（预期55.7，初值55.7，11月51.5）；现状52.9、预期58.7；1年通胀预期3.5%（前3.7%），5–10年3.2%（前3.3%）。Conference Board LEI 11月 −0.5%至98.8，连续第二个月下降。Q3经常账户赤字$361.4bn（Q2 $260.0bn）。补充周四：Philly Fed 2.3（预期12.0），11月新屋开工119.1万。来源为媒体汇总，未读取原文。",
+  "interpretation": "信心改善、长期通胀预期回落削弱“预期脱锚”论点；领先指标与制造业走弱。",
+  "so_what": "对Fed而言消费不弱、预期不失控，1月路径难以改变。",
+  "watch": [
+   "12月22日 Conference Board 信心",
+   "12月23日 PCE"
+  ],
+  "chain": [
+   "信心回升",
+   "通胀预期回落",
+   "Fed路径维持"
+  ],
+  "sources": [
+   {
+    "name": "The Closing Print：Post-Market & Weekly Summary（2026-12-18）",
+    "url": "https://www.theclosingprint.net/2026/12/post-market-summary-2026-12-18/",
+    "date": "2026-12-18",
+    "type": "media"
+   },
+   {
+    "name": "AP（Elaine Kurtenbach，经 ClickOrlando）：Asian shares advance after US stocks rally to their best 3-day stretch since two Aprils ago",
+    "url": "https://www.clickorlando.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rally-to-their-best-3-day-stretch-since-two-aprils-ago/",
+    "date": "2026-12-21",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-21-nike-q2fy27",
+  "date": "2026-12-18",
+  "published": "2026-12-21",
+  "importance": 4,
+  "category": "Earnings",
+  "market": "Secondary Market",
+  "geography": "US",
+  "regions": [
+   "US",
+   "CN"
+  ],
+  "sectors": [
+   "Consumer & Retail"
+  ],
+  "companies": [
+   "Nike"
+  ],
+  "themes": [
+   "consumer-spending",
+   "global-trade"
+  ],
+  "verification": "media",
+  "title": "Nike FQ2-27 收入 −11%至$11.0bn、低于预期，大中华区 −29%；股价 −6.65%至$31.75",
+  "summary": "中国需求与批发渠道清库存双重拖累。",
+  "facts": "StockAnalysis 标题：“Nike misses Q2 estimates as revenue falls 11% to $11.0B and Greater China drops 29%”；FashionUnited 称批发与中国拖累。The Closing Print：股价 −6.65%至$31.75。Nike 新闻稿原文未读，利润与指引未核实。",
+  "interpretation": "外资品牌在华份额下降与中国内需疲弱（11月零售+0.5%）叠加。",
+  "so_what": "在华消费品企业及香港上市代工/分销链的需求信号转弱；品牌服装库存NOLV承压。",
+  "watch": [
+   "Nike指引与库存",
+   "中国12月零售"
+  ],
+  "chain": [
+   "中国需求疲弱",
+   "Nike大中华区−29%",
+   "服装供应链订单"
+  ],
+  "sources": [
+   {
+    "name": "StockAnalysis：Nike misses Q2 estimates as revenue falls 11% to $11.0B and Greater China drops 29%（标题）",
+    "url": "https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/",
+    "date": "2026-12-18",
+    "type": "media"
+   },
+   {
+    "name": "NIKE, Inc. Reports Fiscal 2027 Second Quarter Results（原文未读）",
+    "url": "https://about.nike.com/newsroom/releases/nike-inc-reports-fiscal-2027-second-quarter-results",
+    "date": "2026-12-18",
+    "type": "official"
+   },
+   {
+    "name": "The Closing Print：Post-Market & Weekly Summary（2026-12-18）",
+    "url": "https://www.theclosingprint.net/2026/12/post-market-summary-2026-12-18/",
+    "date": "2026-12-18",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "mover": true
+ },
+ {
+  "id": "e-2026-12-21-experience-consumer",
+  "date": "2026-12-18",
+  "published": "2026-12-21",
+  "importance": 3,
+  "category": "Earnings",
+  "market": "Secondary Market",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "Consumer & Retail"
+  ],
+  "companies": [
+   "Carnival",
+   "Norwegian Cruise Line",
+   "Royal Caribbean",
+   "Darden"
+  ],
+  "themes": [
+   "consumer-spending"
+  ],
+  "verification": "media",
+  "title": "体验型消费强劲：Carnival +6.5%（股息+33%），邮轮股普涨；Darden +6.0%",
+  "summary": "高收入家庭服务型消费与商品型消费分化。",
+  "facts": "Carnival 业绩超预期、股息提高33%，CEO Weinstein称客户“reserving cruises further in advance”；CP称2027财年近三分之二已按高价预订；NCLH +6.96%、RCL +5.91%。Darden FQ2销售$3.29bn（+6.0%），上调EPS指引下限，股价+6.0%至$245.37。",
+  "interpretation": "服务型消费（邮轮、餐饮）韧性与UMich信心回升一致；与Nike形成对比。",
+  "so_what": "ABL/消费客户风险分化：服务型优于商品型。",
+  "watch": [
+   "1月消费数据",
+   "油价对邮轮燃油成本"
+  ],
+  "chain": [
+   "高收入家庭消费",
+   "邮轮预订提前",
+   "业绩超预期"
+  ],
+  "sources": [
+   {
+    "name": "AP（Elaine Kurtenbach，经 ClickOrlando）：Asian shares advance after US stocks rally to their best 3-day stretch since two Aprils ago",
+    "url": "https://www.clickorlando.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rally-to-their-best-3-day-stretch-since-two-aprils-ago/",
+    "date": "2026-12-21",
+    "type": "media"
+   },
+   {
+    "name": "The Closing Print：Post-Market & Weekly Summary（2026-12-18）",
+    "url": "https://www.theclosingprint.net/2026/12/post-market-summary-2026-12-18/",
+    "date": "2026-12-18",
+    "type": "media"
+   },
+   {
+    "name": "The Company Chronicle：Stocks close higher a third day: Nasdaq up 1.9%, S&P 500 gains 3.3% on the week",
+    "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
+    "date": "2026-12-18",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-21-anthropic-ndx",
+  "date": "2026-12-21",
+  "published": "2026-12-21",
+  "importance": 3,
+  "category": "Markets",
+  "market": "Secondary Market",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "AI",
+   "TMT"
+  ],
+  "companies": [
+   "Anthropic"
+  ],
+  "themes": [
+   "ai-infrastructure-financing"
+  ],
+  "verification": "media",
+  "title": "Anthropic 周五 +12.78%至$155.07，今日生效纳入 Nasdaq-100",
+  "summary": "被动资金在生效前收盘集中买入。",
+  "facts": "The Closing Print：ANT +12.78%至$155.07，Nasdaq-100 与 S&P 500 调整于12月21日生效。AP此前确认纳入名单（与GM、Hilton等）。",
+  "interpretation": "被动买盘结束后常见回吐；锁定期解禁后供需仍偏有利。",
+  "so_what": "AI模型公司估值进入主流指数，被动资金敞口上升。",
+  "watch": [
+   "纳入后价格发现",
+   "AI估值情绪"
+  ],
+  "chain": [
+   "指数纳入",
+   "被动买盘",
+   "价格发现"
+  ],
+  "sources": [
+   {
+    "name": "The Closing Print：Post-Market & Weekly Summary（2026-12-18）",
+    "url": "https://www.theclosingprint.net/2026/12/post-market-summary-2026-12-18/",
+    "date": "2026-12-18",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "mover": true
+ },
+ {
+  "id": "e-2026-12-21-asia",
+  "date": "2026-12-21",
+  "published": "2026-12-21",
+  "importance": 3,
+  "category": "Markets",
+  "market": "Secondary Market",
+  "geography": "INTL",
+  "regions": [
+   "INTL",
+   "HK",
+   "CN"
+  ],
+  "sectors": [
+   "Industrials & Manufacturing"
+  ],
+  "companies": [
+   "SoftBank",
+   "Mitsubishi Heavy Industries",
+   "Kawasaki Heavy Industries"
+  ],
+  "themes": [],
+  "verification": "media",
+  "title": "亚洲周一早盘普涨：Nikkei +1.3%至61,276.35、Taiex +2.9%、Kospi +1.8%、恒指+0.9%至22,201.26",
+  "summary": "日本防务股因新国家安全战略大涨；Brent $90.52。",
+  "facts": "AP：Nikkei 61,276.35（+1.3%），Kospi 5,240.22（+1.8%），Taiex +2.9%，恒指22,201.26（+0.9%），上证3,632.42（+0.4%），ASX 200 8,866.40（+0.9%），Sensex −0.4%。SoftBank +8.8%、三菱重工+8.3%、川崎重工+6.9%（日本新国家安全战略）。Brent $90.52（+0.6%）、WTI $81.20（+0.6%）；USD/JPY 161.73；EUR/USD 1.0683。",
+  "interpretation": "亚洲跟随美股；防务成为日本新主题，意味着更大国防开支与JGB供给压力。",
+  "so_what": "日元弱势与防务支出对日本企业融资与财政均有影响。",
+  "watch": [
+   "日本国防预算",
+   "USD/JPY干预风险"
+  ],
+  "chain": [
+   "美股反弹",
+   "亚洲跟涨",
+   "日本防务主题"
+  ],
+  "sources": [
+   {
+    "name": "AP（Elaine Kurtenbach，经 ClickOrlando）：Asian shares advance after US stocks rally to their best 3-day stretch since two Aprils ago",
+    "url": "https://www.clickorlando.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rally-to-their-best-3-day-stretch-since-two-aprils-ago/",
+    "date": "2026-12-21",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "brent",
+   "wti"
+  ]
+ },
+ {
+  "id": "e-2026-12-21-china-lpr",
+  "date": "2026-12-21",
+  "published": "2026-12-21",
+  "importance": 4,
+  "category": "Central Bank",
+  "market": "Rates",
+  "geography": "CN",
+  "regions": [
+   "CN"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "中国12月LPR不变：1年期3.0%、5年期以上3.5%，连续第19个月",
+  "summary": "10Y国债跌破1.5%的宽松预期未转化为LPR下调。",
+  "facts": "多家媒体标题：1年期LPR 3.0%、5年期以上3.5%，连续第19个月不变（mlq.ai、Investing.com、TradingView转载Seeking Alpha）；People's Daily英文版有报道但页面无法读取。",
+  "interpretation": "PBOC更依赖流动性投放与结构性工具，同时顾及银行净息差。",
+  "so_what": "企业贷款利率下行主要来自银行间竞争而非基准下调；中美利差维持宽阔。",
+  "watch": [
+   "降准降息时点",
+   "1月LPR"
+  ],
+  "chain": [
+   "宽松预期",
+   "LPR不变",
+   "净息差约束"
+  ],
+  "sources": [
+   {
+    "name": "mlq.ai：China holds loan prime rates at 3% and 3.5% for a 19th straight month（标题）",
+    "url": "https://mlq.ai/news/china-holds-loan-prime-rates-at-3-and-35-for-a-19th-straight-month/",
+    "date": "2026-12-21",
+    "type": "media"
+   },
+   {
+    "name": "Investing.com：China keeps loan prime rates unchanged for 19th straight month in Dec（标题）",
+    "url": "https://www.investing.com/news/economic-indicators/china-keeps-loan-prime-rates-unchanged-for-19th-straight-month-in-dec-5097394",
+    "date": "2026-12-21",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "lpr"
+  ]
+ },
+ {
+  "id": "e-2026-12-21-truce-extension",
+  "date": "2026-12-18",
+  "published": "2026-12-21",
+  "importance": 4,
+  "category": "Policy",
+  "market": "Macro",
+  "geography": "CN",
+  "regions": [
+   "CN",
+   "US"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "global-trade"
+  ],
+  "verification": "media",
+  "title": "中国商务部确认正推进中美贸易休战“进一步延期”；1月10日到期，延期长度未定",
+  "summary": "分析师预计约1个月的短期延期。",
+  "facts": "Fortune（12月18日，引Global Times）：商务部发言人称双方将“continue to strengthen communication”并“implement the further extension of the Kuala Lumpur economic and trade consultation joint arrangement”。上一次延期两个月（9月）。休战内容：美国对华关税不超过约定的20%；中方对部分关键矿产（含部分稀土）出口管制豁免。Natixis García-Herrero：“Maybe a month or so”。Trump 12月10日：“We'll extend it, yeah, and we'll do better”。",
+  "interpretation": "短期滚动延期降低1月10日悬崖风险，但不确定性被分期化。",
+  "so_what": "出口企业订单与定价规划难超一个季度；贸易融资宜短期化。",
+  "watch": [
+   "正式延期公告与期限",
+   "稀土豁免"
+  ],
+  "chain": [
+   "中方确认",
+   "短期延期",
+   "关税上限维持"
+  ],
+  "sources": [
+   {
+    "name": "Fortune：China confirms it's working with the U.S. to extend fragile trade truce ahead of Jan. 10 deadline",
+    "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/",
+    "date": "2026-12-18",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-21-trump-taiwan-chips",
+  "date": "2026-12-19",
+  "published": "2026-12-21",
+  "importance": 3,
+  "category": "Policy",
+  "market": "Macro",
+  "geography": "INTL",
+  "regions": [
+   "INTL",
+   "CN",
+   "US"
+  ],
+  "sectors": [
+   "Semis & Memory"
+  ],
+  "companies": [
+   "TSMC"
+  ],
+  "themes": [
+   "global-trade",
+   "ai-regulation"
+  ],
+  "verification": "reported",
+  "title": "Trump 称台湾生产的芯片“made in China”，台湾方面称其为“false claims”",
+  "summary": "台湾芯片原产地与关税归类风险重新进入视野。",
+  "facts": "Japan Times（12月19日）、Malay Mail（12月19日）、HKFP（12月20日）标题报道；AP称台湾芯片股在言论后下跌，但Taiex 12月21日早盘+2.9%。原话与语境未核实。",
+  "interpretation": "若仅为言论影响有限；若成为原产地或关税口径，台湾先进芯片可能被套用对华关税（分析假设）。",
+  "so_what": "AI硬件供应链关税风险的尾部情景。",
+  "watch": [
+   "是否有正式关税或原产地行动",
+   "台积电美国产能"
+  ],
+  "chain": [
+   "言论",
+   "原产地争议",
+   "关税尾部风险"
+  ],
+  "sources": [
+   {
+    "name": "Hong Kong Free Press：Taiwan rejects Donald Trump's remarks on 'made in China' AI chips（标题）",
+    "url": "https://hongkongfp.com/2026/12/20/taiwan-rejects-donald-trumps-remarks-on-made-in-china-ai-chips/",
+    "date": "2026-12-20",
+    "type": "media"
+   },
+   {
+    "name": "The Japan Times：Trump labels Taiwan-made chips as ‘made in China’（标题）",
+    "url": "https://www.japantimes.co.jp/business/2026/12/19/tech/trump-labels-taiwan-chips-china/",
+    "date": "2026-12-19",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-21-lloyds-tokenised-wallet",
+  "date": "2026-12-07",
+  "published": "2026-12-21",
+  "importance": 4,
+  "category": "Banking Product",
+  "market": "Banking",
+  "geography": "UK",
+  "regions": [
+   "UK"
+  ],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "companies": [
+   "Lloyds Banking Group"
+  ],
+  "themes": [
+   "digital-infrastructure"
+  ],
+  "verification": "media",
+  "title": "补记：Lloyds 推出企业 tokenised deposit 钱包，可即时买卖 tokenised MMF（12月7日）",
+  "summary": "称为英国首家；12月4日进入FCA加密资产登记册。",
+  "facts": "BigGo Finance（12月8日）：Lloyds 12月7日宣布为部分企业与机构客户推出公链上的私有数字资产钱包；客户将商业银行存款转为tokenised deposits，买卖tokenised货币市场基金，一步结算；计划扩展至可编程支付与tokenised collateral，明年扩大客户范围；区块链未披露。Lloyds Bank、Bank of Scotland、Lloyds Bank Corporate Markets 12月4日进入FCA加密资产登记册（AML登记；完整授权2027年10月25日开始）。",
+  "interpretation": "首个落地用例是企业现金管理（MMF即时申赎），也是银行对stablecoin的防守。",
+  "so_what": "Corporate Coverage可切入企业司库的盘中流动性需求。",
+  "watch": [
+   "客户范围扩大",
+   "tokenised collateral",
+   "英国数字金边债券"
+  ],
+  "chain": [
+   "存款代币化",
+   "MMF即时结算",
+   "企业司库盘中流动性"
+  ],
+  "sources": [
+   {
+    "name": "BigGo Finance：Lloyds Launches Tokenized Deposit Wallet for Corporate Clients, Days After FCA Register Listing",
+    "url": "https://finance.biggo.com/news/9c6892c1-293f-46d6-bb3f-8f34d6a4fd01",
+    "date": "2026-12-08",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-21-bcred-redemptions",
+  "date": "2026-12-04",
+  "published": "2026-12-21",
+  "importance": 3,
+  "category": "Private Credit",
+  "market": "Credit",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "FIG"
+  ],
+  "companies": [
+   "Blackstone"
+  ],
+  "themes": [
+   "private-credit",
+   "credit-cycle"
+  ],
+  "verification": "media",
+  "title": "补记：BCRED Q4 赎回申请约9%（上季度约10%），按5%上限回购；12月新销售估计不足$1亿",
+  "summary": "私人财富渠道信贷募资1–10月下降49%至$465亿。",
+  "facts": "Reuters（经Euronext，12月4日）：Blackstone Private Credit Fund（约$745亿）Q4赎回申请约9%股份，回购5%；Q4截至12月3日流入约$6.5亿（含DRIP）；分析师估计12月新销售（不含DRIP）低于$1亿，去年约每月$10亿。Robert A. Stanger：2026年1–10月私人财富渠道信贷募资−49%至$465亿。",
+  "interpretation": "赎回仍远超5%闸门、新资金停滞，非交易型BDC增长更依赖银行杠杆。",
+  "so_what": "银行对私募信贷的角色由竞争转向供应商（fund finance、NAV融资）。",
+  "watch": [
+   "Q1赎回申请",
+   "其他非交易BDC闸门"
+  ],
+  "chain": [
+   "零售资金退潮",
+   "赎回闸门",
+   "依赖银行杠杆"
+  ],
+  "sources": [
+   {
+    "name": "Reuters（经Euronext）：Blackstone's $75 billion private credit fund sees redemption requests dip; new sales lag",
+    "url": "https://live.euronext.com/en/financial-news/blackstones-75-billion-private-credit-fund-sees-redemption-requests-dip-new-sales",
+    "date": "2026-12-04",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "desks": [
+   "buyside"
+  ]
+ },
+ {
+  "id": "e-2026-12-21-ehkd-aht-margin",
+  "date": "2026-12-15",
+  "published": "2026-12-21",
+  "importance": 3,
+  "category": "Banking Product",
+  "market": "Banking",
+  "geography": "HK",
+  "regions": [
+   "HK"
+  ],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "companies": [
+   "HKEX"
+  ],
+  "themes": [
+   "digital-infrastructure"
+  ],
+  "verification": "reported",
+  "title": "补记：HKMA 与 HKEX 推出 e-HKD 衍生品夜盘保证金支付方案（12月15日）",
+  "summary": "结算参与者可在夜盘时段用批发型e-HKD预缴保证金。",
+  "facts": "HKMA新闻稿标题“HKEX and HKMA launch digital payment solution for derivatives After-Hours Trading”（2026-12-15）；Caproasia、FX News Group转述。原文未读，细节未核实。",
+  "interpretation": "批发型CBDC在市场基础设施中的实际应用，解决夜盘时段支付系统关闭问题。",
+  "so_what": "香港银行与券商日内流动性管理走向全天候。",
+  "watch": [
+   "参与机构数量",
+   "是否扩展至现货市场"
+  ],
+  "chain": [
+   "e-HKD",
+   "夜盘保证金",
+   "全天候流动性"
+  ],
+  "sources": [
+   {
+    "name": "HKMA：HKEX and HKMA launch digital payment solution for derivatives After-Hours Trading（标题）",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261215-5/",
+    "date": "2026-12-15",
+    "type": "official"
+   }
+  ],
+  "indicators": []
+ },
+ {
   "id": "e-2026-12-18-boe-hold",
   "date": "2026-12-17",
   "published": "2026-12-18",
@@ -128,8 +854,8 @@
   "verification": "media",
   "title": "BoJ 加息至1.5%，年内第三次；USD/JPY 161.08",
   "summary": "投票、指引与异议未核实。",
-  "facts": "AP：BoJ把基准利率上调至1.5%，为年内第三次加息；美元兑日元从161.52降至161.08。investingLive此前标题称“2% in sight by June”（标题级）。",
-  "interpretation": "日元仅小幅走强，实际利率仍为负，套息交易未被迫平仓。",
+  "facts": "AP：BoJ把基准利率上调至1.5%，为年内第三次加息；美元兑日元从161.52降至161.08。investingLive此前标题称“2% in sight by June”（标题级）。 更新（12月21日）：投票7-2，Toichiro Asada与Ayano Sato主张维持；12月21日生效，31年高点；声明称视“economy, prices and financial conditions”继续加息，无时间表；11月核心通胀2.6%；意见摘要12月28日公布（investingLive）。USD/JPY 12月21日早盘161.73（AP）。",
+  "interpretation": "日元仅小幅走强，实际利率仍为负，套息交易未被迫平仓。 两票异议方向为“维持”，委员会边际转鸽，日元加息后反而走弱。",
   "so_what": "日元融资客户与亚洲套息敞口：关注2027年指引。",
   "watch": [
    "BoJ声明与Ueda记者会",
@@ -146,9 +872,16 @@
     "url": "https://www.clickorlando.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
     "date": "2026-12-18",
     "type": "media"
+   },
+   {
+    "name": "investingLive：Bank of Japan signals more rate hikes after 7-2 vote",
+    "url": "https://investinglive.com/central-banks/bank-of-japan-signals-more-rate-hikes-after-7-2-vote-how-soon-is-the-next-one-alt-headlines/",
+    "date": "2026-12-18",
+    "type": "media"
    }
   ],
-  "indicators": []
+  "indicators": [],
+  "updated": "2026-12-21"
  },
  {
   "id": "e-2026-12-18-us-rally",
@@ -292,7 +1025,7 @@
   "verification": "official",
   "title": "Micron FQ1-27：收入$63.61bn（环比+17%），Non-GAAP EPS $39.93；FQ2指引$68.0bn±$1.5bn",
   "summary": "收入与EPS均高于自身指引上限；毛利率约87%；回购授权+$36bn。",
-  "facts": "FQ1-27（截至12月3日）：收入$63.61bn（FQ4-26 $54.23bn，FQ1-26 $13.64bn）；Non-GAAP毛利率87.0%；Non-GAAP EPS $39.93、GAAP $41.19。FQ2指引：收入$68.0bn±$1.5bn、毛利率约87%、Non-GAAP EPS $43.50±$1.00。净资本开支$11.73bn，调整后FCF $36.52bn，现金及投资$119.15bn。新闻稿未提HBM或sold out。媒体称宣布纽约Marcy $250亿HBM封装厂（公司称18,000岗位）。盘后股价与一致预期未核实。",
+  "facts": "FQ1-27（截至12月3日）：收入$63.61bn（FQ4-26 $54.23bn，FQ1-26 $13.64bn）；Non-GAAP毛利率87.0%；Non-GAAP EPS $39.93、GAAP $41.19。FQ2指引：收入$68.0bn±$1.5bn、毛利率约87%、Non-GAAP EPS $43.50±$1.00。净资本开支$11.73bn，调整后FCF $36.52bn，现金及投资$119.15bn。新闻稿未提HBM或sold out。媒体称宣布纽约Marcy $250亿HBM封装厂（公司称18,000岗位）。盘后股价与一致预期未核实。 更新（12月21日）：12月18日股价−6.2%至$806.37（周四$859.81），内存链普跌（The Closing Print、The Company Chronicle）。",
   "interpretation": "AI数据中心资本开支向上游内存的转移仍在加速；87%毛利率具周期高点特征。",
   "so_what": "上游现金极其充裕，信用风险集中在下游云厂商与neocloud。",
   "watch": [
@@ -321,7 +1054,8 @@
   ],
   "indicators": [],
   "mover": true,
-  "sector": "Semis & Memory"
+  "sector": "Semis & Memory",
+  "updated": "2026-12-21"
  },
  {
   "id": "e-2026-12-18-uk-retail",
@@ -390,7 +1124,7 @@
   "verification": "media",
   "title": "US首次申领失业金18.1万，低于预期19.5万；新屋开工与费城联储偏弱",
   "summary": "就业韧性与10Y上行一致。",
-  "facts": "Yahoo Finance经Nacionale：截至12月12日当周首次申领18.1万（预期19.5万）。AP：新屋开工低于预期，费城联储制造业增长意外放缓（数值未核实）。",
+  "facts": "Yahoo Finance经Nacionale：截至12月12日当周首次申领18.1万（预期19.5万）。AP：新屋开工低于预期，费城联储制造业增长意外放缓（数值未核实）。 补充（12月21日）：Philly Fed 12月2.3（预期12.0）；11月新屋开工119.1万（年化，低于预期）（The Closing Print）。",
   "interpretation": "低裁员、低招聘；不足以让Fed停止加息。",
   "so_what": "浮息美元借款人：1月FOMC再加息风险仍在。",
   "watch": [
@@ -418,7 +1152,8 @@
   ],
   "indicators": [
    "ust10y"
-  ]
+  ],
+  "updated": "2026-12-21"
  },
  {
   "id": "e-2026-12-18-asia",
@@ -467,7 +1202,7 @@
  },
  {
   "id": "e-2026-12-18-basel-endgame",
-  "date": "2026-12-18",
+  "date": "2026-12-10",
   "published": "2026-12-18",
   "importance": 4,
   "category": "Regulation",
@@ -486,9 +1221,9 @@
    "private-credit"
   ],
   "verification": "reported",
-  "title": "美国Basel III Endgame最终规则落地（标题级）：Fed、OCC、FDIC批准，Fed投票有分歧，2028年实施",
-  "summary": "细节、日期与资本影响未核实。",
-  "facts": "ABA Banking Journal（2026年12月）标题“Bank regulators approve revised capital requirements”；The Paypers标题称Fed、OCC、FDIC在Fed投票分歧后最终敲定；其他标题称2028年实施。ABA页面无法读取。",
+  "title": "美国Basel III最终规则落地：Fed新闻稿日期为12月10日，Fed投票有分歧，多家标题称资本要求下降",
+  "summary": "批准日期确认为2026-12-10（Fed新闻稿）；CET1影响幅度仍未核实。",
+  "facts": "ABA Banking Journal（2026年12月）标题“Bank regulators approve revised capital requirements”；The Paypers标题称Fed、OCC、FDIC在Fed投票分歧后最终敲定；其他标题称2028年实施。ABA页面无法读取。 更新（12月21日）：Fed银行监管新闻稿日期为2026-12-10（bcreg20261210a，附董事会fact sheet）；FDIC新闻稿标题“Agencies Issue Final Rules to Modernize the Regulatory Capital Framework and Maintain the Strength of the Banking System”；BGOV标题“Split Fed Overhauls Bank Capital Rules in Wall Street Win”；PYMNTS标题“US Regulators Cut Bank Capital Requirements”。原文均未读取。",
   "interpretation": "资本规划不确定性收窄；对私募信贷与fund finance的风险权重是关键。",
   "so_what": "大型银行资本释放的可能性；需待原文核实。",
   "watch": [
@@ -513,9 +1248,22 @@
     "url": "https://thepaypers.com/regulations/news/us-regulators-finalise-bank-capital-overhaul-after-split-fed-vote",
     "date": "2026-12",
     "type": "media"
+   },
+   {
+    "name": "Federal Reserve：banking regulation press release, December 10, 2026（原文未读）",
+    "url": "https://federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+    "date": "2026-12-10",
+    "type": "official"
+   },
+   {
+    "name": "FDIC：Agencies Issue Final Rules to Modernize the Regulatory Capital Framework（标题）",
+    "url": "https://www.fdic.gov/news/press-releases/2026/agencies-issue-final-rules-modernize-regulatory-capital-framework-and",
+    "date": "2026-12-10",
+    "type": "official"
    }
   ],
-  "indicators": []
+  "indicators": [],
+  "updated": "2026-12-21"
  },
  {
   "id": "e-2026-12-18-china-yield",
