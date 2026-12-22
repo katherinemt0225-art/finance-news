@@ -1,5 +1,69 @@
 [
  {
+  "date": "2026-12-22",
+  "title": "Market & AI Intelligence Report",
+  "subtitle": "2026年12月22日｜星期二｜09:00 UK Time · 覆盖 12月21日早—12月22日早",
+  "file": "briefings/2026-12-22.html",
+  "headline": "国会通过对华芯片出口管制法案（待签署）× 亚洲周二回落 × 美股四连涨 × 英国Q3 GDP下修至0.6%、收入持平 × Anthropic纳入NDX后看解禁",
+  "regime": {
+   "label": "风险偏好延续，但AI政策风险重燃",
+   "basis": "Interpretation（基于报告事实，非模型打分；本期多为标题级信息）",
+   "evidence": [
+    "美股周一连续第四日上涨，10月以来最长连涨（AP 标题）",
+    "国会通过对华芯片出口管制法案，待 Trump 签署",
+    "亚洲周二多数下跌（AP 标题）",
+    "英国 Q3 GDP 由0.7%下修至0.6%，家庭收入持平"
+   ]
+  },
+  "missed": [
+   "美股周一连续第四日上涨（AP 标题，点位未核实）",
+   "美国国会通过对华芯片出口管制法案，待 Trump 签署",
+   "亚洲周二早盘多数下跌，芯片限制重燃 AI 担忧",
+   "英国 Q3 GDP 下修至 +0.6% q/q（首次 +0.7%），家庭收入持平",
+   "ONS 公共财政：增长下修、税收上升（City AM 标题）",
+   "Anthropic 12月21日纳入 Nasdaq-100；1月5日最多3.03亿股解禁",
+   "JPMorgan 计划在日本扩展区块链存款服务（标题级）",
+   "12月23日 US GDP 第三次估计、PCE、耐用品订单；24日美股提前收市"
+  ],
+  "banking": [
+   {
+    "sector": "Semis & Memory / 供应链",
+    "change": "对华芯片出口管制法案通过国会",
+    "opportunity": "供应链重构的设备与贸易融资、FX 对冲",
+    "risk": "对华收入下修；中方反制（稀土、封测）"
+   },
+   {
+    "sector": "Consumer & Retail（ABL）",
+    "change": "英国 Q3 GDP 下修，家庭收入持平",
+    "opportunity": "季节性 RCF 续作、库存融资",
+    "risk": "Q1 销售与毛利压力；库存 NOLV 下降"
+   },
+   {
+    "sector": "Private Credit / Fund Finance",
+    "change": "Cliffwater 赎回申请约15%、回购5%，评级降至 A-",
+    "opportunity": "NAV 融资、back leverage",
+    "risk": "软件贷款集中度；估值滞后"
+   },
+   {
+    "sector": "企业司库（Corporate Coverage）",
+    "change": "JPMorgan 日本存款代币扩展（标题级）",
+    "opportunity": "跨时区资金池、24/7 结算",
+    "risk": "操作与技术风险"
+   },
+   {
+    "sector": "科技股权相关融资",
+    "change": "Anthropic 1月5日起分批解禁",
+    "opportunity": "员工股权流动性方案、对冲",
+    "risk": "解禁期波动；抵押 LTV"
+   }
+  ],
+  "knowledge": {
+   "term": "RHDI（Real Household Disposable Income）",
+   "zh": "家庭实际可支配收入",
+   "text": "扣除税收、加上福利后，再按价格指数平减的家庭收入，衡量真实购买力。英国 Q3 GDP 仍增长0.6%，但 RHDI 基本持平——增长集中在 AI 与云计算相关企业，普通家庭购买力没有改善。对消费类客户，预测销售要看 RHDI 和能源账单，而不只是 GDP。"
+  }
+ },
+ {
   "date": "2026-12-21",
   "title": "Market & AI Intelligence Report",
   "subtitle": "2026年12月21日｜星期一｜09:00 UK Time · 覆盖 12月18日早—12月21日早",

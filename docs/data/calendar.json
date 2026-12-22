@@ -430,7 +430,7 @@
   "prev": "—",
   "consensus": "首次估计 +0.7% q/q",
   "why": "含建筑业数据错误修订",
-  "status": "Confirmed（据媒体转述 ONS）",
+  "status": "已公布：Q3 GDP 下修至 +0.6% q/q（首次 +0.7%），家庭收入持平（媒体转述 ONS）",
   "indicator": "ukgdp"
  },
  {
@@ -446,24 +446,48 @@
   "status": "预计（The Closing Print）"
  },
  {
+  "date": "2026-12-22",
+  "time": "",
+  "country": "US",
+  "type": "Earnings",
+  "event": "Paychex FQ2 业绩（盘前；电话会14:30）",
+  "importance": "Medium",
+  "prev": "—",
+  "consensus": "未入库",
+  "why": "美国中小企业就业与工资",
+  "status": "Confirmed（Paychex 12月8日公告，经 FourWeekMBA）"
+ },
+ {
   "date": "2026-12-23",
   "time": "13:30",
   "country": "US",
   "type": "Economic data",
-  "event": "US PCE（11月）、Q3 GDP 终值、耐用品订单",
+  "event": "US Q3 GDP 第三次估计（含企业利润）、11月个人收入与支出（PCE）、耐用品订单",
   "importance": "High",
-  "prev": "未入库",
+  "prev": "GDP 第二次估计年化 4.3%",
   "consensus": "未入库",
   "why": "Fed 首选通胀指标；1月 FOMC 前",
-  "status": "预计（The Closing Print；The Company Chronicle 日期分配不同，待官方确认）",
+  "status": "Confirmed（FourWeekMBA 引 BEA / Census 日历）",
   "indicator": "pce"
+ },
+ {
+  "date": "2026-12-23",
+  "time": "15:00",
+  "country": "US",
+  "type": "Economic data",
+  "event": "US 新屋销售（11月）",
+  "importance": "Medium",
+  "prev": "未入库",
+  "consensus": "未入库",
+  "why": "住房与利率敏感度",
+  "status": "Confirmed（FourWeekMBA）"
  },
  {
   "date": "2026-12-24",
   "time": "13:30",
   "country": "US",
   "type": "Economic data",
-  "event": "US 首次申领失业金；美股18:00提前收市",
+  "event": "US 首次申领失业金（日期待核实）；美股18:00（1pm ET）提前收市",
   "importance": "Medium",
   "prev": "18.1万",
   "consensus": "未入库",
@@ -480,7 +504,7 @@
   "prev": "—",
   "consensus": "—",
   "why": "年底流动性下降、波动放大",
-  "status": "预计"
+  "status": "NYSE/Nasdaq 12月24日1pm ET 收市、25日休市已确认（FourWeekMBA）；英国安排未核实"
  },
  {
   "date": "2026-12-28",
@@ -493,6 +517,19 @@
   "consensus": "—",
   "why": "7-2投票后下一次加息时点",
   "status": "Confirmed（investingLive）"
+ },
+ {
+  "date": "2026-12-30",
+  "time": "19:00",
+  "country": "US",
+  "type": "Central bank",
+  "event": "FOMC 12月会议纪要",
+  "importance": "High",
+  "prev": "—",
+  "consensus": "—",
+  "why": "2027年加息路径的内部分歧",
+  "status": "Confirmed（FourWeekMBA 引 Fed 日历）",
+  "indicator": "fedfunds"
  },
  {
   "date": "2027-01-01",
@@ -518,6 +555,18 @@
   "why": "劳动力需求",
   "status": "Confirmed",
   "indicator": "jolts"
+ },
+ {
+  "date": "2027-01-05",
+  "time": "",
+  "country": "US",
+  "type": "Operating data",
+  "event": "Anthropic 首批解禁（最多3.03亿股）",
+  "importance": "Medium",
+  "prev": "—",
+  "consensus": "—",
+  "why": "AI 股供给与波动；股权抵押融资",
+  "status": "Confirmed（招股书，经 FourWeekMBA）"
  },
  {
   "date": "2027-01-06",

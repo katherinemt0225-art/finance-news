@@ -1,5 +1,465 @@
 [
  {
+  "id": "e-2026-12-22-us-chip-export-bill",
+  "date": "2026-12-21",
+  "published": "2026-12-22",
+  "companies": [
+   "Nvidia"
+  ],
+  "sectors": [
+   "Semis & Memory",
+   "AI",
+   "TMT"
+  ],
+  "indicators": [],
+  "watch": [
+   "Trump 签署时间",
+   "法案条文与豁免",
+   "中国商务部回应",
+   "美股周二芯片股表现"
+  ],
+  "chain": [
+   "国会通过法案",
+   "对华芯片销售上限法定化",
+   "对华收入下修",
+   "中方反制风险",
+   "休战谈判复杂化"
+  ],
+  "importance": 5,
+  "category": "Policy",
+  "market": "Policy",
+  "geography": "US",
+  "regions": [
+   "US",
+   "CN"
+  ],
+  "themes": [
+   "global-trade",
+   "ai-regulation"
+  ],
+  "verification": "media",
+  "title": "美国国会通过对华芯片出口管制法案，待 Trump 签署",
+  "summary": "Al Jazeera 称参议院在“Nvidia 丑闻”背景下通过；SCMP、Nikkei Asia 称两院通过、待总统签字。条文未核实。",
+  "facts": "Al Jazeera（12月21日）：US Senate passes chip export controls amid Nvidia scandal。SCMP：US Congress passes sweeping chip export controls targeting China, pending Trump’s signature。Nikkei Asia、Gulf News、TheJournal.ie 标题一致。法案名称、性能门槛、是否覆盖云算力、Nvidia 回应均未核实。",
+  "interpretation": "管制由行政规则升级为法律，总统在中美谈判中的灵活度下降，美国芯片公司对华收入的“放松期权”价值被压低；同时为1月10日休战到期前的谈判增加摩擦。",
+  "so_what": "Semis 客户需区分对华收入敞口与对华供应链依赖；后者在中方反制情景下更难对冲。",
+  "sources": [
+   {
+    "name": "Al Jazeera：US Senate passes chip export controls amid Nvidia scandal",
+    "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
+    "date": "2026-12-21",
+    "type": "media"
+   },
+   {
+    "name": "SCMP：US Congress passes sweeping chip export controls targeting China, pending Trump’s signature",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
+    "date": "2026-12-21",
+    "type": "media"
+   },
+   {
+    "name": "Nikkei Asia：US Congress passes sweeping controls on chip exports to China",
+    "url": "https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china",
+    "date": "2026-12-21",
+    "type": "media"
+   }
+  ]
+ },
+ {
+  "id": "e-2026-12-22-asia-chip-selloff",
+  "date": "2026-12-22",
+  "published": "2026-12-22",
+  "companies": [],
+  "sectors": [
+   "Semis & Memory"
+  ],
+  "indicators": [],
+  "watch": [
+   "美股周二开盘芯片股",
+   "台韩芯片股",
+   "港股科技"
+  ],
+  "chain": [
+   "芯片法案",
+   "对华收入重估",
+   "亚洲芯片链回落"
+  ],
+  "importance": 4,
+  "category": "Markets",
+  "market": "Secondary Market",
+  "geography": "Asia",
+  "regions": [
+   "INTL",
+   "HK",
+   "CN"
+  ],
+  "themes": [
+   "global-trade"
+  ],
+  "verification": "media",
+  "title": "亚洲周二早盘多数下跌：美国芯片管制重燃 AI 担忧",
+  "summary": "AP 标题：Asian shares mostly fall after US approves chip exports controls on China。点位未核实。",
+  "facts": "AP（12月22日，经 Click2Houston）：Asian shares mostly fall after US approves chip exports controls on China。The Market Reporter FTSE 直播：Asian markets retreat as US chip restrictions reignite AI concerns。各指数点位未核实。",
+  "interpretation": "对华收入敞口大的芯片设计与设备股先受冲击，再扩散到台韩代工与存储链；上周亚洲普涨后回吐空间较大。",
+  "so_what": "AI 硬件链的政策波动重新上升，以股权估值为抵押的融资需更保守。",
+  "sources": [
+   {
+    "name": "AP（经 Click2Houston）：Asian shares mostly fall after US approves chip exports controls on China",
+    "url": "https://www.click2houston.com/business/2026/12/22/asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china/",
+    "date": "2026-12-22",
+    "type": "media"
+   },
+   {
+    "name": "The Market Reporter：FTSE 100 LIVE: Asian markets retreat as US chip restrictions reignite AI concerns",
+    "url": "https://www.themarketreporter.co.uk/a/81a2346c/ftse-100-live-asian-markets-retreat-as-us-chip-restrictions-reignite-ai-",
+    "date": "2026-12-22",
+    "type": "media"
+   }
+  ]
+ },
+ {
+  "id": "e-2026-12-22-us-monday-streak",
+  "date": "2026-12-21",
+  "published": "2026-12-22",
+  "companies": [],
+  "sectors": [],
+  "indicators": [
+   "vix"
+  ],
+  "watch": [
+   "12月23日 PCE / GDP",
+   "芯片股补跌与否"
+  ],
+  "chain": [
+   "VIX 回落",
+   "假期周低成交",
+   "四连涨"
+  ],
+  "importance": 3,
+  "category": "Markets",
+  "market": "Secondary Market",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "美股周一连续第四日上涨，为10月以来最长连涨",
+  "summary": "AP 收盘稿标题；收盘点位与收益率未核实。",
+  "facts": "AP（经 WPTF，12月21日）：US stocks roll to another gain and Wall Street’s longest winning streak since October。盘中稿：US stocks tick higher as Wall Street heads for a 4th straight gain。点位未核实。",
+  "interpretation": "假期周成交清淡、波动率回落延续；芯片法案的市场反应主要体现在周二亚洲时段。",
+  "so_what": "连涨后的安全垫并未因利率改善而变厚（10Y 上周接近5%）。",
+  "sources": [
+   {
+    "name": "AP（经 WPTF）：THE CLOSING BELL: US stocks roll to another gain and Wall Street’s longest winning streak since October",
+    "url": "https://www.wptf.com/2026/12/21/20158/",
+    "date": "2026-12-21",
+    "type": "media"
+   }
+  ]
+ },
+ {
+  "id": "e-2026-12-22-uk-q3-gdp-revised",
+  "date": "2026-12-22",
+  "published": "2026-12-22",
+  "companies": [],
+  "sectors": [],
+  "indicators": [
+   "ukgdp"
+  ],
+  "watch": [
+   "ONS 原文 RHDI 与储蓄率",
+   "英国12月 CPI",
+   "2月4日 BoE"
+  ],
+  "chain": [
+   "GDP 0.7%→0.6%",
+   "实际收入持平",
+   "1月能源账单 +26%",
+   "Q1 消费承压",
+   "BoE 加息理由减弱"
+  ],
+  "importance": 5,
+  "category": "Macro",
+  "market": "Macro",
+  "geography": "UK",
+  "regions": [
+   "UK"
+  ],
+  "themes": [
+   "consumer-spending",
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "英国 Q3 GDP 下修至 +0.6% q/q（首次估计 +0.7%），家庭收入持平",
+  "summary": "ONS 季度国民账户；多家媒体标题一致，ONS 原文未读取。",
+  "facts": "12月22日07:00 ONS Quarterly National Accounts：Q3 GDP +0.6% q/q（11月12日首次估计 +0.7%，当时与 Reuters 调查和 BoE 预测一致）。媒体标题：services hold firm；tech-led growth masks stagnant household incomes；incomes flat。同比、分项修订、RHDI 数值未核实。",
+  "interpretation": "增长结构偏窄：AI/云计算相关企业扩张，家庭实际购买力未改善；1月能源价格上限上调约26%前，消费起点偏弱，BoE 2月加息理由边际削弱。",
+  "so_what": "英国消费类客户 Q1 预测应偏保守；ABL 关注圣诞后库存与折扣深度。",
+  "sources": [
+   {
+    "name": "ActionForex：UK Q3 GDP Revised Down to 0.6% as Tech-Led Growth Masks Stagnant Household Incomes",
+    "url": "https://www.actionforex.com/live-comments/664918-uk-q3-gdp-revised-down-to-0-6-as-tech-led-growth-masks-stagnant-household-incomes/",
+    "date": "2026-12-22",
+    "type": "media"
+   },
+   {
+    "name": "IJR：UK Q3 GDP Revised to 0.6%, Incomes Flat",
+    "url": "https://ijr.com/discover/uk-q3-gdp-revised-to-0-6-incomes-flat-ab672f6e",
+    "date": "2026-12-22",
+    "type": "media"
+   },
+   {
+    "name": "FXBrokerTrust：UK Q3 GDP Final Reading Revised Down to 0.6% as Services Hold Firm",
+    "url": "https://www.fxbrokertrust.com/insights/uk-q3-gdp-final-reading-revised-down-to-06-as-services-hold-firm",
+    "date": "2026-12-22",
+    "type": "media"
+   },
+   {
+    "name": "ONS：GDP quarterly national accounts, UK: July to September 2026（发布页，未读取）",
+    "url": "https://www.ons.gov.uk/releases/gdpquarterlynationalaccountsukjulytoseptember2026",
+    "date": "2026-12-22",
+    "type": "official"
+   }
+  ]
+ },
+ {
+  "id": "e-2026-12-22-uk-public-finances",
+  "date": "2026-12-22",
+  "published": "2026-12-22",
+  "companies": [],
+  "sectors": [],
+  "indicators": [],
+  "watch": [
+   "下一次 OBR 预测",
+   "Gilt 发行计划"
+  ],
+  "chain": [
+   "税收上升",
+   "借款改善",
+   "增长下修",
+   "中期税基下降"
+  ],
+  "importance": 3,
+  "category": "Macro",
+  "market": "Macro",
+  "geography": "UK",
+  "regions": [
+   "UK"
+  ],
+  "themes": [
+   "uk-fiscal"
+  ],
+  "verification": "media",
+  "title": "ONS 年内最后一次公共财政更新：增长下修、税收上升",
+  "summary": "City AM 标题级；借款数字未核实。",
+  "facts": "City AM：Final ONS public finance update of 2026: Growth down, tax receipts up。11月公共部门借款与 OBR 预测比较未核实。",
+  "interpretation": "税收上升主要来自财政拖累与名义工资增长，短期改善借款；增长下修压低中期税基，对 Gilt 净影响偏中性。",
+  "so_what": "Gilt 供给担忧短期略缓，但不改变英国财政空间紧张的格局。",
+  "sources": [
+   {
+    "name": "City AM：Final ONS public finance update of 2026: Growth down, tax receipts up",
+    "url": "https://www.cityam.com/final-ons-public-finance-update-of-2026-growth-down-tax-receipts-up/",
+    "date": "2026-12-22",
+    "type": "media"
+   }
+  ]
+ },
+ {
+  "id": "e-2026-12-22-anthropic-lockup",
+  "date": "2026-12-21",
+  "published": "2026-12-22",
+  "companies": [
+   "Anthropic"
+  ],
+  "sectors": [
+   "AI",
+   "TMT"
+  ],
+  "indicators": [],
+  "watch": [
+   "1月5日解禁",
+   "纳入后首周成交"
+  ],
+  "chain": [
+   "NDX 纳入",
+   "被动买盘完成",
+   "解禁",
+   "流通盘扩大",
+   "波动上升"
+  ],
+  "importance": 3,
+  "category": "Equity",
+  "market": "Secondary Market",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "themes": [
+   "ai-infrastructure-financing"
+  ],
+  "verification": "media",
+  "title": "Anthropic 纳入 Nasdaq-100 生效；1月5日最多3.03亿股解禁，2月2日前约10亿股新增可售",
+  "summary": "被动买盘完成后，流通盘扩大成为主导变量。",
+  "facts": "Nasdaq-100 调整12月21日开盘前生效（Anthropic、GM、Hilton、Kimberly-Clark、Medline 纳入；Alnylam、CoreWeave、DexCom、Microchip、Old Dominion 移出），FourWeekMBA 引 Nasdaq 12月3日公告。FourWeekMBA 引招股书：1月5日最多3.03亿股可售。24/7 Wall St：到2月2日约10亿股新增可售。周一股价表现未核实。",
+  "interpretation": "指数买盘已在生效前完成，后续由解禁供给主导，波动可能上升。",
+  "so_what": "以新上市股票为抵押的融资需按解禁日历设计 LTV 与追加保证金条款。",
+  "sources": [
+   {
+    "name": "24/7 Wall St：Anthropic Joins the Nasdaq-100 Today With About 1 Billion More Shares Free to Sell by Feb. 2",
+    "url": "https://247wallst.com/investing/2026/12/21/bull-markets-die-from-too-much-supply-jim-cramer-warned-anthropic-joins-the-nasdaq-100-today-with-about-1-billion-more-shares-free-to-sell-by-feb-2/",
+    "date": "2026-12-21",
+    "type": "media"
+   },
+   {
+    "name": "FourWeekMBA：AI Week Ahead: Anthropic’s Nasdaq-100 Debut, GDP and PCE",
+    "url": "https://fourweekmba.com/ai-week-ahead-anthropics-nasdaq-100-debut-gdp-and-pce/",
+    "date": "2026-12-20",
+    "type": "newsletter"
+   }
+  ]
+ },
+ {
+  "id": "e-2026-12-22-jpm-japan-deposit-token",
+  "date": "2026-12-21",
+  "published": "2026-12-22",
+  "companies": [
+   "JPMorgan"
+  ],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "indicators": [],
+  "watch": [
+   "JPMorgan 官方公告",
+   "日本金融厅框架"
+  ],
+  "chain": [
+   "存款代币",
+   "跨时区结算",
+   "企业资金池"
+  ],
+  "importance": 3,
+  "category": "Banking",
+  "market": "Banking",
+  "geography": "Japan",
+  "regions": [
+   "INTL",
+   "US"
+  ],
+  "themes": [],
+  "verification": "reported",
+  "title": "JPMorgan 计划在日本扩展区块链存款服务",
+  "summary": "The Crypto Times 标题级；细节未核实。",
+  "facts": "The Crypto Times（12月21日）：JPMorgan Plans to Expand Blockchain Deposit Service in Japan。服务名称（推测 Kinexys 体系）、时间、合作方未核实。",
+  "interpretation": "tokenised deposit 竞争转向跨时区网络覆盖；日元利率回升与企业跨境资金池让日本有实际需求，与 Lloyds、e-HKD 同一趋势。",
+  "so_what": "企业司库跨时区资金池与24/7结算方案的竞争加剧。",
+  "sources": [
+   {
+    "name": "The Crypto Times：JPMorgan Plans to Expand Blockchain Deposit Service in Japan",
+    "url": "https://cryptotimes.io/2026/12/21/jpmorgan-plans-to-expand-blockchain-deposit-service-in-japan",
+    "date": "2026-12-21",
+    "type": "media"
+   }
+  ]
+ },
+ {
+  "id": "e-2026-12-22-cliffwater-cap",
+  "date": "2026-12-03",
+  "published": "2026-12-22",
+  "companies": [
+   "Cliffwater"
+  ],
+  "sectors": [
+   "FIG"
+  ],
+  "indicators": [],
+  "watch": [
+   "Q1 2027 赎回申请",
+   "其他 interval fund 评级"
+  ],
+  "chain": [
+   "赎回申请高企",
+   "5%闸门",
+   "依赖银行杠杆",
+   "评级下调"
+  ],
+  "importance": 3,
+  "category": "Private Credit",
+  "market": "Private Credit",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "themes": [
+   "private-credit",
+   "credit-cycle"
+  ],
+  "verification": "media",
+  "desks": [
+   "buyside"
+  ],
+  "title": "补记：Cliffwater $30bn 私募信贷基金 Q4 赎回申请约15%，仅回购5%；S&P 下调评级至 A-",
+  "summary": "连续第四个季度限制赎回；Bloomberg 归因于放贷标准与软件敞口担忧。",
+  "facts": "Cliffwater Corporate Lending Fund（CCLFX，9月末净资产约$30bn）Q4 申请约15%，回购5%；Q3、Q2 申请约16%、17%，Q1 约14%申请、回购约7%。S&P 将评级下调一级至 A-，理由为杠杆上升。StockAnalysis 转述 Bloomberg（AI 辅助撰写）。",
+  "interpretation": "与 BCRED 一起表明零售渠道半流动产品的流动性错配已成常态；基金更依赖银行杠杆，评级下调提高融资成本。",
+  "so_what": "NAV / back-leverage 需求上升，但需关注软件贷款集中度与估值滞后。",
+  "sources": [
+   {
+    "name": "StockAnalysis：Cliffwater again caps withdrawals from its $30B private credit fund at 5%",
+    "url": "https://stockanalysis.com/news/cliffwater-caps-fund-withdrawals-q4-2026/",
+    "date": "2026-12-03",
+    "type": "media"
+   }
+  ]
+ },
+ {
+  "id": "e-2026-12-22-us-week-data",
+  "date": "2026-12-22",
+  "published": "2026-12-22",
+  "companies": [],
+  "sectors": [],
+  "indicators": [
+   "pce",
+   "gdp_us"
+  ],
+  "watch": [
+   "Core PCE",
+   "GDP 第三次估计修订"
+  ],
+  "chain": [
+   "PCE",
+   "Fed 1月路径",
+   "融资成本"
+  ],
+  "importance": 3,
+  "category": "Macro",
+  "market": "Macro",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "expectation",
+  "title": "本周 US 数据集中在12月23日：Q3 GDP 第三次估计、11月 PCE、耐用品订单；24日提前收市",
+  "summary": "GDP 第二次估计为年化4.3%。",
+  "facts": "FourWeekMBA 汇总：12月23日08:30 ET（13:30 UK）BEA Q3 GDP 第三次估计（含企业利润）与11月个人收入支出、Census 耐用品订单；10:00 ET 新屋销售。第二次估计 Q3 年化4.3%（Q2 2.2%）。12月24日 NYSE/Nasdaq 1pm ET 收市，25日休市；FOMC 纪要12月30日。",
+  "interpretation": "PCE 是1月 FOMC 前最关键的通胀读数；假期流动性下降会放大数据冲击。",
+  "so_what": "利率敏感客户的对冲操作宜在23日数据前完成。",
+  "sources": [
+   {
+    "name": "FourWeekMBA：AI Week Ahead: Anthropic’s Nasdaq-100 Debut, GDP and PCE",
+    "url": "https://fourweekmba.com/ai-week-ahead-anthropics-nasdaq-100-debut-gdp-and-pce/",
+    "date": "2026-12-20",
+    "type": "newsletter"
+   }
+  ]
+ },
+ {
   "id": "e-2026-12-21-us-friday-close",
   "date": "2026-12-18",
   "published": "2026-12-21",
