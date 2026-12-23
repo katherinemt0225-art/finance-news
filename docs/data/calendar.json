@@ -1,6 +1,18 @@
 [
  {
   "date": "2026-12-09",
+  "time": "",
+  "country": "US",
+  "type": "Earnings",
+  "event": "Nvidia 延迟 10-Q 申报节点",
+  "importance": "High",
+  "prev": "—",
+  "consensus": "—",
+  "why": "内部控制及财务报告",
+  "status": "已公布：12月9日提交 10-Q，披露 SEC / DOJ / 商务部调查"
+ },
+ {
+  "date": "2026-12-09",
   "time": "12:00",
   "country": "UK",
   "type": "Policy",
@@ -36,31 +48,6 @@
   "why": "2027 年加息路径",
   "status": "已发生：Dot Plot 2027 中位数 4.6%",
   "indicator": "dotplot"
- },
- {
-  "date": "2026-12-09",
-  "time": "",
-  "country": "US",
-  "type": "Earnings",
-  "event": "Nvidia 延迟 10-Q 申报节点",
-  "importance": "High",
-  "prev": "—",
-  "consensus": "—",
-  "why": "内部控制及财务报告",
-  "status": "已公布：12月9日提交 10-Q，披露 SEC / DOJ / 商务部调查"
- },
- {
-  "date": "2026-12-10",
-  "time": "13:30",
-  "country": "US",
-  "type": "Economic data",
-  "event": "US CPI（11月）",
-  "importance": "High",
-  "prev": "3.7% y/y（9月）",
-  "consensus": "未入库",
-  "why": "Fed 决议后第二天公布，决定 2027 年加息定价",
-  "status": "已公布：3.7% y/y，−0.1% m/m；Core 2.9% y/y（均符合预期）",
-  "indicator": "cpi"
  },
  {
   "date": "2026-12-10",
@@ -99,6 +86,19 @@
   "status": "已公布：媒体报道升至 4.50%，主要银行上调 Prime"
  },
  {
+  "date": "2026-12-10",
+  "time": "13:30",
+  "country": "US",
+  "type": "Economic data",
+  "event": "US CPI（11月）",
+  "importance": "High",
+  "prev": "3.7% y/y（9月）",
+  "consensus": "未入库",
+  "why": "Fed 决议后第二天公布，决定 2027 年加息定价",
+  "status": "已公布：3.7% y/y，−0.1% m/m；Core 2.9% y/y（均符合预期）",
+  "indicator": "cpi"
+ },
+ {
   "date": "2026-12-11",
   "time": "07:00",
   "country": "UK",
@@ -110,18 +110,6 @@
   "why": "英国经济增长",
   "status": "已公布：0.0% m/m；3m/3m +0.6%",
   "indicator": "ukgdp"
- },
- {
-  "date": "2026-12-14",
-  "time": "22:00",
-  "country": "US",
-  "type": "Earnings",
-  "event": "Oracle 财报电话会议",
-  "importance": "High",
-  "prev": "—",
-  "consensus": "Revenue ~$21.33bn；EPS ~$1.89",
-  "why": "AI 云、RPO、债务、Capex；Oracle CDS 已高于平均垃圾债利差",
-  "status": "已公布：收入 $22.1bn（+38%），Non-GAAP EPS $2.04，RPO $638bn，FCF −$24.4bn；盘后 +1.7%（AP）"
  },
  {
   "date": "2026-12-14",
@@ -148,30 +136,16 @@
   "status": "已公布：HKMA 12月11日宣布，12月14日推出"
  },
  {
-  "date": "2026-12-15",
-  "time": "07:00",
-  "country": "UK",
-  "type": "Economic data",
-  "event": "UK Labour Market",
-  "importance": "High",
-  "prev": "失业率 4.6%",
-  "consensus": "失业率持平",
-  "why": "工资、失业率、就业",
-  "status": "已公布：失业率 4.7%，工资 +3.4%（私营 3.0%）",
-  "indicator": "uklabour"
- },
- {
-  "date": "2026-12-15",
-  "time": "13:30",
+  "date": "2026-12-14",
+  "time": "22:00",
   "country": "US",
-  "type": "Economic data",
-  "event": "US PPI（11月）",
+  "type": "Earnings",
+  "event": "Oracle 财报电话会议",
   "importance": "High",
-  "prev": "+0.3% m/m（10月）",
-  "consensus": "−0.1% m/m；Core +0.2%（Trading Economics）",
-  "why": "企业端价格压力",
-  "status": "已公布：−0.1% m/m（符合预期）；Core +0.4%（预期 +0.2%）",
-  "indicator": "ppi"
+  "prev": "—",
+  "consensus": "Revenue ~$21.33bn；EPS ~$1.89",
+  "why": "AI 云、RPO、债务、Capex；Oracle CDS 已高于平均垃圾债利差",
+  "status": "已公布：收入 $22.1bn（+38%），Non-GAAP EPS $2.04，RPO $638bn，FCF −$24.4bn；盘后 +1.7%（AP）"
  },
  {
   "date": "2026-12-15",
@@ -208,6 +182,45 @@
   "consensus": "—",
   "why": "AI 股供给压力",
   "status": "已发生：锁定期周二到期，当日股价上涨"
+ },
+ {
+  "date": "2026-12-15",
+  "time": "07:00",
+  "country": "UK",
+  "type": "Economic data",
+  "event": "UK Labour Market",
+  "importance": "High",
+  "prev": "失业率 4.6%",
+  "consensus": "失业率持平",
+  "why": "工资、失业率、就业",
+  "status": "已公布：失业率 4.7%，工资 +3.4%（私营 3.0%）",
+  "indicator": "uklabour"
+ },
+ {
+  "date": "2026-12-15",
+  "time": "13:30",
+  "country": "US",
+  "type": "Economic data",
+  "event": "US PPI（11月）",
+  "importance": "High",
+  "prev": "+0.3% m/m（10月）",
+  "consensus": "−0.1% m/m；Core +0.2%（Trading Economics）",
+  "why": "企业端价格压力",
+  "status": "已公布：−0.1% m/m（符合预期）；Core +0.4%（预期 +0.2%）",
+  "indicator": "ppi"
+ },
+ {
+  "date": "2026-12-16",
+  "time": "",
+  "country": "US",
+  "type": "Economic data",
+  "event": "US Flash PMI（12月，S&P Global）",
+  "importance": "Medium",
+  "prev": "未入库",
+  "consensus": "未入库",
+  "why": "12月企业活动与价格分项",
+  "status": "已过日期：结果未核实",
+  "indicator": "pmi"
  },
  {
   "date": "2026-12-16",
@@ -247,17 +260,41 @@
   "status": "已公布：0.0% m/m（符合预期，前值+0.2%）；汽油拖累，其他品类强劲"
  },
  {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "time": "",
-  "country": "US",
+  "country": "JP",
+  "type": "Central bank",
+  "event": "BoJ 会议（至12月18日）",
+  "importance": "High",
+  "prev": "1.25%",
+  "consensus": "1.50%（媒体称70位经济学家全部预期加息）；12月18日公布",
+  "why": "日本利率、日元及 carry trade；Q4 Tankan 27（Q3 24）",
+  "status": "已公布：加至1.5%（7-2，Asada、Sato主张维持）；12月21日生效"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "",
+  "country": "UK",
   "type": "Economic data",
-  "event": "US Flash PMI（12月，S&P Global）",
+  "event": "Flash PMIs（UK / Eurozone，本周，日期待核实）",
   "importance": "Medium",
   "prev": "未入库",
   "consensus": "未入库",
-  "why": "12月企业活动与价格分项",
-  "status": "已过日期：结果未核实",
+  "why": "12月企业活动",
+  "status": "已过日期：BoE称英国12月flash综合PMI大幅下降（数值未核实）",
   "indicator": "pmi"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "",
+  "country": "US",
+  "type": "Policy",
+  "event": "Lutnick 参议院银行委员会作证（Nvidia 芯片流入中国）",
+  "importance": "High",
+  "prev": "—",
+  "consensus": "—",
+  "why": "AI 芯片出口管制风险",
+  "status": "已发生：称 Huang 未危害国家安全；Nvidia +11.9%"
  },
  {
   "date": "2026-12-17",
@@ -310,56 +347,6 @@
   "status": "已公布：收入$63.61bn，Non-GAAP EPS $39.93；FQ2指引$68.0bn±$1.5bn；12月18日股价−6.2%。Nike：收入−11%至$11.0bn、大中华区−29%（媒体），股价−6.65%；Accenture结果未核实"
  },
  {
-  "date": "2026-12-17",
-  "time": "",
-  "country": "JP",
-  "type": "Central bank",
-  "event": "BoJ 会议（至12月18日）",
-  "importance": "High",
-  "prev": "1.25%",
-  "consensus": "1.50%（媒体称70位经济学家全部预期加息）；12月18日公布",
-  "why": "日本利率、日元及 carry trade；Q4 Tankan 27（Q3 24）",
-  "status": "已公布：加至1.5%（7-2，Asada、Sato主张维持）；12月21日生效"
- },
- {
-  "date": "2026-12-17",
-  "time": "",
-  "country": "UK",
-  "type": "Economic data",
-  "event": "Flash PMIs（UK / Eurozone，本周，日期待核实）",
-  "importance": "Medium",
-  "prev": "未入库",
-  "consensus": "未入库",
-  "why": "12月企业活动",
-  "status": "已过日期：BoE称英国12月flash综合PMI大幅下降（数值未核实）",
-  "indicator": "pmi"
- },
- {
-  "date": "2026-12-17",
-  "time": "",
-  "country": "US",
-  "type": "Policy",
-  "event": "Lutnick 参议院银行委员会作证（Nvidia 芯片流入中国）",
-  "importance": "High",
-  "prev": "—",
-  "consensus": "—",
-  "why": "AI 芯片出口管制风险",
-  "status": "已发生：称 Huang 未危害国家安全；Nvidia +11.9%"
- },
- {
-  "date": "2026-12-18",
-  "time": "07:00",
-  "country": "UK",
-  "type": "Economic data",
-  "event": "UK Retail Sales（11月，volume）",
-  "importance": "High",
-  "prev": "未入库",
-  "consensus": "未入库",
-  "why": "验证 BRC +0.6% 名义增长背后的实际销量",
-  "status": "已公布：+0.3% m/m（Reuters调查预期−0.2%）",
-  "indicator": "ukretail"
- },
- {
   "date": "2026-12-18",
   "time": "",
   "country": "US",
@@ -396,6 +383,31 @@
   "status": "已公布：UMich 12月终值56.4（预期55.7，11月51.5）；1年通胀预期3.5%"
  },
  {
+  "date": "2026-12-18",
+  "time": "07:00",
+  "country": "UK",
+  "type": "Economic data",
+  "event": "UK Retail Sales（11月，volume）",
+  "importance": "High",
+  "prev": "未入库",
+  "consensus": "未入库",
+  "why": "验证 BRC +0.6% 名义增长背后的实际销量",
+  "status": "已公布：+0.3% m/m（Reuters调查预期−0.2%）",
+  "indicator": "ukretail"
+ },
+ {
+  "date": "2026-12-21",
+  "time": "",
+  "country": "US",
+  "type": "Operating data",
+  "event": "Nasdaq 100 调整生效（Anthropic、GM、Hilton、Kimberly-Clark、Medline 纳入）",
+  "importance": "Medium",
+  "prev": "—",
+  "consensus": "—",
+  "why": "被动资金调仓",
+  "status": "已生效（Anthropic 12月18日+12.78%）"
+ },
+ {
   "date": "2026-12-21",
   "time": "01:30",
   "country": "CN",
@@ -409,16 +421,16 @@
   "indicator": "lpr"
  },
  {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "time": "",
   "country": "US",
-  "type": "Operating data",
-  "event": "Nasdaq 100 调整生效（Anthropic、GM、Hilton、Kimberly-Clark、Medline 纳入）",
+  "type": "Earnings",
+  "event": "Paychex FQ2 业绩（盘前；电话会14:30）",
   "importance": "Medium",
   "prev": "—",
-  "consensus": "—",
-  "why": "被动资金调仓",
-  "status": "已生效（Anthropic 12月18日+12.78%）"
+  "consensus": "未入库",
+  "why": "美国中小企业就业与工资",
+  "status": "已过日期：结果未核实"
  },
  {
   "date": "2026-12-22",
@@ -443,19 +455,19 @@
   "prev": "未入库",
   "consensus": "未入库",
   "why": "消费与劳动力市场感受",
-  "status": "预计（The Closing Print）"
+  "status": "已过日期：结果未核实"
  },
  {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "time": "",
   "country": "US",
-  "type": "Earnings",
-  "event": "Paychex FQ2 业绩（盘前；电话会14:30）",
-  "importance": "Medium",
+  "type": "Policy",
+  "event": "Trump 签署对华芯片出口管制法案（日期待定）",
+  "importance": "High",
   "prev": "—",
-  "consensus": "未入库",
-  "why": "美国中小企业就业与工资",
-  "status": "Confirmed（Paychex 12月8日公告，经 FourWeekMBA）"
+  "consensus": "—",
+  "why": "两院已通过（众议院12月21日331-0）；位置验证、禁售 Blackwell、对华批准须通知国会",
+  "status": "预计（日期未定）"
  },
  {
   "date": "2026-12-23",
@@ -464,10 +476,10 @@
   "type": "Economic data",
   "event": "US Q3 GDP 第三次估计（含企业利润）、11月个人收入与支出（PCE）、耐用品订单",
   "importance": "High",
-  "prev": "GDP 第二次估计年化 4.3%",
-  "consensus": "未入库",
+  "prev": "GDP 第二次估计年化 4.3%；Core PCE 10月 +0.3% m/m、3.3% y/y",
+  "consensus": "Core PCE +0.2% m/m；Core y/y 3.3%（Reuters）/3.2%（FactSet）；整体约3.7% y/y；GDP 4.3%（investingLive）",
   "why": "Fed 首选通胀指标；1月 FOMC 前",
-  "status": "Confirmed（FourWeekMBA 引 BEA / Census 日历）",
+  "status": "Confirmed（结果待入库）",
   "indicator": "pce"
  },
  {
@@ -484,18 +496,6 @@
  },
  {
   "date": "2026-12-24",
-  "time": "13:30",
-  "country": "US",
-  "type": "Economic data",
-  "event": "US 首次申领失业金（日期待核实）；美股18:00（1pm ET）提前收市",
-  "importance": "Medium",
-  "prev": "18.1万",
-  "consensus": "未入库",
-  "why": "假期前流动性与劳动力市场",
-  "status": "预计（The Closing Print）"
- },
- {
-  "date": "2026-12-24",
   "time": "",
   "country": "Global",
   "type": "Operating data",
@@ -505,6 +505,18 @@
   "consensus": "—",
   "why": "年底流动性下降、波动放大",
   "status": "NYSE/Nasdaq 12月24日1pm ET 收市、25日休市已确认（FourWeekMBA）；英国安排未核实"
+ },
+ {
+  "date": "2026-12-24",
+  "time": "13:30",
+  "country": "US",
+  "type": "Economic data",
+  "event": "US 首次申领失业金（日期待核实）；美股18:00（1pm ET）提前收市",
+  "importance": "Medium",
+  "prev": "18.1万",
+  "consensus": "未入库",
+  "why": "假期前流动性与劳动力市场",
+  "status": "预计（The Closing Print）"
  },
  {
   "date": "2026-12-28",
@@ -545,6 +557,18 @@
  },
  {
   "date": "2027-01-05",
+  "time": "",
+  "country": "US",
+  "type": "Operating data",
+  "event": "Anthropic 首批解禁（最多3.03亿股）",
+  "importance": "Medium",
+  "prev": "—",
+  "consensus": "—",
+  "why": "AI 股供给与波动；股权抵押融资",
+  "status": "Confirmed（招股书，经 FourWeekMBA）"
+ },
+ {
+  "date": "2027-01-05",
   "time": "15:00",
   "country": "US",
   "type": "Economic data",
@@ -555,18 +579,6 @@
   "why": "劳动力需求",
   "status": "Confirmed",
   "indicator": "jolts"
- },
- {
-  "date": "2027-01-05",
-  "time": "",
-  "country": "US",
-  "type": "Operating data",
-  "event": "Anthropic 首批解禁（最多3.03亿股）",
-  "importance": "Medium",
-  "prev": "—",
-  "consensus": "—",
-  "why": "AI 股供给与波动；股权抵押融资",
-  "status": "Confirmed（招股书，经 FourWeekMBA）"
  },
  {
   "date": "2027-01-06",
@@ -630,6 +642,19 @@
   "why": "1月 FOMC 前关键通胀数据",
   "status": "Confirmed",
   "indicator": "cpi"
+ },
+ {
+  "date": "2027-01-20",
+  "time": "01:30",
+  "country": "CN",
+  "type": "Policy",
+  "event": "中国 LPR（1月，日期待确认）",
+  "importance": "Medium",
+  "prev": "1Y 3.0%；5Y+ 3.5%",
+  "consensus": "未入库",
+  "why": "连续19个月不变；内需政策信号",
+  "status": "预计",
+  "indicator": "lpr"
  },
  {
   "date": "2027-02-04",

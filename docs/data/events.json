@@ -1,5 +1,677 @@
 [
  {
+  "id": "e-2026-12-23-chip-bill-to-trump",
+  "date": "2026-12-21",
+  "published": "2026-12-23",
+  "importance": 5,
+  "category": "Policy",
+  "market": "Policy",
+  "geography": "US",
+  "regions": [
+   "US",
+   "CN"
+  ],
+  "sectors": [
+   "Semis & Memory",
+   "AI",
+   "TMT"
+  ],
+  "companies": [
+   "Nvidia",
+   "ASML"
+  ],
+  "themes": [
+   "global-trade",
+   "ai-regulation"
+  ],
+  "verification": "media",
+  "title": "芯片出口管制法案过两院送交 Trump：位置验证、禁售 Blackwell",
+  "summary": "AP：众议院12月21日331-0通过98页法案，参议院周末一致通过；ASML 警告可能限制其在华设备维护。",
+  "facts": "AP（12月21日）：众议院331-0通过；参议院周末一致通过；送交Trump签署。条款：出口芯片须带位置验证技术；提高处罚并延长追诉时效；与盟友协调半导体设备管制；对华批准须通知国会；Rep. Meeks称禁止向中国出售Blackwell。CNBC（12月22日）：ASML警告立法可能限制其在华维护设备（CNBC链接标注MATCH Act，是否同一法案未核实）。法案名称与门槛未核实。",
+  "interpretation": "位置验证把合规成本压到每颗芯片；国会通知限制以芯片换贸易让步；若覆盖设备维护，冲击扩展到ASML、Lam、AMAT、KLA的高毛利在华服务收入。",
+  "so_what": "Semis与设备客户重估对华服务收入；服务器OEM与分销商关注合规成本与库存认证对营运资金的影响。",
+  "watch": [
+   "Trump签署时间",
+   "法案正式文本与门槛",
+   "BIS实施细则",
+   "中方反制措施"
+  ],
+  "chain": [
+   "两院通过",
+   "待签署",
+   "位置验证与禁售",
+   "对华收入下修",
+   "中方反制风险"
+  ],
+  "sources": [
+   {
+    "name": "AP 经 KTAR：House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+    "url": "https://ktar.com/national-news/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings",
+    "date": "2026-12-21",
+    "type": "media"
+   },
+   {
+    "name": "CNBC：Chip stocks fall after House passes bill tightening AI export controls",
+    "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+    "date": "2026-12-22",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-23-us-stocks-snap-streak",
+  "date": "2026-12-22",
+  "published": "2026-12-23",
+  "importance": 4,
+  "category": "Markets",
+  "market": "Equities",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "Semis & Memory",
+   "AI",
+   "TMT"
+  ],
+  "companies": [
+   "Nvidia"
+  ],
+  "themes": [
+   "ai-regulation"
+  ],
+  "verification": "media",
+  "title": "美股结束四连涨，芯片股领跌",
+  "summary": "媒体标题称Nasdaq约−1.08%；本站10:57 ET快照S&P −0.6%、Nasdaq −1.3%、Dow基本持平。",
+  "facts": "12月21日收盘：S&P 7,349.16、Nasdaq 25,017.28、Dow 49,799.83（本站market.json）。12月22日10:57 ET：S&P 7,305.28（−0.60%）、Nasdaq 24,683.26（−1.34%）、Dow 49,782（−0.04%）、VIX 17.53。Journal Arta标题称Nasdaq −1.08%；Eurasia Business News标题提到Nvidia遭下调评级。S&P、Dow收盘未核实。",
+  "interpretation": "Nasdaq大跌、Dow持平说明是板块冲击而非全面去风险；VIX仅小升，市场对政策打击芯片的反应在钝化。",
+  "so_what": "对AI与芯片相关股权抵押融资：关注波动率与LTV；对整体信贷流动性影响有限。",
+  "watch": [
+   "周三芯片股是否继续下跌",
+   "Nvidia评级下调细节",
+   "PCE后的利率反应"
+  ],
+  "chain": [
+   "法案送交签署",
+   "芯片股领跌",
+   "Nasdaq跑输",
+   "四连涨中断"
+  ],
+  "sources": [
+   {
+    "name": "Journal Arta：Stock Market: Nasdaq falls 1.08% after chip export vote",
+    "url": "https://journalarta.com/en/2026/12/23/stock-market-today-nasdaq-and-sp-500-fall-after-congress-backs-chip-export-curbs/",
+    "date": "2026-12-23",
+    "type": "media"
+   },
+   {
+    "name": "Invezz：Nasdaq closes lower as US chip export controls hit Nvidia and AI stocks",
+    "url": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/",
+    "date": "2026-12-22",
+    "type": "media"
+   },
+   {
+    "name": "本站 market.json（Yahoo Finance delayed）",
+    "url": "https://katherinemt0225-art.github.io/finance-news/data/market.json",
+    "date": "2026-12-22",
+    "type": "data"
+   }
+  ],
+  "indicators": [
+   "vix"
+  ]
+ },
+ {
+  "id": "e-2026-12-23-oil-middle-east",
+  "date": "2026-12-22",
+  "published": "2026-12-23",
+  "importance": 4,
+  "category": "Commodities",
+  "market": "Commodities",
+  "geography": "INTL",
+  "regions": [
+   "INTL",
+   "US"
+  ],
+  "sectors": [
+   "Energy & Resources"
+  ],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "中东袭击升级，油价走高、金价回落",
+  "summary": "Reuters标题称油价涨3%；本站快照WTI $84.62（+3.3%）、Brent $91.38（+0.85%）；黄金近三周低点。",
+  "facts": "本站快照（12月22日15:47 London）：WTI $84.62（前收$81.94）、Brent $91.38（前收$90.61）、黄金$3,623.6、铜$5.478。Reuters（12月21日，经Khaleej Times）：伊朗相关力量袭击油轮，胡塞武装袭击沙特Jazan炼厂（40万桶/日）；Brent上周涨约6%。WTI与Brent涨幅差异或与合约换月有关（未核实）。",
+  "interpretation": "袭击对象从油轮扩大到陆上炼厂，供给风险升级；金价下跌说明市场把油价视为实际利率上行的理由。",
+  "so_what": "燃料敏感行业（航空、物流、零售配送）利润承压；能源客户对冲需求上升。",
+  "watch": [
+   "OPEC+回应",
+   "油轮保险与运价",
+   "欧洲天然气价格"
+  ],
+  "chain": [
+   "中东袭击升级",
+   "油价上涨",
+   "通胀预期上升",
+   "长端收益率高位",
+   "金价与成长股承压"
+  ],
+  "sources": [
+   {
+    "name": "Reuters（经 Google News）：Oil prices jump 3% on escalating Middle East attacks",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+    "date": "2026-12-22",
+    "type": "media"
+   },
+   {
+    "name": "Reuters 经 Khaleej Times：Oil prices up as Middle East attacks stoke supply uncertainty",
+    "url": "https://www.khaleejtimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty",
+    "date": "2026-12-21",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "brent",
+   "wti"
+  ]
+ },
+ {
+  "id": "e-2026-12-23-us-pce-gdp-preview",
+  "date": "2026-12-23",
+  "published": "2026-12-23",
+  "importance": 4,
+  "category": "Macro",
+  "market": "Rates",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "expectation",
+  "title": "今天13:30：11月PCE与Q3 GDP第三次估计",
+  "summary": "Core PCE预期+0.2% m/m（前值0.3%），y/y 3.3%（Reuters）/3.2%（FactSet）；GDP预期4.3%。",
+  "facts": "investingLive预览：Core PCE m/m预期+0.2%（10月+0.3%）；Core y/y 3.3%（Reuters调查）或3.2%（FactSet），前值3.3%；整体y/y约3.7%（前值3.8%），m/m约持平；Q3 GDP第三次估计预期4.3%不修订。结果待入库。",
+  "interpretation": "11月CPI −0.1%但核心PPI +0.4%，PCE可能吸收PPI中的医疗与金融服务分项，偏热风险偏上。",
+  "so_what": "Core PCE ≥0.3%会强化2027年两次加息定价，长期限固定利率融资成本上升。",
+  "watch": [
+   "Core PCE是否≥0.3%",
+   "个人储蓄率",
+   "实际个人支出"
+  ],
+  "chain": [
+   "PCE发布",
+   "Fed 2027路径",
+   "收益率",
+   "融资成本"
+  ],
+  "sources": [
+   {
+    "name": "investingLive：US PCE preview",
+    "url": "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/",
+    "date": "2026-12-22",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "pce",
+   "gdp_us"
+  ]
+ },
+ {
+  "id": "e-2026-12-23-apollo-oaktree-redemptions",
+  "date": "2026-12-21",
+  "published": "2026-12-23",
+  "importance": 4,
+  "category": "Credit",
+  "market": "Credit",
+  "geography": "US",
+  "regions": [
+   "US",
+   "INTL"
+  ],
+  "sectors": [
+   "FIG"
+  ],
+  "companies": [
+   "Apollo",
+   "Oaktree"
+  ],
+  "themes": [
+   "private-credit",
+   "credit-cycle"
+  ],
+  "verification": "media",
+  "title": "私募信贷Q4赎回：Apollo ADS申请13.3%设限，Oaktree全额满足",
+  "summary": "Apollo Debt Solutions回购5%约$7亿；多数申请来自此前未获满足者。",
+  "facts": "Reuters（经PrimeXBT，12月21日）：ADS Q4赎回申请约13.3%（Q3 14.7%），回购约$7亿=5%流通股；多数申请来自旧申请；组合约96%浮动利率；评级机构预计2027年违约上升。Private Equity Wire标题：Oaktree meets all private credit fund redemption requests（产品与比例未核实）。",
+  "interpretation": "BCRED约9%、Cliffwater约15%、Apollo 13.3%都在闸门之上，而Oaktree全额满足：差异来自投资者渠道与规模；排队滚动使申请比例高估新增恐慌。",
+  "so_what": "Fund Finance授信应按管理人与渠道结构区分定价。",
+  "watch": [
+   "Q1新增赎回申请趋势",
+   "非上市BDC净流入",
+   "评级机构对BDC杠杆的看法"
+  ],
+  "chain": [
+   "赎回申请高于5%",
+   "按闸门回购",
+   "申请排队滚动",
+   "依赖银行杠杆"
+  ],
+  "sources": [
+   {
+    "name": "PrimeXBT（转述 Reuters）：Apollo private credit fund sees redemption requests ease to 13.3%",
+    "url": "https://primexbt.com/news/apollo-private-credit-fund-sees-redemption-requests-ease-to-13-3-in-fourth-quart/",
+    "date": "2026-12-21",
+    "type": "media"
+   },
+   {
+    "name": "Private Equity Wire（标题）：Oaktree meets all private credit fund redemption requests",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNFpWZ1hRS3RqSWtWNjUwNTJWZ2k2M21uZDljZXdZR3BFZ2huTmJxZnYtSDRtYWRXOGxBSU81TXJQZ05kRDltLVd2djc0RHFaUVA5UXVuU2Jsb2RROXRDcVI0eWZqVVFQX25TT1JOMGJ3Z0tsVWM3MzBld0VRSmZuME1GbUxPZllHTGFHZ0pvc0cwenQtNE5V?oc=5",
+    "date": "2026-12-22",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "desks": [
+   "buyside"
+  ]
+ },
+ {
+  "id": "e-2026-12-23-td-datacentre-srt",
+  "date": "2026-12-22",
+  "published": "2026-12-23",
+  "importance": 3,
+  "category": "Banking",
+  "market": "Credit",
+  "geography": "US",
+  "regions": [
+   "US",
+   "INTL"
+  ],
+  "sectors": [
+   "Banks",
+   "Data Centres"
+  ],
+  "companies": [
+   "TD"
+  ],
+  "themes": [
+   "ai-infrastructure-financing",
+   "digital-infrastructure"
+  ],
+  "verification": "reported",
+  "title": "TD数据中心SRT的资本释放受监管阻挠",
+  "summary": "Bloomberg标题；监管机构与规模未核实。",
+  "facts": "Bloomberg（12月22日）标题：TD Faces Regulatory Block on Capital Relief for Data-Center SRT。细节未核实。",
+  "interpretation": "若监管不认可SRT的资本释放，银行持有AI基建贷款的资本成本上升，可能抬高定价或把贷款让给私募信贷。",
+  "so_what": "数据中心融资结构需考虑SRT不可用情景下的资本占用。",
+  "watch": [
+   "监管机构与理由",
+   "其他银行的类似交易"
+  ],
+  "chain": [
+   "SRT不被认可",
+   "RWA无法降低",
+   "资本成本上升",
+   "定价上调或份额流失"
+  ],
+  "sources": [
+   {
+    "name": "Bloomberg（标题）：TD Faces Regulatory Block on Capital Relief for Data-Center SRT",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcFNyODZyOWNMdTVJX2ZERDdieHFnRGJGakpCMjJqeVNRV090Q2RHcWM3TVYzbUFrckU4YVlwWE1WU2EyWDh2MW0taDFKZkVGd1dfb3hPSDZPNHlRNzBWLVNuUXk2OVlxMV83LVlmU2tBZ2R2ekdPRG5ZUzhjZ0M1dVpETTZzQnlQNVFPZHlJTUVjaG56djRvaUtTLUo4UFBsRjA5U2dQb0NrX1I1OGtVWUlsdTI?oc=5",
+    "date": "2026-12-22",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-23-bridge-occ-trust-bank",
+  "date": "2026-12-22",
+  "published": "2026-12-23",
+  "importance": 3,
+  "category": "Banking",
+  "market": "Banking",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "companies": [
+   "Stripe",
+   "Bridge"
+  ],
+  "themes": [
+   "ai-regulation"
+  ],
+  "verification": "official",
+  "title": "Stripe旗下Bridge获OCC最终批准设立National Trust Bank",
+  "summary": "Stripe官方新闻稿；发行稳定币仍需另行许可或豁免（Tech Times）。",
+  "facts": "Stripe Newsroom：Bridge National Trust Bank receives final OCC approval（此前2月获有条件批准）。Tech Times：已获准开业，但发行稳定币仍需许可或豁免。",
+  "interpretation": "非银支付公司以信托牌照内部化稳定币储备托管与结算，成为支付领域受监管竞争者，同时仍需银行作为储备与清算对手方。",
+  "so_what": "对交易银行：稳定币储备存款与清算服务是机会，零售与商户支付份额是威胁。",
+  "watch": [
+   "稳定币发行许可",
+   "GENIUS Act实施细则",
+   "更多科技公司申请信托牌照"
+  ],
+  "chain": [
+   "OCC批准",
+   "信托银行开业",
+   "储备托管内部化",
+   "支付竞争加剧"
+  ],
+  "sources": [
+   {
+    "name": "Stripe Newsroom：Bridge National Trust Bank receives final OCC approval",
+    "url": "https://stripe.com/newsroom/news/bridge-national-trust-bank-receives-final-occ-approval",
+    "date": "2026-12-22",
+    "type": "official"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-23-jpm-kinexys-japan",
+  "date": "2026-12-22",
+  "published": "2026-12-23",
+  "importance": 3,
+  "category": "Banking",
+  "market": "Banking",
+  "geography": "INTL",
+  "regions": [
+   "INTL",
+   "US"
+  ],
+  "sectors": [
+   "Banks"
+  ],
+  "companies": [
+   "JPMorgan"
+  ],
+  "themes": [],
+  "verification": "media",
+  "title": "JPMorgan向日本银行开放Kinexys区块链存款服务",
+  "summary": "多家媒体标题：支持24/7跨境转账；参与银行未核实。",
+  "facts": "Ledger Insights、Crowdfund Insider、Yahoo Finance（12月22日）标题：JPMorgan opens Kinexys blockchain deposit services to Japanese banks for 24/7 cross-border transfers。上期为“计划”，本期为“开放”。参与银行与上线时间未核实。",
+  "interpretation": "存款代币进入网络效应阶段：JPMorgan开放给其他银行，争夺代币化代理行位置。",
+  "so_what": "企业司库：跨时区资金池与24/7结算方案的竞争加剧。",
+  "watch": [
+   "参与银行名单",
+   "日本金融厅框架",
+   "英国FCA稳定币规则"
+  ],
+  "chain": [
+   "网络开放",
+   "更多银行接入",
+   "24/7跨境结算",
+   "代理行格局变化"
+  ],
+  "sources": [
+   {
+    "name": "Ledger Insights（标题）：JP Morgan opens blockchain deposit accounts to Japanese banks",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeWxIU3kwZzd1bkhJVWdxQTlpRnZlRXpuOUJlQlZXT1lKVEFnYldGRlN1TnpJYnM0Slh4LURnMTFsQ0tXMUxxUTZqQlcwYmo4R1JIQ2M1SEg3LU1ZRkpMcDZnTS1JU2hUU09EQkJCVXlVaGllZnV2M2JTOGl0MEhfWXphN1UteHd5N3NYVjFJVkpzUVhrVXNuQg?oc=5",
+    "date": "2026-12-22",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-23-uk-savings-borrowing",
+  "date": "2026-12-22",
+  "published": "2026-12-23",
+  "importance": 3,
+  "category": "Macro",
+  "market": "Macro",
+  "geography": "UK",
+  "regions": [
+   "UK"
+  ],
+  "sectors": [
+   "Consumer & Retail"
+  ],
+  "companies": [],
+  "themes": [
+   "consumer-spending",
+   "uk-fiscal"
+  ],
+  "verification": "media",
+  "title": "英国：消费靠降低储蓄支撑；11月政府借款下降",
+  "summary": "FT与WSJ标题；ONS原文未读取。",
+  "facts": "FT（12月22日）标题：Consumers cut savings to spend on cars and computers。WSJ标题：U.K. Government Cut Borrowing in November。Reuters：Sterling nudges higher as traders process latest UK data。OBR（11月20日）：4–10月累计借款£111.3bn，较上年少£7.3bn。储蓄率与11月借款金额未核实。",
+  "interpretation": "收入持平而消费增长只能靠储蓄率下降，耐用品消费可能前置；1月能源账单上升后Q1消费下行风险更大。",
+  "so_what": "汽车经销与电子零售客户的Q1预测需打折；ABL关注库存周转。",
+  "watch": [
+   "ONS储蓄率数值",
+   "1月能源价格上限生效",
+   "12月零售销售"
+  ],
+  "chain": [
+   "收入持平",
+   "储蓄率下降",
+   "耐用品前置消费",
+   "缓冲变薄",
+   "Q1消费回落风险"
+  ],
+  "sources": [
+   {
+    "name": "FT（标题）：Consumers cut savings to spend on cars and computers",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQzdpSnpXLWZjbElxVTdiQTlSN2Z1bXVOWGhkRlJMaWZlUVptNHEtWTdoQjUzYVljdTdJSDZGRlVQdWdEWmZ6RlU5ay0xODNFQzNNVEtsbmJLSkUwWDZueWQycW54bUNIb21PZl9DY0lORmlKRnFQZzd1a0lwRF9zRmpqaWM?oc=5",
+    "date": "2026-12-22",
+    "type": "media"
+   },
+   {
+    "name": "OBR：Initial estimates of year-to-date borrowing below last year",
+    "url": "https://obr.uk/hero/initial-estimates-of-year-to-date-borrowing-below-last-year/",
+    "date": "2026-11-20",
+    "type": "official"
+   }
+  ],
+  "indicators": [
+   "ukgdp"
+  ]
+ },
+ {
+  "id": "e-2026-12-23-hk-broker-cyber",
+  "date": "2026-12-22",
+  "published": "2026-12-23",
+  "importance": 3,
+  "category": "Regulation",
+  "market": "Banking",
+  "geography": "HK",
+  "regions": [
+   "HK"
+  ],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "companies": [],
+  "themes": [],
+  "verification": "reported",
+  "title": "香港要求券商在疑似黑客攻击后修补防御",
+  "summary": "Bloomberg标题；SCMP称金融业员工取消圣诞假期防范网络攻击。",
+  "facts": "Bloomberg（12月22日）标题：Hong Kong Orders Brokers to Patch Defenses After Suspected Hacks。SCMP：Hong Kong finance staff scrap Christmas holidays amid cyberattack fears。监管机构与受影响券商未核实。",
+  "interpretation": "假期是攻击高发期；中小券商修补成本与交易中断是直接营运风险。",
+  "so_what": "银行关注为券商提供结算与孖展融资的敞口及营运风险。",
+  "watch": [
+   "SFC通告",
+   "是否有交易中断或客户损失"
+  ],
+  "chain": [
+   "疑似黑客攻击",
+   "监管要求修补",
+   "营运成本上升",
+   "券商营运风险"
+  ],
+  "sources": [
+   {
+    "name": "Bloomberg（标题）：Hong Kong Orders Brokers to Patch Defenses After Suspected Hacks",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPemNWakFGZHlJQXllbjRqTmk3NnRTTzRIYW5YV2dPYlRYeHNJZmE3OUdfRWlILXFEdk1LWTlfWGJ3R2pOOFBzWWN3LUNqd0tBa3RpUElWOGRaMXRXcGxLT3NkVDNOVmJhVU00cFBSQk0yQlYxMG5yUVJZTjdRRG8tdkplb1RydVhxbzVBUGlhOWhIVnQwdG5NMm1laEF3S0toNXctMzVRTnJxLXh0VEZ0LXFqQ3MtQQ?oc=5",
+    "date": "2026-12-22",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-23-hsbc-hangseng-am",
+  "date": "2026-12-21",
+  "published": "2026-12-23",
+  "importance": 2,
+  "category": "Banking",
+  "market": "Banking",
+  "geography": "HK",
+  "regions": [
+   "HK"
+  ],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "companies": [
+   "HSBC",
+   "Hang Seng Bank"
+  ],
+  "themes": [],
+  "verification": "media",
+  "title": "HSBC将恒生投资管理并入其香港资管",
+  "summary": "Reuters：私有化恒生后的首个大型整合。",
+  "facts": "Reuters（经BNN Bloomberg，12月21日）：HSBC to absorb Hang Seng investment arm in first major post-buyout integration。",
+  "interpretation": "规模与成本整合，基金分销与产品线会重叠调整。",
+  "so_what": "对资管与分销伙伴：产品线调整带来的重新招标机会。",
+  "watch": [
+   "整合时间表",
+   "人员与产品调整"
+  ],
+  "chain": [
+   "私有化恒生",
+   "资管合并",
+   "产品线精简"
+  ],
+  "sources": [
+   {
+    "name": "BNN Bloomberg（Reuters）：HSBC to absorb Hang Seng investment arm",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/21/hsbc-to-absorb-hang-seng-investment-arm-in-first-major-post-buyout-integration/",
+    "date": "2026-12-21",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "desks": [
+   "buyside"
+  ]
+ },
+ {
+  "id": "e-2026-12-23-ai-capex-peak-survey",
+  "date": "2026-12-22",
+  "published": "2026-12-23",
+  "importance": 3,
+  "category": "AI",
+  "market": "Equities",
+  "geography": "INTL",
+  "regions": [
+   "INTL",
+   "US",
+   "UK"
+  ],
+  "sectors": [
+   "AI",
+   "Data Centres",
+   "Industrials & Manufacturing"
+  ],
+  "companies": [
+   "Barclays",
+   "Caterpillar",
+   "SAP"
+  ],
+  "themes": [
+   "ai-infrastructure-financing"
+  ],
+  "verification": "reported",
+  "title": "Barclays调查：投资者预期AI Capex 2028年见顶",
+  "summary": "Bloomberg标题；Caterpillar将录得2018年以来最差年度（AI bust fears）。",
+  "facts": "Bloomberg（12月22日）标题：Investors See AI Capex Peaking by 2028, Barclays Survey Shows；Caterpillar Heads for Weakest Year Since 2018 on AI Bust Fears。CNBC：SAP收购Pigment，消息人士称约$30亿。调查样本未核实。",
+  "interpretation": "Capex见顶时间轴让数据中心电力、设备与建设链按周期股重新定价。",
+  "so_what": "期限超过2028年的AI基建融资需要take-or-pay或长期租约保障。",
+  "watch": [
+   "Hyperscaler 1月底Capex指引",
+   "CES"
+  ],
+  "chain": [
+   "Capex见顶预期",
+   "周期性重估",
+   "合同期限审视"
+  ],
+  "sources": [
+   {
+    "name": "Bloomberg（标题）：Investors See AI Capex Peaking by 2028, Barclays Survey Shows",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPamZUcnpEdU9uaVZKTXBWMTFuYU52cXJpamJoZXoyZXBmSk96ZjExVzhaNEtmUjRRd251TkQ2MW84ZjNEUk5aMDVKRURQWE5HNjVtOEdKTVZTelM0R1BWODMzM0RXZEZYV0tSNllxUGJsSGhFNXZSUEs4RS1KbTZMNTJEMG9vV2xucWROTFpLeVRWRlU3ZktsMTdMdzd5TlViVmRGWW84c3JERXctdHJqZQ?oc=5",
+    "date": "2026-12-22",
+    "type": "media"
+   },
+   {
+    "name": "CNBC：SAP agrees to buy AI business planning startup Pigment",
+    "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+    "date": "2026-12-22",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-23-boj-trend-inflation",
+  "date": "2026-12-22",
+  "published": "2026-12-23",
+  "importance": 2,
+  "category": "Macro",
+  "market": "Rates",
+  "geography": "INTL",
+  "regions": [
+   "INTL"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "reported",
+  "title": "BoJ趋势通胀指标创三年新高",
+  "summary": "Bloomberg标题；指标与数值未核实。",
+  "facts": "Bloomberg（12月22日）标题：BOJ’s Indicator of Inflation Trend Hits Highest in Three Years。BoJ已于12月18日加息至1.50%；USD/JPY 161.59（本站快照）。",
+  "interpretation": "支持BoJ继续加息，但美日利差仍主导日元。",
+  "so_what": "日元套息交易平仓风险仍在。",
+  "watch": [
+   "12月28日意见摘要",
+   "东京CPI"
+  ],
+  "chain": [
+   "趋势通胀上行",
+   "BoJ加息预期",
+   "日元利差"
+  ],
+  "sources": [
+   {
+    "name": "Bloomberg（标题）：BOJ’s Indicator of Inflation Trend Hits Highest in Three Years",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWWx3WDJYdXQyVzgtSW52d1BjaFR4cDZ5WDlrWjdHQlo2enZjcGM3SkQtWGE1bnRMaTdyZ0RpejhHNl81TTE5VjgwdzU1OHFzOEY3OTE0S1ZxNFQ2NEp1NWJqNF83cnBOMlFNLTBUUGhXNFB2WDlEZHN4ZzlubE1Gd0FxWkJPTUR5Nk5EWVktRnMxTW01ZnBaUEt0a04yNHRpdlQ4NzhuWlQ3NUtmclNMWHhiMFBkdGVFbV96bDFR?oc=5",
+    "date": "2026-12-22",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
   "id": "e-2026-12-22-us-chip-export-bill",
   "date": "2026-12-21",
   "published": "2026-12-22",
@@ -40,7 +712,7 @@
   "verification": "media",
   "title": "美国国会通过对华芯片出口管制法案，待 Trump 签署",
   "summary": "Al Jazeera 称参议院在“Nvidia 丑闻”背景下通过；SCMP、Nikkei Asia 称两院通过、待总统签字。条文未核实。",
-  "facts": "Al Jazeera（12月21日）：US Senate passes chip export controls amid Nvidia scandal。SCMP：US Congress passes sweeping chip export controls targeting China, pending Trump’s signature。Nikkei Asia、Gulf News、TheJournal.ie 标题一致。法案名称、性能门槛、是否覆盖云算力、Nvidia 回应均未核实。",
+  "facts": "Al Jazeera（12月21日）：US Senate passes chip export controls amid Nvidia scandal。SCMP：US Congress passes sweeping chip export controls targeting China, pending Trump’s signature。Nikkei Asia、Gulf News、TheJournal.ie 标题一致。法案名称、性能门槛、是否覆盖云算力、Nvidia 回应均未核实。 更新（12月23日）：AP确认众议院12月21日331-0通过、参议院周末一致通过，送交Trump；条款含位置验证、禁售Blackwell、对华批准通知国会，详见 e-2026-12-23-chip-bill-to-trump。",
   "interpretation": "管制由行政规则升级为法律，总统在中美谈判中的灵活度下降，美国芯片公司对华收入的“放松期权”价值被压低；同时为1月10日休战到期前的谈判增加摩擦。",
   "so_what": "Semis 客户需区分对华收入敞口与对华供应链依赖；后者在中方反制情景下更难对冲。",
   "sources": [
@@ -59,6 +731,12 @@
    {
     "name": "Nikkei Asia：US Congress passes sweeping controls on chip exports to China",
     "url": "https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china",
+    "date": "2026-12-21",
+    "type": "media"
+   },
+   {
+    "name": "AP 经 KTAR：House passes bill to tighten AI export controls",
+    "url": "https://ktar.com/national-news/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings",
     "date": "2026-12-21",
     "type": "media"
    }

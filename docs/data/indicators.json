@@ -262,7 +262,7 @@
    "cpi"
   ],
   "latest": null,
-  "next": "2026-12-23 13:30（11月，FourWeekMBA 引 BEA 日历）"
+  "next": "2026-12-23 13:30（11月；预期 Core +0.2% m/m、Core y/y 3.3%（Reuters）/3.2%（FactSet）、整体约3.7% y/y，investingLive 预览）"
  },
  {
   "id": "ppi",
@@ -347,7 +347,7 @@
    "released": "未核实",
    "source": "FourWeekMBA 转述 BEA"
   },
-  "next": "2026-12-23 13:30（Q3 第三次估计）"
+  "next": "2026-12-23 13:30（Q3 第三次估计，预期 4.3%，investingLive）"
  },
  {
   "id": "fedfunds",
@@ -477,13 +477,13 @@
    "fedfunds"
   ],
   "latest": {
-   "period": "2026-12-18 收盘",
-   "actual": "4.81%",
+   "period": "2026-12-21 收盘",
+   "actual": "4.86%",
    "consensus": "—",
-   "previous": "4.81%（12月17日）",
-   "surprise": "日内持平；周内+7bps（周初4.74%）",
-   "released": "2026-12-18",
-   "source": "The Closing Print；The Company Chronicle"
+   "previous": "4.81%（12月18日）",
+   "surprise": "+5bps",
+   "released": "2026-12-21",
+   "source": "U.S. Treasury 官方每日收益率（本站 market.json）"
   },
   "next": null
  },
@@ -522,13 +522,13 @@
    "ust2y"
   ],
   "latest": {
-   "period": "2026-12-18 收盘",
-   "actual": "4.98%",
+   "period": "2026-12-21 收盘",
+   "actual": "5.02%",
    "consensus": "—",
-   "previous": "4.97%（12月17日，CP；CC 称4.99%）",
-   "surprise": "日内约+1bp；周内+10bps（周初4.88%）",
-   "released": "2026-12-18",
-   "source": "The Closing Print；The Company Chronicle"
+   "previous": "4.98%（12月18日）",
+   "surprise": "+4bps；CNBC称12月22日仍在5%上方",
+   "released": "2026-12-21",
+   "source": "U.S. Treasury 官方每日收益率（本站 market.json）；CNBC"
   },
   "next": null
  },
@@ -989,13 +989,13 @@
    "wti"
   ],
   "latest": {
-   "period": "2026-12-21 亚洲早盘",
-   "actual": "$90.52",
+   "period": "2026-12-22 15:47 London（盘中）",
+   "actual": "$91.38",
    "consensus": "—",
-   "previous": "$89.56（12月18日亚洲早盘）",
-   "surprise": "+0.6%（较周五收盘）",
-   "released": "2026-12-21",
-   "source": "AP"
+   "previous": "$90.61（12月21日）",
+   "surprise": "+0.85%；Reuters 标题称油价涨3%",
+   "released": "2026-12-22",
+   "source": "Yahoo Finance delayed（本站 market.json）；Reuters"
   },
   "next": null
  },
@@ -1031,13 +1031,13 @@
    "brent"
   ],
   "latest": {
-   "period": "2026-12-21 亚洲早盘",
-   "actual": "$81.20",
+   "period": "2026-12-22 15:47 London（盘中）",
+   "actual": "$84.62",
    "consensus": "—",
-   "previous": "$81.40（12月18日亚洲早盘）",
-   "surprise": "+0.6%（较周五收盘）；周内约+5%（CP）",
-   "released": "2026-12-21",
-   "source": "AP；The Closing Print"
+   "previous": "$81.94（12月21日）",
+   "surprise": "+3.3%（或含合约换月影响，未核实）",
+   "released": "2026-12-22",
+   "source": "Yahoo Finance delayed（本站 market.json）"
   },
   "next": null
  },
@@ -1076,13 +1076,13 @@
    "dxy"
   ],
   "latest": {
-   "period": "2026-12-17 BoE决议后",
-   "actual": "1.2732",
+   "period": "2026-12-22 15:57 London",
+   "actual": "1.2794",
    "consensus": "—",
-   "previous": "—",
-   "surprise": "−0.17%（当日）",
-   "released": "2026-12-17",
-   "source": "FXStreet"
+   "previous": "1.2783（12月21日）",
+   "surprise": "+0.1%；Reuters称英国数据后小幅走高",
+   "released": "2026-12-22",
+   "source": "Yahoo Finance delayed（本站 market.json）；Reuters"
   },
   "next": null
  },
@@ -1118,13 +1118,13 @@
    "gbpusd"
   ],
   "latest": {
-   "period": "2026-12-18 收盘附近",
-   "actual": "约106.1–106.4",
+   "period": "2026-12-22 15:47 London",
+   "actual": "106.08",
    "consensus": "—",
-   "previous": "未核实",
-   "surprise": "来源不一致（CC约106.1；CP 106.44）",
-   "released": "2026-12-18",
-   "source": "The Company Chronicle；The Closing Print"
+   "previous": "106.16（12月21日）",
+   "surprise": "−0.1%",
+   "released": "2026-12-22",
+   "source": "Yahoo Finance delayed（本站 market.json）"
   },
   "next": null
  },
@@ -1203,13 +1203,13 @@
   ],
   "related": [],
   "latest": {
-   "period": "2026-12-18 收盘",
-   "actual": "17.39",
+   "period": "2026-12-22 15:42 London（盘中）",
+   "actual": "17.53",
    "consensus": "—",
-   "previous": "20.29（12月17日）；25.40（12月15日）",
-   "surprise": "约−14%；周内约−25%",
-   "released": "2026-12-18",
-   "source": "The Closing Print；The Company Chronicle"
+   "previous": "17.00（12月21日）",
+   "surprise": "+3%；芯片股领跌",
+   "released": "2026-12-22",
+   "source": "Yahoo Finance delayed（本站 market.json）"
   },
   "next": null
  },

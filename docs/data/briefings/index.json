@@ -1,5 +1,70 @@
 [
  {
+  "date": "2026-12-23",
+  "title": "Market & AI Intelligence Report",
+  "subtitle": "2026年12月23日｜星期三｜09:00 UK Time · 覆盖 12月22日早—12月23日早",
+  "file": "briefings/2026-12-23.html",
+  "headline": "芯片法案过两院送交Trump、芯片股领跌终结四连涨 × 中东袭击推高油价、10Y守5% × Apollo赎回申请13.3%而Oaktree全额满足 × 今天13:30 US PCE/GDP",
+  "regime": {
+   "label": "板块性去风险：AI政策冲击 + 通胀溢价回升",
+   "basis": "Interpretation（基于报告事实，非模型打分；美股收盘多为标题级信息）",
+   "evidence": [
+    "众议院331-0通过芯片出口管制法案，送交Trump（AP）",
+    "Nasdaq约−1.08%而Dow盘中基本持平（标题 + 本站快照）",
+    "WTI +3.3%至$84.62，黄金跌至近三周低点",
+    "US 10Y 5.02%（12月21日官方），周二仍在5%上方"
+   ]
+  },
+  "missed": [
+   "芯片出口管制法案：参议院周末一致通过、众议院12月21日331-0，送交Trump；含位置验证、禁售Blackwell",
+   "美股周二结束四连涨，芯片股领跌（Nasdaq约−1.08%，标题级）",
+   "ASML警告美国立法可能限制其在华设备维护",
+   "中东袭击升级，Reuters称油价涨3%；WTI $84.62、Brent $91.38（盘中快照）",
+   "Apollo ADS Q4赎回申请13.3%，回购5%约$7亿；Oaktree满足全部赎回",
+   "Stripe旗下Bridge获OCC最终批准设立National Trust Bank",
+   "JPMorgan向日本银行开放Kinexys存款代币",
+   "TD数据中心SRT资本释放受监管阻挠（标题级）",
+   "今天13:30 Core PCE预期+0.2% m/m、Q3 GDP预期4.3%"
+  ],
+  "banking": [
+   {
+    "sector": "Semis & Memory / 设备",
+    "change": "芯片法案送交签署：位置验证、禁售Blackwell、或涉设备维护",
+    "opportunity": "供应链重构融资、合规系统投资、FX对冲",
+    "risk": "对华服务与备件收入下修；中方反制"
+   },
+   {
+    "sector": "Energy & Resources / 运输",
+    "change": "中东袭击升级，WTI +3.3%",
+    "opportunity": "商品对冲、贸易融资额度",
+    "risk": "燃料敏感行业利润压力"
+   },
+   {
+    "sector": "Private Credit / Fund Finance",
+    "change": "Apollo ADS申请13.3%、回购5%；Oaktree全额满足",
+    "opportunity": "按管理人区分的NAV融资、流动性便利",
+    "risk": "排队累积；借款人利息覆盖率下降"
+   },
+   {
+    "sector": "Data Centres / FIG",
+    "change": "TD数据中心SRT资本释放受阻；投资者预期AI Capex 2028年见顶",
+    "opportunity": "与私募信贷联合放贷、风险分担结构",
+    "risk": "资本成本上升；合同期限短于贷款期限"
+   },
+   {
+    "sector": "Consumer & Retail（ABL）",
+    "change": "英国Q3消费靠降低储蓄率支撑（FT标题）",
+    "opportunity": "季节性RCF、库存融资",
+    "risk": "Q1需求回落；耐用品库存周转放慢"
+   }
+  ],
+  "knowledge": {
+   "term": "SRT（Significant Risk Transfer）",
+   "zh": "显著风险转移",
+   "text": "银行通过信用联结票据或担保，把贷款组合的部分（通常是首损）信用风险卖给外部投资者，以降低风险加权资产、释放资本，前提是监管认可风险确实转移。TD在数据中心贷款SRT上的资本释放受阻，说明银行用SRT扩张AI基建贷款的路径并不畅通——资本成本上升，要么提高定价，要么把更多贷款让给私募信贷。"
+  }
+ },
+ {
   "date": "2026-12-22",
   "title": "Market & AI Intelligence Report",
   "subtitle": "2026年12月22日｜星期二｜09:00 UK Time · 覆盖 12月21日早—12月22日早",
