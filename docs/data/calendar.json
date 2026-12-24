@@ -467,7 +467,7 @@
   "prev": "—",
   "consensus": "—",
   "why": "两院已通过（众议院12月21日331-0）；位置验证、禁售 Blackwell、对华批准须通知国会",
-  "status": "预计（日期未定）"
+  "status": "未签署：Trump 称“We'll see”，警告可能引发大规模贸易战（WSJ 经 QUE）；10天期限（不含周日），或遭 pocket veto"
  },
  {
   "date": "2026-12-23",
@@ -479,7 +479,7 @@
   "prev": "GDP 第二次估计年化 4.3%；Core PCE 10月 +0.3% m/m、3.3% y/y",
   "consensus": "Core PCE +0.2% m/m；Core y/y 3.3%（Reuters）/3.2%（FactSet）；整体约3.7% y/y；GDP 4.3%（investingLive）",
   "why": "Fed 首选通胀指标；1月 FOMC 前",
-  "status": "Confirmed（结果待入库）",
+  "status": "已公布：GDP 4.3%（不修订，消费下修至3.9%）；Core PCE +0.2% m/m、3.4% y/y；整体3.8% y/y；耐用品 −1.6%（预期 −0.6%）",
   "indicator": "pce"
  },
  {
@@ -492,7 +492,7 @@
   "prev": "未入库",
   "consensus": "未入库",
   "why": "住房与利率敏感度",
-  "status": "Confirmed（FourWeekMBA）"
+  "status": "已公布：56.2万（−11.1% m/m，预期约65万），2022年9月以来最低"
  },
  {
   "date": "2026-12-24",
@@ -504,7 +504,7 @@
   "prev": "—",
   "consensus": "—",
   "why": "年底流动性下降、波动放大",
-  "status": "NYSE/Nasdaq 12月24日1pm ET 收市、25日休市已确认（FourWeekMBA）；英国安排未核实"
+  "status": "NYSE/Nasdaq 12月24日1pm ET 收市、25日休市已确认（FourWeekMBA）；英国安排未核实；香港12月24日半日市（AP）"
  },
  {
   "date": "2026-12-24",
@@ -516,7 +516,7 @@
   "prev": "18.1万",
   "consensus": "未入库",
   "why": "假期前流动性与劳动力市场",
-  "status": "预计（The Closing Print）"
+  "status": "已公布（提前至12月23日）：18.1万（预期18.0万）；续申165万"
  },
  {
   "date": "2026-12-28",
@@ -554,6 +554,18 @@
   "consensus": "—",
   "why": "Q1 CPI、家庭可支配收入、BoE路径",
   "status": "已公布（BoE 12月纪要引用 Ofgem）"
+ },
+ {
+  "date": "2027-01-03",
+  "time": "",
+  "country": "US",
+  "type": "Policy",
+  "event": "第119届国会任期结束；芯片出口管制法案（S.6088）签署期限可能终点",
+  "importance": "High",
+  "prev": "—",
+  "consensus": "—",
+  "why": "若 Trump 不签署且国会休会，法案可能以 pocket veto 失效",
+  "status": "预计（Tech Times；送达日期未核实）"
  },
  {
   "date": "2027-01-05",
@@ -623,12 +635,12 @@
   "time": "",
   "country": "US",
   "type": "Policy",
-  "event": "美中贸易休战到期",
-  "importance": "High",
+  "event": "原美中贸易休战到期日（已延长至2027年7月10日）",
+  "importance": "Medium",
   "prev": "—",
   "consensus": "中方12月18日确认推进进一步延期；长度未定，分析师预计约1个月",
   "why": "关税、出口链、贸易融资",
-  "status": "预计"
+  "status": "已变更：Bessent、Greer 12月23日宣布延长六个月，中国商务部12月24日确认（AP）；稀土管制暂停是否同步延期未核实"
  },
  {
   "date": "2027-01-13",
@@ -668,5 +680,17 @@
   "why": "SONIA 与英国企业借款成本",
   "status": "Confirmed（BoE）",
   "indicator": "bankrate"
+ },
+ {
+  "date": "2027-07-10",
+  "time": "",
+  "country": "US",
+  "type": "Policy",
+  "event": "美中贸易休战新到期日",
+  "importance": "High",
+  "prev": "原到期日 2027-01-10",
+  "consensus": "—",
+  "why": "关税、出口链、贸易融资",
+  "status": "已宣布（AP，12月23–24日）"
  }
 ]

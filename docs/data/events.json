@@ -1,5 +1,928 @@
 [
  {
+  "id": "e-2026-12-24-us-china-truce-july",
+  "date": "2026-12-23",
+  "published": "2026-12-24",
+  "importance": 5,
+  "category": "Policy",
+  "market": "Policy",
+  "geography": "US",
+  "regions": [
+   "US",
+   "CN"
+  ],
+  "sectors": [
+   "Industrials & Manufacturing",
+   "Semis & Memory"
+  ],
+  "companies": [],
+  "themes": [
+   "global-trade"
+  ],
+  "verification": "media",
+  "title": "美中贸易休战延长六个月至2027年7月10日",
+  "summary": "Bessent与Greer 12月23日声明延长原定1月10日到期的休战；中国商务部12月24日确认。",
+  "facts": "AP：Bessent与USTR Greer 12月23日发表声明，休战延长六个月至7月10日（原为1月10日）；中国商务部12月24日确认美方公告。AP称中方已表示若美方不收手将报复，分析师认为稀土限制是可能工具。覆盖范围（关税水平、稀土管制暂停是否同步延期）：未核实。",
+  "interpretation": "移除1月10日悬崖，与Trump对芯片法案的犹豫同时出现，说明白宫倾向把芯片管制作为谈判筹码。",
+  "so_what": "出口链客户的贸易融资与供应链融资可按六个月期限续作；提前备货形成的库存可用ABL释放现金。",
+  "watch": [
+   "商务部稀土管制暂停是否延期",
+   "芯片法案结局",
+   "7月10日新到期日前的谈判"
+  ],
+  "chain": [
+   "休战延期",
+   "关税确定性延长",
+   "订单与备货节奏",
+   "贸易融资需求"
+  ],
+  "sources": [
+   {
+    "name": "AP 经 Click2Houston：Shares advance on US-China trade truce extension and a rally by US stocks",
+    "url": "https://www.click2houston.com/business/2026/12/24/shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/",
+    "date": "2026-12-24",
+    "type": "media"
+   },
+   {
+    "name": "QUE.com（转述 WSJ、Reuters、CME）：Dow closes above 50,000 as Nvidia rebounds and U.S.-China truce extends",
+    "url": "https://que.com/dow-closes-above-50000-as-nvidia-rebounds-and-u-s-china-truce-extends-but-sticky-inflation-keeps-the-fed-hawkish/",
+    "date": "2026-12-23",
+    "type": "media"
+   },
+   {
+    "name": "SCMP（标题）：Beijing confirms further extension of US-China trade truce",
+    "url": "https://scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce",
+    "date": "2026-12-24",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-24-trump-chip-bill-doubt",
+  "date": "2026-12-23",
+  "published": "2026-12-24",
+  "importance": 5,
+  "category": "Policy",
+  "market": "Policy",
+  "geography": "US",
+  "regions": [
+   "US",
+   "CN"
+  ],
+  "sectors": [
+   "Semis & Memory",
+   "AI",
+   "TMT"
+  ],
+  "companies": [
+   "Nvidia"
+  ],
+  "themes": [
+   "global-trade",
+   "ai-regulation"
+  ],
+  "verification": "media",
+  "title": "Trump对芯片出口管制法案说“We'll see”，可能遭pocket veto",
+  "summary": "Trump警告法案可能引发大规模贸易战；10天期限与国会1月3日结束可能使法案失效。",
+  "facts": "Tech Times：参议院一致同意通过S.6088 Export Controls Modernization Act of 2026，众议院331-0。Trump称正在研究法案，被问是否签署时说“We'll see”；WSJ（经QUE）称其警告法案“likely cause a large-scale trade war, and worse”。总统有10天（不含周日）；若送达较晚，期限可能落在国会1月3日结束之后，形成pocket veto（Senate pro forma会议能否阻止有争议）。送达日期未核实。",
+  "interpretation": "芯片股的“法律锁死”风险下降，但不确定性延续到1月初；Nvidia当日+4.36%。",
+  "so_what": "Semis与设备客户对华收入预测需准备“法案生效/失效”双情景。",
+  "watch": [
+   "送达日期",
+   "1月2–3日期限",
+   "新国会是否重提"
+  ],
+  "chain": [
+   "两院通过",
+   "Trump犹豫",
+   "签署期限",
+   "pocket veto或签署",
+   "芯片股波动"
+  ],
+  "sources": [
+   {
+    "name": "Tech Times：Chip export bill passed 331-0 can die unsigned if Trump gets it after Tuesday",
+    "url": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm",
+    "date": "2026-12-22",
+    "type": "media"
+   },
+   {
+    "name": "QUE.com（转述 WSJ、Reuters、CME）：Dow closes above 50,000 as Nvidia rebounds and U.S.-China truce extends",
+    "url": "https://que.com/dow-closes-above-50000-as-nvidia-rebounds-and-u-s-china-truce-extends-but-sticky-inflation-keeps-the-fed-hawkish/",
+    "date": "2026-12-23",
+    "type": "media"
+   },
+   {
+    "name": "WSJ（标题）：Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUVOZTlBMGwzRHczaTkyTktxMHBaT09nR3pSMi1tUHI0STRRRXFpS3R0UHl6RzJROUtRSUptcDJrb05xSXpHTzFncDZycjFRWEx4NDhqcTJzR1pJWnIySFY0NWJqTk1Rd0htV2Y0a1psZUczVFQ3SERWUHJELVBLVWYxX1o4OUFucUhfREdTVEo2cFBEUG9oX1JQWTBVU1lpbGc?oc=5",
+    "date": "2026-12-23",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-24-us-stocks-rebound",
+  "date": "2026-12-23",
+  "published": "2026-12-24",
+  "importance": 4,
+  "category": "Markets",
+  "market": "Equities",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "Semis & Memory",
+   "AI",
+   "TMT"
+  ],
+  "companies": [
+   "Nvidia",
+   "Anthropic",
+   "Broadcom",
+   "AMD"
+  ],
+  "themes": [
+   "ai-regulation"
+  ],
+  "verification": "media",
+  "title": "美股周三反弹：Dow重回50,000，Nasdaq +1.14%",
+  "summary": "S&P 7,378.44（+0.82%）、Nasdaq 25,028.96（+1.14%）、Dow 50,106.46（+0.65%）；Nvidia +4.36%，Anthropic +10.9%。",
+  "facts": "Yahoo/QUE：Dow 50,106.46（+325.23，+0.65%），12月9日以来首次收在50,000上方；S&P 7,378.44（+0.82%，Newsquawk记7,377、+0.80%）；Nasdaq 25,028.96（+1.14%）；NDX 27,865（+1.22%）；R2K 2,689（+0.43%）。科技+1.35%、工业+1.31%。Nvidia $140.81（+4.36%）；Anthropic $152.91（+10.92%）；Broadcom +2.8%、AMD +2.5%（AP）。",
+  "interpretation": "芯片法案不确定、休战延期、油价下跌三者叠加；PCE偏热未阻止上涨，说明1月加息已被定价。",
+  "so_what": "假期周流动性薄，政策消息双向放大；AI股权抵押融资关注1月5日解禁窗口。",
+  "watch": [
+   "12月24日半日市",
+   "芯片法案期限",
+   "Anthropic 1月5日解禁"
+  ],
+  "chain": [
+   "政策风险下降",
+   "芯片股反弹",
+   "指数收复周二跌幅"
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance：Stock market today, Wednesday December 23",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+    "date": "2026-12-23",
+    "type": "media"
+   },
+   {
+    "name": "QUE.com（转述 WSJ、Reuters、CME）：Dow closes above 50,000 as Nvidia rebounds and U.S.-China truce extends",
+    "url": "https://que.com/dow-closes-above-50000-as-nvidia-rebounds-and-u-s-china-truce-extends-but-sticky-inflation-keeps-the-fed-hawkish/",
+    "date": "2026-12-23",
+    "type": "media"
+   },
+   {
+    "name": "Newsquawk US Market Wrap 经 ZeroHedge：Stocks gain on tech rebound despite hot-leaning PCE",
+    "url": "https://www.zerohedge.com/markets/stocks-gain-tech-rebound-despite-hot-leaning-pce-newsquawk-us-market-wrap",
+    "date": "2026-12-23",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "mover": true
+ },
+ {
+  "id": "e-2026-12-24-us-pce-nov",
+  "date": "2026-12-23",
+  "published": "2026-12-24",
+  "importance": 5,
+  "category": "Macro",
+  "market": "Rates",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle",
+   "consumer-spending"
+  ],
+  "verification": "media",
+  "title": "11月PCE：Core y/y升至3.4%，三年新高；环比符合预期",
+  "summary": "Core +0.2% m/m（预期0.2%），3.4% y/y（前值3.3%）；整体+0.1% m/m、3.8% y/y（预期3.7%）；支出+0.4%。",
+  "facts": "BEA（经Newsquawk/Yahoo）：Core PCE +0.2% m/m（预期0.2%，前值0.3%），y/y 3.4%（前值3.3%；Yahoo称预期3.3%，Newsquawk称符合预期，口径冲突）；整体+0.1% m/m（预期0.0%）、3.8% y/y（预期3.7%）；个人收入+0.3%（预期0.3%），个人支出+0.4%（预期0.3%）。CNBC标题：Core inflation accelerated to a three-year high。CME 1月加息概率约83%（Yahoo）/约85%（QUE）。",
+  "interpretation": "环比不热、同比走高，通胀粘性叙事延续到1月FOMC；与增长降温形成滞胀式组合。",
+  "so_what": "浮动利率借款人1月可能再承受25bp；ICR契约需重新压力测试。",
+  "watch": [
+   "12月30日FOMC纪要",
+   "1月13日CPI",
+   "实际个人支出"
+  ],
+  "chain": [
+   "Core PCE 3.4%",
+   "1月加息定价",
+   "SOFR上行",
+   "借款成本"
+  ],
+  "sources": [
+   {
+    "name": "Newsquawk US Market Wrap 经 ZeroHedge：Stocks gain on tech rebound despite hot-leaning PCE",
+    "url": "https://www.zerohedge.com/markets/stocks-gain-tech-rebound-despite-hot-leaning-pce-newsquawk-us-market-wrap",
+    "date": "2026-12-23",
+    "type": "media"
+   },
+   {
+    "name": "Yahoo Finance：Stock market today, Wednesday December 23",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+    "date": "2026-12-23",
+    "type": "media"
+   },
+   {
+    "name": "CNBC Top News（标题）：Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+    "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+    "date": "2026-12-23",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "pce"
+  ]
+ },
+ {
+  "id": "e-2026-12-24-us-gdp-durables-housing",
+  "date": "2026-12-23",
+  "published": "2026-12-24",
+  "importance": 4,
+  "category": "Macro",
+  "market": "Rates",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "Real Estate & Infra",
+   "Industrials & Manufacturing"
+  ],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle",
+   "consumer-spending"
+  ],
+  "verification": "media",
+  "title": "Q3 GDP 4.3%不变但消费下修；耐用品−1.6%、新屋销售−11.1%",
+  "summary": "消费下修至3.9%；耐用品核心−0.2%（预期+0.5%）；新屋销售56.2万为2022年9月以来最低；GDPNow Q4 0.8%。",
+  "facts": "Newsquawk/Yahoo/QUE：Q3 GDP第三次估计年化4.3%（不修订），个人消费3.9%（原4.2%，预期4.3%）；耐用品−1.6%（预期−0.6%），剔除运输−0.2%（预期+0.5%）；新屋销售56.2万（−11.1%，预期约65万；10月修订63.2万），库存10.1个月，中位价$411,800（+2.3% y/y）；首申18.1万（预期18万），续申165万；GDPNow Q4 0.8%。",
+  "interpretation": "前瞻增长指标快速降温：设备投资放缓、10Y 5%压制住房需求。",
+  "so_what": "建筑商与建材客户去化变慢、提款延迟；住宅项目贷款关注库存月数。",
+  "watch": [
+   "1月8日NFP",
+   "开工与成屋销售",
+   "GDPNow"
+  ],
+  "chain": [
+   "10Y 5%",
+   "按揭利率高",
+   "新屋销售下滑",
+   "住宅投资拖累"
+  ],
+  "sources": [
+   {
+    "name": "Newsquawk US Market Wrap 经 ZeroHedge：Stocks gain on tech rebound despite hot-leaning PCE",
+    "url": "https://www.zerohedge.com/markets/stocks-gain-tech-rebound-despite-hot-leaning-pce-newsquawk-us-market-wrap",
+    "date": "2026-12-23",
+    "type": "media"
+   },
+   {
+    "name": "Yahoo Finance：Stock market today, Wednesday December 23",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+    "date": "2026-12-23",
+    "type": "media"
+   },
+   {
+    "name": "QUE.com（转述 WSJ、Reuters、CME）：Dow closes above 50,000 as Nvidia rebounds and U.S.-China truce extends",
+    "url": "https://que.com/dow-closes-above-50000-as-nvidia-rebounds-and-u-s-china-truce-extends-but-sticky-inflation-keeps-the-fed-hawkish/",
+    "date": "2026-12-23",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "gdp_us"
+  ]
+ },
+ {
+  "id": "e-2026-12-24-oil-falls-iran",
+  "date": "2026-12-23",
+  "published": "2026-12-24",
+  "importance": 4,
+  "category": "Commodities",
+  "market": "Commodities",
+  "geography": "INTL",
+  "regions": [
+   "INTL",
+   "US"
+  ],
+  "sectors": [
+   "Energy & Resources"
+  ],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "Trump排除即时对伊军事行动，WTI −3.6%至$81.29",
+  "summary": "WTI结算$81.29；Brent结算口径冲突（$88.45/$90.65）；周四亚洲Brent $87.81。",
+  "facts": "Newsquawk：WTI结算$81.29（−$3.05），Brent $88.45（−$2.89）；QUE：WTI −3.6%至$81.29，Brent −3.5%至$90.65（冲突）。原因：Trump称与以色列总理Eisenkot对伊朗“no immediate plan”新军事行动；原油库存增加。AP：周四亚洲Brent −0.7%至$87.81，仍远高于2月底约$72。Bloomberg标题：Oil Holds Surge as Pick-Up in Vessel Attacks Endangers Supplies。",
+  "interpretation": "地缘溢价部分回吐，但航运袭击未停，下行空间有限。",
+  "so_what": "燃料敏感客户的对冲窗口；能源客户收入波动加大。",
+  "watch": [
+   "油轮袭击",
+   "OPEC+",
+   "欧洲天然气"
+  ],
+  "chain": [
+   "Trump表态",
+   "油价回落",
+   "通胀预期下降",
+   "股市反弹"
+  ],
+  "sources": [
+   {
+    "name": "Newsquawk US Market Wrap 经 ZeroHedge：Stocks gain on tech rebound despite hot-leaning PCE",
+    "url": "https://www.zerohedge.com/markets/stocks-gain-tech-rebound-despite-hot-leaning-pce-newsquawk-us-market-wrap",
+    "date": "2026-12-23",
+    "type": "media"
+   },
+   {
+    "name": "AP 经 Click2Houston：Shares advance on US-China trade truce extension and a rally by US stocks",
+    "url": "https://www.click2houston.com/business/2026/12/24/shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/",
+    "date": "2026-12-24",
+    "type": "media"
+   },
+   {
+    "name": "Reuters（标题）：Oil prices fall after Trump rules out immediate military action against Iran",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+    "date": "2026-12-23",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "wti",
+   "brent"
+  ]
+ },
+ {
+  "id": "e-2026-12-24-hkma-cnh-tender",
+  "date": "2026-12-23",
+  "published": "2026-12-24",
+  "importance": 3,
+  "category": "Policy",
+  "market": "FX",
+  "geography": "HK",
+  "regions": [
+   "HK",
+   "CN"
+  ],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "companies": [],
+  "themes": [
+   "global-trade"
+  ],
+  "verification": "official",
+  "title": "HKMA首次离岸人民币7天流动性招标，RMB100亿全额认购",
+  "summary": "每周一次、12月23日起，以CMU三方回购提供；Bloomberg称银行全额认购。",
+  "facts": "HKMA：Offshore RMB 7-day Liquidity Tender Facility总额RMB100亿，12月23日起每周竞争性招标一次，经CMU Triparty Repo提供7天资金，资金来自与人民银行的常设安排。Bloomberg标题：Hong Kong Banks Take All 10 Billion Yuan in HKMA’s Debut Tender。中标利率未核实。",
+  "interpretation": "全额认购反映年末离岸人民币短端偏紧；常规化工具有助压低CNH HIBOR年末尖峰。",
+  "so_what": "CNH贸易融资与跨境资金池的融资端更稳定；每周招标结果可作为离岸人民币松紧高频指标。",
+  "watch": [
+   "每周招标认购与利率",
+   "CNH HIBOR",
+   "点心债发行"
+  ],
+  "chain": [
+   "离岸人民币需求上升",
+   "HKMA常规招标",
+   "资金成本稳定",
+   "人民币贸易融资"
+  ],
+  "sources": [
+   {
+    "name": "HKMA：Offshore RMB 7-day Liquidity Tender Facility",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261207-3/",
+    "date": "2026-12-07",
+    "type": "official"
+   },
+   {
+    "name": "Bloomberg.com（标题）：Hong Kong Banks Take All 10 Billion Yuan in HKMA’s Debut Tender",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0VhWGM0MkJmSHpEZkVGQ3RvSHA1NlVmMFFydERXTXdIWEZ0WjJidGhnNURoaURWYURTSDVRcTkyaE5IUnV6bkhhYjF4aWVsRXVsbEk1RWRReHRGU0UxR2hvaHNGcVZRT1JKZjJ5a2hEX0EyTExyblEtODJzU3hBOG8yYk5oS01wcGh6TG12alAzV2huY1pySHNEanRFelVZdEVaY0l5Z3IxV1hyWGJsaktuS0M?oc=5",
+    "date": "2026-12-23",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-24-hk-gba-data-link",
+  "date": "2026-12-23",
+  "published": "2026-12-24",
+  "importance": 2,
+  "category": "Policy",
+  "market": "Banking",
+  "geography": "HK",
+  "regions": [
+   "HK",
+   "CN"
+  ],
+  "sectors": [
+   "Banks"
+  ],
+  "companies": [],
+  "themes": [],
+  "verification": "official",
+  "title": "深港与粤澳跨境数据验证平台联通",
+  "summary": "HKMA欢迎平台正式联通；报道称信贷数据覆盖大湾区全部11个城市。",
+  "facts": "HKMA（12月23日）欢迎深港与粤澳跨境数据验证平台正式联通；BigGo Finance标题称覆盖大湾区11个城市的信贷获取。Bloomberg标题：香港与五个亚洲监管机构合作共享网络情报。",
+  "interpretation": "跨境数据核验是大湾区中小企业跨境信贷规模化的前提。",
+  "so_what": "银行跨境授信流程的数据核验成本下降。",
+  "watch": [
+   "首批使用银行与产品"
+  ],
+  "chain": [
+   "数据平台联通",
+   "借款人数据可核验",
+   "跨境授信扩张"
+  ],
+  "sources": [
+   {
+    "name": "HK Government press releases（标题）：HKMA welcomes official linkage between Shenzhen-Hong Kong and Guangdong-Macao Cross-boundary Data Validation Platforms",
+    "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122200441.htm",
+    "date": "2026-12-23",
+    "type": "media"
+   },
+   {
+    "name": "Bloomberg.com（标题）：Hong Kong, Five Asia Regulators Team Up to Share Cyber Intel",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdlRpaWtfWmhSRFRnV04ybWdfaVNMQjdPcmR0eVpUSE5UdmwtVXFscmViZ1dmRXB1NWJLNjBuNzhSSG9VTHNrVFo5ckMyZHBqTjk5ckpkWS1lM0V6TnpCckN0UlhxVUhhS1dMX05QU0FMSzd1ZGlLd1I3S25sVFNEaU9aWGJsM2JHUWpLMnJyRF9rWElqdUQ3NDFlM3N0clJiUVltTGZyYmFva24zSVRv?oc=5",
+    "date": "2026-12-23",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-24-china-fines-japan-minerals",
+  "date": "2026-12-23",
+  "published": "2026-12-24",
+  "importance": 3,
+  "category": "Policy",
+  "market": "Policy",
+  "geography": "CN",
+  "regions": [
+   "CN",
+   "INTL"
+  ],
+  "sectors": [
+   "Energy & Resources",
+   "Industrials & Manufacturing"
+  ],
+  "companies": [],
+  "themes": [
+   "global-trade"
+  ],
+  "verification": "media",
+  "title": "中国对违规出口关键矿产的日本企业开出创纪录罚单",
+  "summary": "Bloomberg与SCMP标题；企业与金额未核实。",
+  "facts": "Bloomberg（12月23日）标题：China Imposes Record Fines on Japan Firms Over Mineral Exports；SCMP标题：China imposes hefty fines on Japanese firms for illegal critical mineral exports。企业名称与金额未核实。",
+  "interpretation": "对美休战延期的同时对日执法，关键矿产风险转移方向而非消失（推断）。",
+  "so_what": "依赖稀土磁材、镓、锗的客户仍需替代来源与库存缓冲。",
+  "watch": [
+   "日本企业回应",
+   "稀土管制暂停是否延期"
+  ],
+  "chain": [
+   "矿产执法",
+   "供应不确定",
+   "采购成本上升"
+  ],
+  "sources": [
+   {
+    "name": "Bloomberg.com（标题）：China Imposes Record Fines on Japan Firms Over Mineral Exports",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT1E5al9fcHBnZVR6NV9LUGtGSGl3T0pMSVBXQUJ4aXlwQVhTcHdvbnBhbkJPejNEeVYtcDNhdWVaN0hHZ2tsc0RHZF93VW0xSG5rUDBWX2tybUF6SmlMcE1nUG5YWnhkOUxQZE1RZVl6UzRfWFV1RjY1cjdDMnVGdXRYR0lBdHJWMXE3bVNDcmVXVFNxdVhZV1hmRWxqYnNzeWowSF9ZempFQWRmMTg5WG85RQ?oc=5",
+    "date": "2026-12-23",
+    "type": "media"
+   },
+   {
+    "name": "South China Morning Post（标题）：China imposes hefty fines on Japanese firms for illegal critical mineral exports",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVUlEMjFkbFlWMjEwSFljWWVZclJBaXRRbzEyd2luSGc1bGdhZmI3WUNpZGc5NWtVSng0TmstU0VIT1dhTlpfZk8tSnU2QjZNc3NFZzlRdV9nMkNpNUhCa0NBMXlFdEYzNVh2Rkd0M0d1SWVpQklaZVNJeWxGU01fbmExQW1yLUJxSXpZZ0lKWGFxbnZRZHE5WjVPZmxfX1oyekNpWURXa2VWSmo0Wnhfb3k1M1pSak5JcElqV25jS3QxaFVRSEFabW5HZ25Nd9IBzgFBVV95cUxPdjFiTmpJc0ZpOXRPRmFGQXdaWXIxOFQyUDc3T3k4YV9lSVVVNVVZUUZCNGlDNk5KX0ctUktKZmEtQTJndFAtRlY2MkdBZDR3a0R4YVhGTUZwQnN2bWJ2ajB5bmszMVhxZUNnYnlEY2hHY21lSERudEtsMEs4SVFiNGRiZHRqamJxZ2dyRC1BMjcxUi1Fc1AzR1U1VThQZXNSdDZmY1VDelFTcTBnbjc5VmRIbE1TdHRBNUFXdjZ5TkowSS1ma3hFajlCNEJ1Zw?oc=5",
+    "date": "2026-12-23",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-24-grid-halt-datacentre",
+  "date": "2026-12-22",
+  "published": "2026-12-24",
+  "importance": 4,
+  "category": "AI",
+  "market": "Equities",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "Data Centres",
+   "Power & Utilities",
+   "AI"
+  ],
+  "companies": [],
+  "themes": [
+   "ai-infrastructure-financing",
+   "digital-infrastructure"
+  ],
+  "verification": "reported",
+  "title": "北美最大电网监管机构呼吁暂停数据中心并网",
+  "summary": "Bloomberg标题；WSJ称数据中心开发商转向加拿大。",
+  "facts": "Bloomberg（12月22日）标题：Biggest US Grid Watchdog Calls for Halt to Data Center Hookups；WSJ标题：Data-Center Developers Scorned in the U.S. See a Welcome Mat in Canada。监管机构名称与建议细节未核实。BigGo标题：Goldman称AI热潮给美国核心通胀增加约0.5pp。",
+  "interpretation": "AI基建约束从芯片转向电力；项目风险从完工转向并网时间。",
+  "so_what": "数据中心贷款的完工与起租条件需覆盖并网延迟；自备发电与储能融资需求上升。",
+  "watch": [
+   "监管建议细节",
+   "电力公司并网排队",
+   "加拿大项目"
+  ],
+  "chain": [
+   "电网压力",
+   "暂停并网",
+   "起租推迟",
+   "DSCR承压"
+  ],
+  "sources": [
+   {
+    "name": "Bloomberg.com（标题）：Biggest US Grid Watchdog Calls for Halt to Data Center Hookups",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0lQb1p3eXNCbURxTS1SQUlfWTNPXzdqaUNTdWQyTlVYc1EzODN0MklqYll6QkpIbnZ1T2FxOWkxM0tqVUJSVklxNTdKMmVXUHc0YURnWjNnX3IzZjR6Ujdxd3lDODlwNGxpRUl5ZUVkVTJXVDJYOHRiSkFadVVnWjZDT29rZzJEV1h0TkpYcUZ3alFlT1N1dVQ0bndCWjVuS1pBYjRIU19ZMUU0Z3d1b2Zkbw?oc=5",
+    "date": "2026-12-22",
+    "type": "media"
+   },
+   {
+    "name": "WSJ（标题）：Data-Center Developers Scorned in the U.S. See a Welcome Mat in Canada",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTDJkclpYdXd1Ni1OQ1ROeHU1MDZYQk1SRGQtRjNELXUwOElva0lYUkRKVmNFcktxcEZHM1FfX0d2SkVUNWRkQm1MS1VIUEZNTTV5Z1VkNTNpbEVFNWRPYWhJQld0Z2s2UWp4cTlIUzNMUkZKaEdRZ2g3R1VvOHVVckQ1NlUtTFpWLUdTYnBqbHJxRE50M2l5aUtic3lwQnFYUWVjZEpuWWpKQQ?oc=5",
+    "date": "2026-12-22",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-24-nvidia-investment-spree",
+  "date": "2026-12-23",
+  "published": "2026-12-24",
+  "importance": 3,
+  "category": "AI",
+  "market": "Equities",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "AI",
+   "Semis & Memory"
+  ],
+  "companies": [
+   "Nvidia",
+   "SpaceX"
+  ],
+  "themes": [
+   "ai-infrastructure-financing"
+  ],
+  "verification": "reported",
+  "title": "Nvidia 2026年约$700亿投资潮；报道称SpaceX 2027年采购约$2,500亿芯片",
+  "summary": "CNBC称投资加深AI公司对Nvidia依赖；SpaceX采购为单一转述。",
+  "facts": "CNBC（12月23日）：Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker。QUE引NYT（经CNBC）：SpaceX 2027年将采购约$2,500亿Nvidia芯片（未核实）。Morgan Stanley给SpaceX $300目标价（BigGo、TheStreet标题）。",
+  "interpretation": "投资客户再由客户购买芯片形成循环融资，需求质量需打折看。",
+  "so_what": "AI客户信用分析需识别来自供应商投资的收入与资本。",
+  "watch": [
+   "Nvidia下季度指引",
+   "SpaceX披露"
+  ],
+  "chain": [
+   "Nvidia投资客户",
+   "客户采购芯片",
+   "收入循环"
+  ],
+  "sources": [
+   {
+    "name": "CNBC Top News（标题）：Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+    "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+    "date": "2026-12-23",
+    "type": "media"
+   },
+   {
+    "name": "QUE.com（转述 WSJ、Reuters、CME）：Dow closes above 50,000 as Nvidia rebounds and U.S.-China truce extends",
+    "url": "https://que.com/dow-closes-above-50000-as-nvidia-rebounds-and-u-s-china-truce-extends-but-sticky-inflation-keeps-the-fed-hawkish/",
+    "date": "2026-12-23",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-24-apollo-chelsea-lender",
+  "date": "2026-12-23",
+  "published": "2026-12-24",
+  "importance": 3,
+  "category": "Credit",
+  "market": "Credit",
+  "geography": "UK",
+  "regions": [
+   "UK",
+   "INTL"
+  ],
+  "sectors": [
+   "FIG",
+   "Consumer & Retail"
+  ],
+  "companies": [
+   "Apollo",
+   "Chelsea FC"
+  ],
+  "themes": [
+   "private-credit"
+  ],
+  "verification": "reported",
+  "title": "Apollo接近成为Chelsea FC主要贷款人",
+  "summary": "Bloomberg标题；规模与条款未核实。",
+  "facts": "Bloomberg（12月23日）标题：Apollo Nears Deal to Become Chelsea FC’s Main Lender。规模与条款未核实。此前Apollo放弃对City Football Group的$20亿贷款（Finimize/The ESK，11月）。",
+  "interpretation": "私募信贷选择性进入足球俱乐部融资这一传统银行地盘。",
+  "so_what": "银行在体育资产融资中面临私募信贷的期限与灵活性竞争。",
+  "watch": [
+   "交易规模与期限",
+   "Premier League财务规则"
+  ],
+  "chain": [
+   "俱乐部融资需求",
+   "私募信贷进入",
+   "银行份额受挤压"
+  ],
+  "sources": [
+   {
+    "name": "Bloomberg.com（标题）：Apollo Nears Deal to Become Chelsea FC’s Main Lender",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbnU4VUNkRWRIX1o4VTI2cDdEOTh4WTVDUURmZVhRNjJ2MWNHbVp1SnVHZGlBRDFPeHVBV3BMd2lVNWxBWGtfQ0ZSSGE1WGNnVi1hSUYwd1IzQkxfZERzVGgyTm1ISDE4YWNQRlMwby1IWW9nTmJhbWZpTEhnR2otbGR3ZEI0WVBoMHJIbVdyZUlCUEJjYWlZZ0RhR2xFQ2h3QUxCd1FB?oc=5",
+    "date": "2026-12-23",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "deal": {
+   "type": "Private credit loan",
+   "target": "Chelsea FC",
+   "parties": [
+    "Apollo",
+    "Chelsea FC"
+   ],
+   "size": "未披露",
+   "status": "Rumoured",
+   "financing": "Private credit"
+  },
+  "desks": [
+   "buyside"
+  ]
+ },
+ {
+  "id": "e-2026-12-24-software-amend-extend",
+  "date": "2026-12-22",
+  "published": "2026-12-24",
+  "importance": 3,
+  "category": "Credit",
+  "market": "Credit",
+  "geography": "INTL",
+  "regions": [
+   "US",
+   "INTL"
+  ],
+  "sectors": [
+   "TMT",
+   "FIG"
+  ],
+  "companies": [],
+  "themes": [
+   "credit-cycle",
+   "private-credit"
+  ],
+  "verification": "reported",
+  "title": "更多软件公司接受更高融资成本以延期债务；ADIA设$75亿认购额度",
+  "summary": "Bloomberg标题；SWF Institute称ADIA子公司设$75亿私募市场认购额度。",
+  "facts": "Bloomberg（12月22日）标题：More Software Firms Agree to Higher Funding Costs to Extend Debt。Sovereign Wealth Fund Institute标题：ADIA via Subsidiary Forms $7.5 Billion Corp Subscription Line for Private Markets。TradingView周报标题：一只BlackRock基金赎回约9.4%。",
+  "interpretation": "Amend & extend推迟违约而非消除；Fund Finance需求依然强。",
+  "so_what": "软件借款人再融资需评估ARR质量与AI替代风险；认购额度为低风险关系型资产。",
+  "watch": [
+   "软件贷款利差",
+   "BDC非应计率"
+  ],
+  "chain": [
+   "利率高位",
+   "延期加价",
+   "利息负担上升",
+   "违约推迟"
+  ],
+  "sources": [
+   {
+    "name": "Bloomberg.com（标题）：More Software Firms Agree to Higher Funding Costs to Extend Debt",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzdzelc4X3hoREZUZDUzQ3ZGOWlmNEp5dklobGZBSDVkYzdWY2c3X2VrellJUFVMdjBkZW1zSzZBQW4tQUNBek1xUTlPWDBpYUs1TVZUbzhfQV92ZEtxdkpSb08xX29QZHltc2FidzV3ZjNCd0dxQkxOaUVUT1ZOZU1ES3ZfWG9sUUR0OUgzYUUzR2Z6Y0kwYmE3cF9CMkRLNnRfX01yd2hKMXgxTnBHMDVya1JXdw?oc=5",
+    "date": "2026-12-22",
+    "type": "media"
+   },
+   {
+    "name": "Sovereign Wealth Fund Institute | SWFI（标题）：Abu Dhabi Investment Authority via Subsidiary Forms $7.5 Billion Corp Subscription Line for Private Markets",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNGV6djNYSGJSZkFKbGMxWUJWbHRYbW1uamhTQ2x3ckxTZmhFY1Z2UkJxYVhNaWxMUGt6aDJqNGlxOHFWU3RHV0lxck9fSjJFMUY0cmFYa0txODJIc3FaaldFVF82MzY4aU14WnQ3SFB3NU1kMnlCZVRIaFFTSzV2SlpBTzA5Y1YtNG1Td1lqbnZWVkZhV290Z0d4VlQxNk1hcHFIS21WM0hwRC0yUmZlSVlsX1dSTGM2d21zcWg4Q196NXBXSDg0NUZXNWtyQW5UeXRSVnpRN3k0R2sxNlN2Zg?oc=5",
+    "date": "2026-12-23",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "desks": [
+   "buyside"
+  ]
+ },
+ {
+  "id": "e-2026-12-24-tokenisation-stablecoin-infra",
+  "date": "2026-12-23",
+  "published": "2026-12-24",
+  "importance": 3,
+  "category": "Banking",
+  "market": "Banking",
+  "geography": "INTL",
+  "regions": [
+   "INTL",
+   "US"
+  ],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "companies": [
+   "Stripe",
+   "Hazel"
+  ],
+  "themes": [],
+  "verification": "media",
+  "title": "代币化存款与稳定币基础设施：Hazel投产、Bridge改模式、稳定币破产处置受关注",
+  "summary": "Hazel Network投产；PYMNTS称Bridge调整模式成为银行；Banking Dive称发行人破产处置细节缺失。",
+  "facts": "Ledger Insights（12月22日）：Hazel Network for tokenized deposits goes into production；PYMNTS：Stripe’s Bridge Reworks Its Business Model to Become a Bank；Banking Dive：Stablecoin issuer failure process lacks key details；SettleMint与CMA签MoU为60+央行引入代币化；RBI与Infobip试点稳定币跨境支付。",
+  "interpretation": "监管讨论从发牌转向破产处置，是稳定币成熟度上升的信号；代币化存款与稳定币争夺企业跨境支付。",
+  "so_what": "Transaction Banking需评估代币化存款网络的接入与客户需求。",
+  "watch": [
+   "FCA稳定币最终规则",
+   "美国稳定币发行人处置细则"
+  ],
+  "chain": [
+   "基础设施投产",
+   "网络效应",
+   "企业跨境支付竞争"
+  ],
+  "sources": [
+   {
+    "name": "Ledger Insights（标题）：Hazel Network for tokenized deposits goes into production",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVlRPTV8ydWlkNHVIRFFwVUxFeUVyaW1oaWM2blU3YjFEamo5UThURllOX0dZZXdwNEZ6U2xfNGpIWWRKMmNoQmhzQ1RJbGQxZ0xvNzlIWXA3MmpWMG8tcWFvVWZZTHJrRFFIcmItR2dSRjF3ZDJoX2VhYjhPTEp1TDVlaW1pQ1Y4TGZpNW0zNW9lMzQ?oc=5",
+    "date": "2026-12-22",
+    "type": "media"
+   },
+   {
+    "name": "PYMNTS.com（标题）：Stripe’s Bridge Reworks Its Business Model to Become a Bank",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEtXdWdabmNJWE9ib2wtcHNoSzV0ZkN3ZGdZZ2tIVUdKWXhEVkpQMnBoUEJqSDRNc3VKY0o1ZHJvMVpLRmEzV2d0Rk5WeVpYZW9kN1RIN3dhVURSUWVoQ2RSZVhpQVVkczBMdXVWZWpiTVNZU3lsY3ViU2oydW1wR002aVg5N2ZldXFpQ3dIWGZNR3JRajJYaUFHemtNVmtQN3c?oc=5",
+    "date": "2026-12-23",
+    "type": "media"
+   },
+   {
+    "name": "Banking Dive（标题）：Stablecoin issuer failure process lacks key details: panelists",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ0x2TXBUUGpfc2NpRnNuWnFXM2NoY0U2ZlZGMG5CamZhV2VkeVB3NzNTcGxyamNmMzktV0RMRGIwaFZqdm1VWDR3bUFVd3pjY0I4YTRHSkpyTUotYlZXa0JMVk83QnN1VEJjN3lVdEZHR1dXNFM1cXQ1bDVuanpDUDd5ZE9jVFpnWUxZZEJCbnhRbkFkUHVGNzhtbmIwVjdTLW5jbQ?oc=5",
+    "date": "2026-12-23",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-24-uk-banks-lloyds-markham",
+  "date": "2026-12-23",
+  "published": "2026-12-24",
+  "importance": 2,
+  "category": "Banking",
+  "market": "Banking",
+  "geography": "UK",
+  "regions": [
+   "UK"
+  ],
+  "sectors": [
+   "Banks"
+  ],
+  "companies": [
+   "Lloyds",
+   "HSBC",
+   "Barclays"
+  ],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "Lloyds从HSBC UK挖来贷款主管；企业信心46%；FT称BoE 2月加息后暂停",
+  "summary": "Jamie Markham任C&IB全球银行业务主管；Lloyds Business Barometer 46%；Barclays完成£5亿回购。",
+  "facts": "FF News/FinTech Global标题：Lloyds任命HSBC UK贷款主管Jamie Markham为Corporate & Institutional全球银行业务主管；FF News标题：UK Business Confidence Hits 46% as Lloyds Barometer Signals Growth for 2027；London South East：Barclays完成£5亿回购；FT标题：Bank of England to raise rates in February and then pause in a central scenario（样本未核实）。英国银行股12月23日涨1.3%–1.7%（本站快照）。",
+  "interpretation": "英国中型企业贷款竞争加剧；“加一次后暂停”意味着SONIA上行空间约25bp。",
+  "so_what": "中型企业借款人定价与契约条款可能向借款人倾斜；利率对冲时点可考虑2月MPC前后（分析假设）。",
+  "watch": [
+   "2月4日MPC",
+   "Lloyds C&IB业务动向"
+  ],
+  "chain": [
+   "人才竞争",
+   "贷款定价竞争",
+   "借款人议价力上升"
+  ],
+  "sources": [
+   {
+    "name": "FF News（标题）：Lloyds Names Jamie Markham Global Head of Banking for Corporate & Institutional Business",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSXlSckt1Z09Ud3BWSkFFUDl3WFFESFpLaGxtaWlRb1hkNnFzV2NHcmtrbEVPLVF2OGZzSWNaMG1INDRVZmVfcmw3SXNYdFNFdUZJR3hkLURIdlVkYlI2ak9vRFFvT2V0eERXWVR5bktBZzdnd1VraU9pX3c5WXhBSW9tNF9Lb0ZRRWR2NWlxVEhQY0xaakNlcXFreWJEQXhOOXNkbk5ONFlWQzNrQm1XQ2VR?oc=5",
+    "date": "2026-12-23",
+    "type": "media"
+   },
+   {
+    "name": "FF News（标题）：UK Business Confidence Hits 46% as Lloyds Barometer Signals Growth for 2027",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZUxSYUx3M0x1NEVydDg3T0F0a2duaTV2RFRSTnBEbEdiZFNUaHEtSy13a1plS1VYOWNrZDRfOVpFckJLdlZoRDZxV01jbVlMUkE0MXdxNGIzN0VPSFk1bmV2ZlFMMElSeHBHUHpJZGsyWTZ1NHVSWWJOQnhMRkdsamVXQzc4MS1YLWNHeDcxRQ?oc=5",
+    "date": "2026-12-23",
+    "type": "media"
+   },
+   {
+    "name": "Financial Times（标题）：Bank of England to raise rates in February and then pause in a central scenario",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KdmtYdzV6dmtHZjVDTVZFQWdiZ0tCY09CdElpMWNXU0dUNHFkMldYWXBYaWotYTFudEVVdUNPNl9aTEhOTzJQNjNtbUE1c3cyR2otczlZRGpqWUF6cVFvX1Q0MWtEQXhxY2h1RWpmQk8?oc=5",
+    "date": "2026-12-23",
+    "type": "media"
+   },
+   {
+    "name": "本站 market.json（Yahoo Finance delayed）",
+    "url": "https://katherinemt0225-art.github.io/finance-news/data/market.json",
+    "date": "2026-12-23",
+    "type": "data"
+   }
+  ],
+  "indicators": [
+   "bankrate"
+  ]
+ },
+ {
+  "id": "e-2026-12-24-asia-christmas-eve",
+  "date": "2026-12-24",
+  "published": "2026-12-24",
+  "importance": 3,
+  "category": "Markets",
+  "market": "Equities",
+  "geography": "INTL",
+  "regions": [
+   "INTL",
+   "HK",
+   "CN"
+  ],
+  "sectors": [
+   "Semis & Memory"
+  ],
+  "companies": [
+   "TSMC",
+   "Samsung",
+   "Tokyo Electron"
+  ],
+  "themes": [
+   "global-trade"
+  ],
+  "verification": "media",
+  "title": "亚洲平安夜普涨：Taiex +2.1%，恒指半日市+0.5%",
+  "summary": "Nikkei 60,615（+0.7%）、Kospi 5,246（+0.4%）、恒指22,697（+0.5%）、上证3,584（+0.1%）。",
+  "facts": "AP（12月24日）：Nikkei 225 60,615.39（+0.7%）；Kospi 5,246.43（+0.4%）；Taiex +2.1%（TSMC +2.7%）；恒指22,697.41（+0.5%，半日市）；上证3,583.72（+0.1%）；Brent $87.81（−0.7%）；US 10Y约5.01%；USD/JPY 161.92。12月23日恒指22,593.49（+1.6%，本站快照）。",
+  "interpretation": "台湾芯片链同时受益于芯片法案不确定与休战延期。",
+  "so_what": "亚洲电子供应链客户的短期情绪改善，但政策期限在1月初。",
+  "watch": [
+   "1月初芯片法案期限",
+   "台股外资流向"
+  ],
+  "chain": [
+   "休战延期",
+   "芯片法案不确定",
+   "亚洲芯片股上涨"
+  ],
+  "sources": [
+   {
+    "name": "AP 经 Click2Houston：Shares advance on US-China trade truce extension and a rally by US stocks",
+    "url": "https://www.click2houston.com/business/2026/12/24/shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/",
+    "date": "2026-12-24",
+    "type": "media"
+   },
+   {
+    "name": "本站 market.json（Yahoo Finance delayed）",
+    "url": "https://katherinemt0225-art.github.io/finance-news/data/market.json",
+    "date": "2026-12-23",
+    "type": "data"
+   }
+  ],
+  "indicators": []
+ },
+ {
   "id": "e-2026-12-23-chip-bill-to-trump",
   "date": "2026-12-21",
   "published": "2026-12-23",
@@ -27,7 +950,7 @@
   "verification": "media",
   "title": "芯片出口管制法案过两院送交 Trump：位置验证、禁售 Blackwell",
   "summary": "AP：众议院12月21日331-0通过98页法案，参议院周末一致通过；ASML 警告可能限制其在华设备维护。",
-  "facts": "AP（12月21日）：众议院331-0通过；参议院周末一致通过；送交Trump签署。条款：出口芯片须带位置验证技术；提高处罚并延长追诉时效；与盟友协调半导体设备管制；对华批准须通知国会；Rep. Meeks称禁止向中国出售Blackwell。CNBC（12月22日）：ASML警告立法可能限制其在华维护设备（CNBC链接标注MATCH Act，是否同一法案未核实）。法案名称与门槛未核实。",
+  "facts": "AP（12月21日）：众议院331-0通过；参议院周末一致通过；送交Trump签署。条款：出口芯片须带位置验证技术；提高处罚并延长追诉时效；与盟友协调半导体设备管制；对华批准须通知国会；Rep. Meeks称禁止向中国出售Blackwell。CNBC（12月22日）：ASML警告立法可能限制其在华维护设备（CNBC链接标注MATCH Act，是否同一法案未核实）。法案名称与门槛未核实。 更新（12月24日）：Trump称“We'll see”，警告可能引发大规模贸易战；法案可能遭pocket veto（Tech Times）。见 e-2026-12-24-trump-chip-bill-doubt。",
   "interpretation": "位置验证把合规成本压到每颗芯片；国会通知限制以芯片换贸易让步；若覆盖设备维护，冲击扩展到ASML、Lam、AMAT、KLA的高毛利在华服务收入。",
   "so_what": "Semis与设备客户重估对华服务收入；服务器OEM与分销商关注合规成本与库存认证对营运资金的影响。",
   "watch": [
@@ -194,10 +1117,10 @@
   "themes": [
    "interest-rate-cycle"
   ],
-  "verification": "expectation",
+  "verification": "media",
   "title": "今天13:30：11月PCE与Q3 GDP第三次估计",
   "summary": "Core PCE预期+0.2% m/m（前值0.3%），y/y 3.3%（Reuters）/3.2%（FactSet）；GDP预期4.3%。",
-  "facts": "investingLive预览：Core PCE m/m预期+0.2%（10月+0.3%）；Core y/y 3.3%（Reuters调查）或3.2%（FactSet），前值3.3%；整体y/y约3.7%（前值3.8%），m/m约持平；Q3 GDP第三次估计预期4.3%不修订。结果待入库。",
+  "facts": "investingLive预览：Core PCE m/m预期+0.2%（10月+0.3%）；Core y/y 3.3%（Reuters调查）或3.2%（FactSet），前值3.3%；整体y/y约3.7%（前值3.8%），m/m约持平；Q3 GDP第三次估计预期4.3%不修订。结果（12月23日，经Newsquawk/Yahoo）：Core PCE +0.2% m/m、3.4% y/y；整体+0.1% m/m、3.8% y/y；Q3 GDP 4.3%不修订（消费下修至3.9%）。见 e-2026-12-24-us-pce-nov。",
   "interpretation": "11月CPI −0.1%但核心PPI +0.4%，PCE可能吸收PPI中的医疗与金融服务分项，偏热风险偏上。",
   "so_what": "Core PCE ≥0.3%会强化2027年两次加息定价，长期限固定利率融资成本上升。",
   "watch": [
@@ -712,7 +1635,7 @@
   "verification": "media",
   "title": "美国国会通过对华芯片出口管制法案，待 Trump 签署",
   "summary": "Al Jazeera 称参议院在“Nvidia 丑闻”背景下通过；SCMP、Nikkei Asia 称两院通过、待总统签字。条文未核实。",
-  "facts": "Al Jazeera（12月21日）：US Senate passes chip export controls amid Nvidia scandal。SCMP：US Congress passes sweeping chip export controls targeting China, pending Trump’s signature。Nikkei Asia、Gulf News、TheJournal.ie 标题一致。法案名称、性能门槛、是否覆盖云算力、Nvidia 回应均未核实。 更新（12月23日）：AP确认众议院12月21日331-0通过、参议院周末一致通过，送交Trump；条款含位置验证、禁售Blackwell、对华批准通知国会，详见 e-2026-12-23-chip-bill-to-trump。",
+  "facts": "Al Jazeera（12月21日）：US Senate passes chip export controls amid Nvidia scandal。SCMP：US Congress passes sweeping chip export controls targeting China, pending Trump’s signature。Nikkei Asia、Gulf News、TheJournal.ie 标题一致。法案名称、性能门槛、是否覆盖云算力、Nvidia 回应均未核实。 更新（12月23日）：AP确认众议院12月21日331-0通过、参议院周末一致通过，送交Trump；条款含位置验证、禁售Blackwell、对华批准通知国会，详见 e-2026-12-23-chip-bill-to-trump。 更新（12月24日）：Trump称“We'll see”，警告可能引发大规模贸易战；法案可能遭pocket veto（Tech Times）。见 e-2026-12-24-trump-chip-bill-doubt。",
   "interpretation": "管制由行政规则升级为法律，总统在中美谈判中的灵活度下降，美国芯片公司对华收入的“放松期权”价值被压低；同时为1月10日休战到期前的谈判增加摩擦。",
   "so_what": "Semis 客户需区分对华收入敞口与对华供应链依赖；后者在中方反制情景下更难对冲。",
   "sources": [

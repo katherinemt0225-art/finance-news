@@ -261,8 +261,16 @@
   "related": [
    "cpi"
   ],
-  "latest": null,
-  "next": "2026-12-23 13:30（11月；预期 Core +0.2% m/m、Core y/y 3.3%（Reuters）/3.2%（FactSet）、整体约3.7% y/y，investingLive 预览）"
+  "latest": {
+   "period": "2026年11月",
+   "actual": "Core +0.2% m/m、3.4% y/y；整体 +0.1% m/m、3.8% y/y",
+   "consensus": "Core +0.2% m/m、3.3% y/y（Yahoo）；整体 0.0% m/m、3.7% y/y",
+   "previous": "Core +0.3% m/m、3.3% y/y；整体 +0.3% m/m、3.8% y/y",
+   "surprise": "Core 环比符合预期；同比高于预期 0.1pp（Newsquawk 称符合，口径冲突）；三年新高",
+   "released": "2026-12-23",
+   "source": "BEA（经 Newsquawk/ZeroHedge、Yahoo Finance 转述，原文未读取）"
+  },
+  "next": "2027-01（12月数据，日期待 BEA 确认）"
  },
  {
   "id": "ppi",
@@ -339,15 +347,15 @@
   ],
   "related": [],
   "latest": {
-   "period": "2026年Q3（第二次估计）",
-   "actual": "年化 +4.3%",
-   "consensus": "未核实",
-   "previous": "Q2 年化 +2.2%",
-   "surprise": "—",
-   "released": "未核实",
-   "source": "FourWeekMBA 转述 BEA"
+   "period": "2026年Q3（第三次估计）",
+   "actual": "年化 +4.3%（个人消费 3.9%）",
+   "consensus": "4.3%",
+   "previous": "第二次估计 4.3%（消费 4.2%）；Q2 2.2%",
+   "surprise": "总量符合预期；消费下修 0.3pp；GDPNow Q4 0.8%",
+   "released": "2026-12-23",
+   "source": "BEA（经 Newsquawk、Yahoo、QUE 转述）"
   },
-  "next": "2026-12-23 13:30（Q3 第三次估计，预期 4.3%，investingLive）"
+  "next": "2027-01（Q4 首次估计，日期待 BEA 确认）"
  },
  {
   "id": "fedfunds",
@@ -477,13 +485,13 @@
    "fedfunds"
   ],
   "latest": {
-   "period": "2026-12-21 收盘",
-   "actual": "4.86%",
+   "period": "2026-12-23 结算",
+   "actual": "4.867%",
    "consensus": "—",
-   "previous": "4.81%（12月18日）",
-   "surprise": "+5bps",
-   "released": "2026-12-21",
-   "source": "U.S. Treasury 官方每日收益率（本站 market.json）"
+   "previous": "4.85%（12月22日官方）",
+   "surprise": "+1.5bps（PCE 后）",
+   "released": "2026-12-23",
+   "source": "Newsquawk（经 ZeroHedge）；前值 U.S. Treasury（本站 market.json）"
   },
   "next": null
  },
@@ -522,13 +530,13 @@
    "ust2y"
   ],
   "latest": {
-   "period": "2026-12-21 收盘",
-   "actual": "5.02%",
+   "period": "2026-12-23 结算",
+   "actual": "5.028%",
    "consensus": "—",
-   "previous": "4.98%（12月18日）",
-   "surprise": "+4bps；CNBC称12月22日仍在5%上方",
-   "released": "2026-12-21",
-   "source": "U.S. Treasury 官方每日收益率（本站 market.json）；CNBC"
+   "previous": "5.02%（12月22日官方）",
+   "surprise": "+0.8bps；AP 称12月24日亚洲时段约5.01%",
+   "released": "2026-12-23",
+   "source": "Newsquawk（经 ZeroHedge）；AP"
   },
   "next": null
  },
@@ -989,13 +997,13 @@
    "wti"
   ],
   "latest": {
-   "period": "2026-12-22 15:47 London（盘中）",
-   "actual": "$91.38",
+   "period": "2026-12-24 亚洲时段",
+   "actual": "$87.81",
    "consensus": "—",
-   "previous": "$90.61（12月21日）",
-   "surprise": "+0.85%；Reuters 标题称油价涨3%",
-   "released": "2026-12-22",
-   "source": "Yahoo Finance delayed（本站 market.json）；Reuters"
+   "previous": "12月23日结算 $88.45（Newsquawk；QUE 记 $90.65，冲突）",
+   "surprise": "−0.7%",
+   "released": "2026-12-24",
+   "source": "AP；Newsquawk；QUE.com"
   },
   "next": null
  },
@@ -1031,13 +1039,13 @@
    "brent"
   ],
   "latest": {
-   "period": "2026-12-22 15:47 London（盘中）",
-   "actual": "$84.62",
+   "period": "2026-12-23 结算（2月合约）",
+   "actual": "$81.29",
    "consensus": "—",
-   "previous": "$81.94（12月21日）",
-   "surprise": "+3.3%（或含合约换月影响，未核实）",
-   "released": "2026-12-22",
-   "source": "Yahoo Finance delayed（本站 market.json）"
+   "previous": "$84.34（12月22日）",
+   "surprise": "−$3.05（−3.6%）；Trump 排除即时对伊军事行动、库存增加",
+   "released": "2026-12-23",
+   "source": "Newsquawk、QUE.com"
   },
   "next": null
  },
@@ -1076,13 +1084,13 @@
    "dxy"
   ],
   "latest": {
-   "period": "2026-12-22 15:57 London",
-   "actual": "1.2794",
+   "period": "2026-12-23 15:51 London",
+   "actual": "1.2736",
    "consensus": "—",
-   "previous": "1.2783（12月21日）",
-   "surprise": "+0.1%；Reuters称英国数据后小幅走高",
-   "released": "2026-12-22",
-   "source": "Yahoo Finance delayed（本站 market.json）；Reuters"
+   "previous": "1.2778（12月22日）",
+   "surprise": "−0.3%；美元在 PCE 后走强",
+   "released": "2026-12-23",
+   "source": "Yahoo Finance delayed（本站 market.json）"
   },
   "next": null
  },
@@ -1118,13 +1126,13 @@
    "gbpusd"
   ],
   "latest": {
-   "period": "2026-12-22 15:47 London",
-   "actual": "106.08",
+   "period": "2026-12-23 收盘",
+   "actual": "106.34",
    "consensus": "—",
-   "previous": "106.16（12月21日）",
-   "surprise": "−0.1%",
-   "released": "2026-12-22",
-   "source": "Yahoo Finance delayed（本站 market.json）"
+   "previous": "106.16（12月21日，本站）",
+   "surprise": "+0.21%（QUE）",
+   "released": "2026-12-23",
+   "source": "QUE.com；本站 market.json 快照 106.42"
   },
   "next": null
  },
@@ -1203,12 +1211,12 @@
   ],
   "related": [],
   "latest": {
-   "period": "2026-12-22 15:42 London（盘中）",
-   "actual": "17.53",
+   "period": "2026-12-23 15:36 London（盘中）",
+   "actual": "16.92",
    "consensus": "—",
    "previous": "17.00（12月21日）",
-   "surprise": "+3%；芯片股领跌",
-   "released": "2026-12-22",
+   "surprise": "−0.5%；美股反弹",
+   "released": "2026-12-23",
    "source": "Yahoo Finance delayed（本站 market.json）"
   },
   "next": null

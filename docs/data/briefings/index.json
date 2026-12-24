@@ -1,5 +1,72 @@
 [
  {
+  "date": "2026-12-24",
+  "title": "Market & AI Intelligence Report",
+  "subtitle": "2026年12月24日｜星期四｜09:00 UK Time · 覆盖 12月23日早—12月24日早",
+  "file": "briefings/2026-12-24.html",
+  "headline": "美中休战延长至7月10日 × Trump对芯片法案说“We'll see”、Nvidia +4.4% × Core PCE 3.4%三年新高但油价−3.6% × 新屋销售−11%、GDPNow 0.8%",
+  "regime": {
+   "label": "风险偏好修复，但滞胀式宏观组合未变",
+   "basis": "Interpretation（基于报告事实，非模型打分；美股收盘来自媒体转述）",
+   "evidence": [
+    "Bessent、Greer宣布休战延长至7月10日，中国商务部确认（AP）",
+    "S&P +0.82%、Nasdaq +1.14%、Dow重回50,000（Yahoo/QUE）",
+    "Core PCE y/y 3.4%（前值3.3%），CME 1月加息概率约83%–85%",
+    "耐用品−1.6%、新屋销售−11.1%、GDPNow Q4 0.8%",
+    "WTI结算$81.29（−3.6%）"
+   ]
+  },
+  "missed": [
+   "美中贸易休战延长六个月至2027年7月10日，北京确认",
+   "Trump对芯片出口管制法案说“We'll see”，警告可能引发大规模贸易战；或遭pocket veto",
+   "美股周三反弹：Dow 50,106、Nasdaq +1.14%；Nvidia +4.36%，Anthropic +10.9%",
+   "11月Core PCE +0.2% m/m、3.4% y/y；整体3.8%（预期3.7%）",
+   "Q3 GDP 4.3%不变但消费下修至3.9%；耐用品−1.6%；新屋销售56.2万（−11.1%）",
+   "Trump排除即时对伊军事行动，WTI −3.6%至$81.29",
+   "HKMA首次离岸人民币7天招标RMB100亿全额认购",
+   "中国对日本企业违规出口关键矿产开创纪录罚单",
+   "电网监管机构呼吁暂停数据中心并网（标题级）",
+   "Apollo接近成为Chelsea FC主要贷款人；Lloyds从HSBC UK挖来贷款主管"
+  ],
+  "banking": [
+   {
+    "sector": "Industrials & Manufacturing / 出口链",
+    "change": "美中休战延长至7月10日",
+    "opportunity": "六个月期限的贸易融资与供应链融资续作、库存ABL",
+    "risk": "中方对日矿产执法；7月再次集中到期"
+   },
+   {
+    "sector": "Semis & Memory",
+    "change": "Trump对芯片法案犹豫，可能pocket veto",
+    "opportunity": "双情景营运资金与FX对冲方案",
+    "risk": "政策不确定延续至1月初"
+   },
+   {
+    "sector": "Real Estate & Infra / 住宅",
+    "change": "新屋销售−11.1%，库存10.1个月",
+    "opportunity": "开发商库存融资重组、利率对冲",
+    "risk": "去化变慢、提款延迟"
+   },
+   {
+    "sector": "Data Centres / Power",
+    "change": "电网监管机构呼吁暂停数据中心并网",
+    "opportunity": "自备发电、储能、加拿大项目融资",
+    "risk": "并网延迟导致起租推迟、DSCR承压"
+   },
+   {
+    "sector": "FIG / Fund Finance",
+    "change": "ADIA $75亿认购额度；软件借款人延期加价；Apollo–Chelsea",
+    "opportunity": "认购额度、NAV融资、联合放贷",
+    "risk": "Amend & extend推迟违约"
+   }
+  ],
+  "knowledge": {
+   "term": "Pocket Veto",
+   "zh": "口袋否决",
+   "text": "美国总统在收到法案后10天内（不含周日）不签署，而国会恰在此期间休会、无法接收退回的法案时，法案自动失效，且国会无法以三分之二多数推翻。芯片出口管制法案在两院以压倒性票数通过，但如果送达时间与1月3日国会任期结束重叠，Trump可以不表态就让它失效——这就是为什么市场在“签署期限”前会反复交易这件事。"
+  }
+ },
+ {
   "date": "2026-12-23",
   "title": "Market & AI Intelligence Report",
   "subtitle": "2026年12月23日｜星期三｜09:00 UK Time · 覆盖 12月22日早—12月23日早",
