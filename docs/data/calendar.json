@@ -467,7 +467,7 @@
   "prev": "—",
   "consensus": "—",
   "why": "两院已通过（众议院12月21日331-0）；位置验证、禁售 Blackwell、对华批准须通知国会",
-  "status": "未签署：Trump 称“We'll see”，警告可能引发大规模贸易战（WSJ 经 QUE）；10天期限（不含周日），或遭 pocket veto"
+  "status": "已更新：Trump 12月24日称“I'm going to sign it”、不会否决（CBS 经 Asia Times）；Reuters 称12月21日送达、期限1月1日；正式签署待确认"
  },
  {
   "date": "2026-12-23",
@@ -504,7 +504,7 @@
   "prev": "—",
   "consensus": "—",
   "why": "年底流动性下降、波动放大",
-  "status": "NYSE/Nasdaq 12月24日1pm ET 收市、25日休市已确认（FourWeekMBA）；英国安排未核实；香港12月24日半日市（AP）"
+  "status": "已发生：NYSE/Nasdaq 12月24日1pm ET 收市、25日休市；伦敦12月24日约12:30收市（本站快照停在12:29，具体安排未核实）；香港半日市；英美港12月25日休市，英国26日休市"
  },
  {
   "date": "2026-12-24",
@@ -519,6 +519,18 @@
   "status": "已公布（提前至12月23日）：18.1万（预期18.0万）；续申165万"
  },
  {
+  "date": "2026-12-25",
+  "time": "",
+  "country": "CN",
+  "type": "Central bank",
+  "event": "人民银行 MLF 操作",
+  "importance": "Medium",
+  "prev": "—",
+  "consensus": "SMM 报道2,000亿元",
+  "why": "年末流动性",
+  "status": "预计（SMM，未核实）"
+ },
+ {
   "date": "2026-12-28",
   "time": "",
   "country": "JP",
@@ -529,6 +541,30 @@
   "consensus": "—",
   "why": "7-2投票后下一次加息时点",
   "status": "Confirmed（investingLive）"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "",
+  "country": "US",
+  "type": "Corporate",
+  "event": "XPLR Infrastructure 预计提交8-K（Ares 收购交易文件）",
+  "importance": "Low",
+  "prev": "—",
+  "consensus": "—",
+  "why": "交易条款、分手费与 go-shop 细节",
+  "status": "预计（XPLR 新闻稿）"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "08:00",
+  "country": "UK",
+  "type": "Operating data",
+  "event": "英国市场圣诞假期后重开",
+  "importance": "Low",
+  "prev": "—",
+  "consensus": "—",
+  "why": "年终流动性",
+  "status": "预计（时间按常规）"
  },
  {
   "date": "2026-12-30",
@@ -544,6 +580,19 @@
   "indicator": "fedfunds"
  },
  {
+  "date": "2026-12-31",
+  "time": "01:30",
+  "country": "CN",
+  "type": "Economic data",
+  "event": "中国12月官方制造业 PMI（按惯例，日期待确认）",
+  "importance": "Medium",
+  "prev": "未入库",
+  "consensus": "未入库",
+  "why": "休战延期后的出口订单",
+  "status": "预计（日期待确认）",
+  "indicator": "pmi"
+ },
+ {
   "date": "2027-01-01",
   "time": "",
   "country": "UK",
@@ -556,6 +605,18 @@
   "status": "已公布（BoE 12月纪要引用 Ofgem）"
  },
  {
+  "date": "2027-01-01",
+  "time": "",
+  "country": "US",
+  "type": "Policy",
+  "event": "芯片出口管制法案（S.6088）签署期限",
+  "importance": "High",
+  "prev": "—",
+  "consensus": "Trump 称将签署",
+  "why": "法案生效；中方可能稀土反制",
+  "status": "预计（Reuters：12月21日送达，期限1月1日）"
+ },
+ {
   "date": "2027-01-03",
   "time": "",
   "country": "US",
@@ -564,8 +625,8 @@
   "importance": "High",
   "prev": "—",
   "consensus": "—",
-  "why": "若 Trump 不签署且国会休会，法案可能以 pocket veto 失效",
-  "status": "预计（Tech Times；送达日期未核实）"
+  "why": "新国会民主党掌控两院；芯片法案已无 pocket veto 预期",
+  "status": "Trump 12月24日称将签署（CBS 经 Asia Times）；签署期限为1月1日（Reuters）"
  },
  {
   "date": "2027-01-05",
@@ -640,7 +701,7 @@
   "prev": "—",
   "consensus": "中方12月18日确认推进进一步延期；长度未定，分析师预计约1个月",
   "why": "关税、出口链、贸易融资",
-  "status": "已变更：Bessent、Greer 12月23日宣布延长六个月，中国商务部12月24日确认（AP）；稀土管制暂停是否同步延期未核实"
+  "status": "已变更：延长至2027年7月10日（AP）；Asia Times 称稀土管制暂停同步延期"
  },
  {
   "date": "2027-01-13",

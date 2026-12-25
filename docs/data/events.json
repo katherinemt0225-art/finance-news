@@ -1,5 +1,680 @@
 [
  {
+  "companies": [
+   "Nvidia",
+   "AMD",
+   "Micron",
+   "ASML",
+   "Tokyo Electron"
+  ],
+  "sectors": [
+   "Semis & Memory",
+   "AI"
+  ],
+  "themes": [
+   "ai-regulation",
+   "global-trade"
+  ],
+  "indicators": [],
+  "watch": [
+   "正式签署日期（1月1日前）",
+   "中国商务部反制措施",
+   "商务部60天远程访问规则"
+  ],
+  "chain": [
+   "Trump称签署",
+   "法案生效",
+   "对华芯片/设备/算力限制",
+   "中方稀土反制风险",
+   "半导体与工业供应链"
+  ],
+  "published": "2026-12-25",
+  "id": "e-2026-12-25-trump-will-sign-chip-bill",
+  "date": "2026-12-24",
+  "importance": 5,
+  "category": "Policy",
+  "market": "Policy",
+  "geography": "US",
+  "regions": [
+   "US",
+   "CN"
+  ],
+  "verification": "media",
+  "title": "Trump改口称将签署芯片出口管制法案（S.6088），不会否决",
+  "summary": "Trump在CBS电话采访中称“I'm going to sign it”“I'm not going to do a veto”；法案12月21日送达，期限1月1日。",
+  "facts": "Asia Times转述CBS：Trump称“I think it's a bill that can cause lots of problems but I'm going to sign it”，“I'm not going to do a veto”；未给出签署日期。The Hill标题称签署但“details”由他决定。Reuters Explainer：法案12月21日送达，期限1月1日；参议院计划假期简短会议防止pocket veto。法案内容：限制先进AI芯片、设备与海外算力；芯片追踪；商务部60天远程访问规则；盟友150天对齐设备管制；提高处罚。",
+  "interpretation": "331-0的票数、“Nvidia scandal”和新国会民主党掌控两院让否决成本过高；但执行窗口给行政部门留下裁量空间，签署不等于最严格执行。",
+  "so_what": "Semis与设备客户把基准情景切换为“法案生效”；150天盟友对齐意味着欧洲/日本设备链在2027年5月前后面临第二轮冲击。",
+  "sources": [
+   {
+    "name": "Asia Times：US-China trade truce extension dispels fears of rare earth ban（转述 CBS News）",
+    "url": "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/",
+    "date": "2026-12-24",
+    "type": "media"
+   },
+   {
+    "name": "Korea Times 刊 Reuters Explainer：After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+    "url": "https://www.koreatimes.co.kr/world/20261224/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions",
+    "date": "2026-12-24",
+    "type": "media"
+   },
+   {
+    "name": "The Hill（标题）：Trump says he'll sign chip export bill, but 'details' are up to him",
+    "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
+    "date": "2026-12-24",
+    "type": "media"
+   },
+   {
+    "name": "Forbes（标题）：Trump Says He'll Sign AI Chip Export Control Bill—But Warns It 'Can Cause Lots Of Problems'",
+    "url": "https://www.forbes.com/sites/saradorn/2026/12/24/trump-reportedly-will-sign-ai-chip-control-bill-despite-reservations-as-congress-plans-much-more-action/",
+    "date": "2026-12-24",
+    "type": "media"
+   }
+  ]
+ },
+ {
+  "companies": [
+   "MP Materials",
+   "USA Rare Earth"
+  ],
+  "sectors": [
+   "Industrials & Manufacturing",
+   "Energy & Resources",
+   "Semis & Memory"
+  ],
+  "themes": [
+   "global-trade",
+   "ai-regulation"
+  ],
+  "indicators": [],
+  "watch": [
+   "商务部是否宣布针对性反制",
+   "双方实施通知",
+   "稀土价格与美国本土稀土股"
+  ],
+  "chain": [
+   "芯片法案将签署",
+   "中方警告反制",
+   "稀土限制风险",
+   "磁材/电机供应",
+   "制造业停产与库存融资需求"
+  ],
+  "published": "2026-12-25",
+  "id": "e-2026-12-25-china-warns-countermeasures",
+  "date": "2026-12-24",
+  "importance": 4,
+  "category": "Policy",
+  "market": "Policy",
+  "geography": "CN",
+  "regions": [
+   "CN",
+   "US"
+  ],
+  "verification": "media",
+  "title": "中方警告对芯片法案采取“resolute countermeasures”；稀土管制暂停已同步延至7月",
+  "summary": "外交部郭嘉昆称法案将严重损害国际贸易秩序；Reuters称北京考虑更广泛稀土限制。休战延期覆盖稀土管制暂停与通用许可。",
+  "facts": "Asia Times：休战延长至2027年7月10日，覆盖釜山共识——中方继续暂停2025年10月9日宣布的稀土出口管制，并对美国最终用户发放稀土、镓、锗、锑、石墨通用许可；美方暂停“50%规则”。外交部发言人郭嘉昆称否则将“respond with resolute countermeasures”。Reuters报道北京考虑更广泛稀土出口限制，包括可能的全面禁令。关税与港口费是否包含在延期中：未核实。",
+  "interpretation": "稀土暂停是休战的核心条款，也是北京回应芯片法案最直接的筹码；分析假设：更可能先针对特定企业或用途，而非全面取消暂停。",
+  "so_what": "依赖稀土磁材的工业客户应重新检查6–12个月库存与替代来源；ABL对稀土类库存的advance rate应保守。",
+  "sources": [
+   {
+    "name": "Asia Times：US-China trade truce extension dispels fears of rare earth ban（转述 CBS News）",
+    "url": "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/",
+    "date": "2026-12-24",
+    "type": "media"
+   },
+   {
+    "name": "Korea Times 刊 Reuters Explainer：After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+    "url": "https://www.koreatimes.co.kr/world/20261224/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions",
+    "date": "2026-12-24",
+    "type": "media"
+   },
+   {
+    "name": "Bloomberg（标题）：China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says",
+    "date": "2026-12-23",
+    "type": "media"
+   }
+  ]
+ },
+ {
+  "companies": [
+   "Nvidia",
+   "Micron",
+   "AMD",
+   "Marvell",
+   "Intel",
+   "Anthropic",
+   "Cisco",
+   "Fortinet"
+  ],
+  "sectors": [
+   "Semis & Memory"
+  ],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "indicators": [
+   "vix"
+  ],
+  "watch": [
+   "12月29–31日年终交易",
+   "1月5日Anthropic解禁",
+   "FOMC纪要"
+  ],
+  "chain": [
+   "休战延期+油价回落",
+   "大盘续涨",
+   "芯片法案将签署",
+   "SOX下跌"
+  ],
+  "published": "2026-12-25",
+  "id": "e-2026-12-25-us-stocks-christmas-eve",
+  "date": "2026-12-24",
+  "importance": 4,
+  "category": "Markets",
+  "market": "Equities",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "verification": "media",
+  "title": "美股平安夜续涨：Dow 50,539（+0.86%），但SOX −0.90%",
+  "summary": "提前收市的平安夜交易中三大指数上涨、连续第二周收涨；芯片股因法案将签署而走弱。",
+  "facts": "OrientInk：Dow 50,539.15（+0.86%）、S&P 500 7,430.93（+0.71%）、Nasdaq 25,187.15（+0.63%）、Nasdaq-100 28,003.51（+0.50%）；11个板块全涨，房地产+1.19%领涨；SOX −0.90%至9,743.25，30只仅4只上涨；Nvidia +0.72%，Anthropic +2.71%至$157.05；本周Dow +1.95%、S&P +1.78%、Nasdaq +1.20%。Russell 2000 2,701.40（+0.47%，仅Yahoo行情条，未核实）。",
+  "interpretation": "法案对已被挡在中国门外的Nvidia影响有限，对存储、设备与代工链约束更直接，因此指数与SOX分化。",
+  "so_what": "Santa Claus rally窗口开局为正，但流动性薄；芯片客户股价波动对股权抵押融资仍是风险点。",
+  "sources": [
+   {
+    "name": "OrientInk（Substack newsletter）：US-China Consultation Extension Pushes S&P 500 and Dow Higher as Chip Stocks Lag",
+    "url": "https://orientink.substack.com/p/us-china-consultation-extension-pushes",
+    "date": "2026-12-24",
+    "type": "media"
+   }
+  ],
+  "mover": {
+   "name": "PHLX Semiconductor Index (SOX)",
+   "move": "−0.90%",
+   "note": "30只成分股仅4只上涨"
+  }
+ },
+ {
+  "companies": [
+   "Ares Management",
+   "XPLR Infrastructure",
+   "NextEra Energy"
+  ],
+  "sectors": [
+   "Power & Utilities",
+   "Real Estate & Infra"
+  ],
+  "themes": [
+   "private-credit",
+   "ai-infrastructure-financing",
+   "digital-infrastructure"
+  ],
+  "indicators": [],
+  "watch": [
+   "12月28日8-K",
+   "45天go-shop",
+   "FERC与纽约PSC审批"
+  ],
+  "chain": [
+   "AI用电需求",
+   "合同化发电资产估值上升",
+   "私有化溢价",
+   "TLB融资需求"
+  ],
+  "published": "2026-12-25",
+  "id": "e-2026-12-25-ares-xplr-take-private",
+  "date": "2026-12-24",
+  "importance": 4,
+  "category": "Deal",
+  "market": "Equities",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "verification": "official",
+  "title": "Ares以每单位$11现金私有化XPLR Infrastructure，溢价约100%",
+  "summary": "Ares基础设施股权基金收购XPLR约70%权益，NextEra保留约30%并继续运营约10GW资产；$19亿TLB。",
+  "facts": "XPLR新闻稿：每单位$11.00现金，较12月23日收盘$5.51溢价约100%、较30日VWAP溢价约79%。Ares投入约$15亿股权；XPLR OpCo新发约$19亿Term Loan B；向NextEra Energy Resources出售约5.3GW剩余并网资产净得约$4亿；用于清偿约$33亿CEPF。无融资条件；需非关联单位持有人多数、HSR、FERC第203条、纽约PSC批准；45天go-shop；预计2027年Q2完成。总企业价值未披露。",
+  "interpretation": "私人资本用便宜的TLB替换高成本结构化股权，并把并网容量作为可交易资产变现；公开市场与私人市场对合同化电力资产的估值差距很大。",
+  "so_what": "$19亿TLB将进入银团市场；电力客户的并网容量可单独融资（分析假设）。",
+  "sources": [
+   {
+    "name": "XPLR Infrastructure 新闻稿：XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash",
+    "url": "https://www.investor.xplrinfrastructure.com/news-and-events/news-releases/2026/12-24-2026-123036446",
+    "date": "2026-12-24",
+    "type": "official"
+   }
+  ],
+  "deal": {
+   "acquirer": "Ares Infrastructure Equity fund",
+   "target": "XPLR Infrastructure, LP",
+   "value": "每单位$11.00现金（总企业价值未披露）",
+   "status": "已签约，预计2027年Q2完成"
+  },
+  "desks": [
+   "buyside"
+  ]
+ },
+ {
+  "companies": [],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "themes": [
+   "ai-regulation"
+  ],
+  "indicators": [],
+  "watch": [
+   "认证委员会开始受理时间",
+   "各州认证申请",
+   "规则生效日期"
+  ],
+  "chain": [
+   "州级规则落地",
+   "中小发行人州牌照路径",
+   "银行托管与账户业务"
+  ],
+  "published": "2026-12-25",
+  "id": "e-2026-12-25-genius-state-rule",
+  "date": "2026-12-23",
+  "importance": 4,
+  "category": "Regulation",
+  "market": "Banking",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "verification": "official",
+  "title": "美财政部发布GENIUS Act州级稳定币监管最终规则",
+  "summary": "确立州级体系“substantially similar”判定原则；$100亿以下发行人可选州级监管；现有州牌照发行人12个月安全港。",
+  "facts": "Treasury新闻稿（12月23日）：最终规则确立州级监管与联邦框架实质相似的判定原则；合并流通量不超过$100亿的支付型稳定币发行人可选择州级监管；现有州牌照发行人在认证程序期间最长12个月继续经营；州向Stablecoin Certification Review Committee认证，受理时间另行公布。生效日期未核实。",
+  "interpretation": "$100亿门槛把市场分成联邦与州两层，州信托特许牌照成为竞争工具；2027年州级规则将密集出台。",
+  "so_what": "银行的稳定币储备托管与运营账户客户可能分布在多个州监管体系下，KYC与储备监控需按州适配。",
+  "sources": [
+   {
+    "name": "U.S. Treasury 新闻稿 sb0721：GENIUS Act Final Rule for State-level Regulatory Regimes",
+    "url": "https://home.treasury.gov/news/press-releases/sb0721/",
+    "date": "2026-12-23",
+    "type": "official"
+   }
+  ]
+ },
+ {
+  "companies": [
+   "Goldman Sachs",
+   "TMAP Mobility",
+   "KraneShares"
+  ],
+  "sectors": [
+   "Banks",
+   "FIG",
+   "TMT"
+  ],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "indicators": [
+   "fedfunds"
+  ],
+  "watch": [
+   "12月30日FOMC纪要",
+   "TMAP交易买方主体"
+  ],
+  "chain": [
+   "Fed接近加息顶部",
+   "短端利率见顶预期",
+   "对冲与再融资时点"
+  ],
+  "published": "2026-12-25",
+  "id": "e-2026-12-25-goldman-outlook-deals",
+  "date": "2026-12-24",
+  "importance": 3,
+  "category": "Banking",
+  "market": "Banking",
+  "geography": "US",
+  "regions": [
+   "US",
+   "INTL"
+  ],
+  "verification": "reported",
+  "title": "Goldman 2027展望：Fed 1月加息为最后一次；收购TMAP控股权与KraneShares部分ETF",
+  "summary": "Goldman宏观展望称AI投资与油价下行支撑增长；以约$4.49亿收购韩国TMAP控股权，年内第三笔ETF交易。",
+  "facts": "Moomoo标题：Goldman Sachs Global Macro Outlook 2027——AI投资与油价下行支撑增长，Fed 1月加息为本轮最后一次（原文未读取）。Reuters标题：Goldman以约$4.49亿取得TMAP Mobility控制权（Seeking Alpha称81.5%）。ETF Stream：Goldman收购KraneShares部分ETF，为年内第三笔ETF交易。",
+  "interpretation": "“1月最后一次加息”是卖方主流叙事；银行系资管通过并购补齐ETF货架。",
+  "so_what": "利率对冲时点：若1月为顶部，客户可考虑在FOMC后锁定固定利率（分析假设）。",
+  "sources": [
+   {
+    "name": "Reuters（标题）：Goldman Sachs to take control of South Korea's TMAP Mobility in $449 million deal",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONEd0eDZzbmpnUUFpNVE2QjZKdldJVTBlUTJFM1ZYVWlydktaVExRWEJya0Rnd2ZGM2c5M0FUdDRVY0p0MTExX3pXVmFORzNsNi1Ea2VmTFlNa2EzSDQ4TmVzcDlWZVZiZERodzBXOVJTeUhGeTRUWnprUzNqaWdwald1WG5kdExhc1c0LVQ0MWF1ZVpKWktHU29UR1NRcHVzV3NMcUNXS3pnMTBzUlhuRFpsQk1hY2h3b3otNE5vOXltNGVm?oc=5",
+    "date": "2026-12-24",
+    "type": "reported"
+   },
+   {
+    "name": "Moomoo（标题）：Goldman Sachs Global Macro Outlook 2027",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcDZ4ZTd1MTFsUUVZRHRoSEJhYjIzeWxBb3JyNFZBWnVPODI5dHE1U2VYNVlKdS02TlNTNnk2M2VXRUYybnMyWGNkbDN6ckRRTElnMlhOYmt6X2VfQnBsb0Y2eENvME5EZW5jZGFGdjZzNU5xSFVKcVBKNFBDMzJIbE93eFVWQVd3Q0J5NUZnamozYTZTN0tpeTZLN1FESjVlVXh3ZjI3V0ctaFU?oc=5",
+    "date": "2026-12-24",
+    "type": "reported"
+   },
+   {
+    "name": "ETF Stream（标题）：Goldman Sachs to buy KraneShares ETF range in third deal of the year",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZkhfV25wbnpMVkV3N0l2bHRkSmUtVmFDZkRBWUszMFBRTGZGSjdGODh2OHBtYUN0M0syOU8wNjQ3RUI5WTZDLWQwOXEtNU9NdjZOSjZLeDItNzRQU1BCNGRRWWpuY1EtN2F0TlJ2dVI4QjZzWEtOWktsWlJJSnlWc3JsQ1d3Vm9wN1ZLa3k0X0Y2S3ZUTHVKbENWWFRvQWVtWHFWS3RB?oc=5",
+    "date": "2026-12-24",
+    "type": "reported"
+   }
+  ],
+  "desks": [
+   "buyside"
+  ]
+ },
+ {
+  "companies": [
+   "MUFG",
+   "Mizuho",
+   "SMBC",
+   "Nomura"
+  ],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "themes": [
+   "digital-infrastructure"
+  ],
+  "indicators": [],
+  "watch": [
+   "BoJ正式报告",
+   "日本区块链证券结算方案（2027年初）"
+  ],
+  "chain": [
+   "央行货币上链",
+   "代币化存款结算终局",
+   "银行跨网络互通"
+  ],
+  "published": "2026-12-25",
+  "id": "e-2026-12-25-boj-blockchain-settlement",
+  "date": "2026-12-24",
+  "importance": 3,
+  "category": "Banking",
+  "market": "Banking",
+  "geography": "INTL",
+  "regions": [
+   "INTL"
+  ],
+  "verification": "reported",
+  "title": "BoJ与三大行测试央行货币区块链结算；韩国71%机构计划稳定币业务",
+  "summary": "日本央行与MUFG、Mizuho、SMBC、Nomura完成以央行货币进行区块链结算的测试；韩国央行调查显示多数银行与券商计划推进稳定币。",
+  "facts": "BigGo Finance、Crypto News标题：BoJ以模拟代币化央行货币与三大行（及Nomura）测试区块链结算；ForkLog：BoJ将继续测试数字日元。BigGo Finance：韩国央行调查显示约71%的韩国银行与券商计划推进稳定币。BoJ原文未读取。",
+  "interpretation": "批发层面的代币化央行货币从概念走向试点，为代币化存款提供结算终局。",
+  "so_what": "银行的代币化存款需要与央行货币结算和稳定币互通，避免被孤立在单一网络。",
+  "sources": [
+   {
+    "name": "BigGo Finance（标题）：Bank of Japan Successfully Tests Blockchain Settlement Using Central Bank Money",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84eG1EVkd1T0NGdHRjdW1SeEZzeHZHcEpxckRsQkJCM3JvdloxUlRDVGlTOXZkT3hhbWItZU9pYkFyM3puUjRYRTBxeEpseXJTd09ZR0dFMmlTYzFjUlB3d21nRkE5UjZ6YUNtWVE3WXUtYkJsYmc?oc=5",
+    "date": "2026-12-24",
+    "type": "reported"
+   }
+  ]
+ },
+ {
+  "companies": [],
+  "sectors": [
+   "Banks"
+  ],
+  "themes": [
+   "digital-infrastructure"
+  ],
+  "indicators": [],
+  "watch": [
+   "节日期间是否出现新事件",
+   "HKMA后续指引"
+  ],
+  "chain": [
+   "券商被黑",
+   "监管节日警示",
+   "银行值守与客户付款验证"
+  ],
+  "published": "2026-12-25",
+  "id": "e-2026-12-25-hkma-holiday-cyber",
+  "date": "2026-12-24",
+  "importance": 3,
+  "category": "Regulation",
+  "market": "Banking",
+  "geography": "HK",
+  "regions": [
+   "HK"
+  ],
+  "verification": "media",
+  "title": "HKMA要求银行节日期间保持网络安全戒备并安排值守",
+  "summary": "券商网络事件增多后，HKMA要求银行圣诞期间提高警觉；同日推出反社交工程诈骗宣传。",
+  "facts": "SCMP标题：HKMA warns lenders to stay alert over holidays amid wave of cyber incidents；BigGo Finance称要求银行安排员工值守。HKMA发布圣诞反诈骗宣传（香港政府新闻稿）。通函原文未核实。",
+  "interpretation": "监管把近期券商事件视为系统性威胁；节日是攻击窗口。",
+  "so_what": "企业客户节日期间的大额付款与收款账户变更应执行双重确认。",
+  "sources": [
+   {
+    "name": "SCMP（标题）：HKMA warns lenders to stay alert over holidays amid wave of cyber incidents",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNY3BMOFVxVDFTM015ZVZzYVlYVlBHTHlHMEoyXzVnbkt6LVc1Zm1OajhUYUJRYkNsamxHU1BGTGJrSVAzcFFVeDd2UXlhQm9JUFdPUmw5aVE4TlVGdnRMYWhaNE56NWtfcDl5SFlFZ3B3SzU0MVR0X1VDeFFYUzRTMzI1UHViR2MzWEJQY1pJRjZDaTBrckUzcWJoLXdldDBlbS05T1FBcUNZZ1ZBdm9Ec0d1VGZBZWZ2eXV0SUYyOU11MVNpSXgxSFI2Y9IBywFBVV95cUxOMXl2d25pVzVhQmhUTTlxb1hoSG5EUXhtM2JaTlJzbGN5X3F4UTlvdkdUNW5mSVBsczZiYUtSVkpicFVYaUZWaXRFc1lJQ3o2UlZERTIzUzQzSjJyTS1xNmxZV2dFUEZNd0xjT3hoVEtjWnlBcGRoWGQwckZkQUFlMjJNcjJmRmowcUdLVXV5Q1VjMWtyNW01NnBsOElLdFdvOUU4d19HQWVmcjhDOWxWRjhRMld0Rm4yM2JzdUFIUnNGWDRUZjlMdWRTWQ?oc=5",
+    "date": "2026-12-24",
+    "type": "media"
+   },
+   {
+    "name": "香港政府新闻稿：HKMA launches new Christmas anti-scam campaign",
+    "url": "https://www.info.gov.hk/gia/general/202612/24/P2026122400591.htm",
+    "date": "2026-12-24",
+    "type": "official"
+   }
+  ]
+ },
+ {
+  "companies": [],
+  "sectors": [],
+  "themes": [
+   "global-trade"
+  ],
+  "indicators": [
+   "dxy"
+  ],
+  "watch": [
+   "MLF结果",
+   "中方反制对CNH的影响"
+  ],
+  "chain": [
+   "休战延期",
+   "人民币走强",
+   "跨境融资成本下降"
+  ],
+  "published": "2026-12-25",
+  "id": "e-2026-12-25-yuan-rises-truce",
+  "date": "2026-12-24",
+  "importance": 3,
+  "category": "Markets",
+  "market": "FX",
+  "geography": "CN",
+  "regions": [
+   "CN",
+   "HK"
+  ],
+  "verification": "media",
+  "title": "人民币因休战延期走强：USD/CNY 6.6683；美元录得多年来最好年份",
+  "summary": "Reuters称人民币因休战延期上涨，美元有望录得2022年以来最好年份；SMM称人民银行12月25日开展2,000亿元MLF。",
+  "facts": "Reuters标题：Dollar eyes best year since 2022, yuan rises on trade truce。本站快照USD/CNY 6.6683（12月23日6.6942）、USD/CNH 6.6801。FXStreet标题：CNH rallies on 6-month trade truce extension and stronger CNY fixing。SMM：人民银行12月25日开展2,000亿元MLF操作（未核实）。DXY 106.06（−0.29%，OrientInk）。",
+  "interpretation": "休战延期+偏强中间价，人民币贸易融资与跨境资金池汇率成本下降；芯片法案反制风险可能限制升值空间。",
+  "so_what": "人民币计价贸易融资与对冲成本边际下降。",
+  "sources": [
+   {
+    "name": "FXStreet：CNH rallies on 6-month trade truce extension and stronger CNY fixing",
+    "url": "https://www.fxstreet.com/analysis/cnh-rallies-on-6-month-trade-truce-extension-and-stronger-cny-fixing-202612240725",
+    "date": "2026-12-24",
+    "type": "media"
+   },
+   {
+    "name": "SMM：PBOC to Conduct 200 Billion Yuan MLF Operation on Dec 25, 2026",
+    "url": "https://news.metal.com/newscontent/WVOAIFBHUWQIMHHSYOWQNVWC3ZDC4452OANCVUA-pboc-to-conduct-200-billion-yuan-mlf-operation-on-dec-25-2026-to-maintain-liquidity",
+    "date": "2026-12-24",
+    "type": "reported"
+   }
+  ]
+ },
+ {
+  "companies": [],
+  "sectors": [
+   "Energy & Resources"
+  ],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "indicators": [
+   "ust2y",
+   "ust10y",
+   "brent",
+   "wti",
+   "dxy"
+  ],
+  "watch": [
+   "FOMC纪要",
+   "中东航运风险"
+  ],
+  "chain": [
+   "油价回落",
+   "通胀预期缓和",
+   "短端收益率回落"
+  ],
+  "published": "2026-12-25",
+  "id": "e-2026-12-25-rates-oil-dec24",
+  "date": "2026-12-24",
+  "importance": 3,
+  "category": "Markets",
+  "market": "Rates",
+  "geography": "US",
+  "regions": [
+   "US",
+   "INTL"
+  ],
+  "verification": "media",
+  "title": "平安夜：10Y 5.04%、2Y 4.85%；Brent −2.68%至$88.22，黄金+0.78%",
+  "summary": "曲线小幅变陡，油价月内下跌近8%，铜+1.89%。",
+  "facts": "OrientInk：US 10Y 5.04%（+1bp）、2Y 4.85%（−1bp）、30Y 5.43%、10s2s 19bp；WTI $80.93（−0.44%）；Brent $88.22（−2.68%，月内−7.78%）；黄金$3,646.70（+0.78%）；铜$5.51/lb（+1.89%）；DXY 106.06。",
+  "interpretation": "短端反映“1月或为最后一次加息”，长端仍受期限溢价支撑；铜涨油跌指向工业需求交易而非全面通胀交易。",
+  "so_what": "油价回落缓和Q1通胀压力；10Y仍在5%上方，长期固定利率融资成本高位。",
+  "sources": [
+   {
+    "name": "OrientInk（Substack newsletter）：US-China Consultation Extension Pushes S&P 500 and Dow Higher as Chip Stocks Lag",
+    "url": "https://orientink.substack.com/p/us-china-consultation-extension-pushes",
+    "date": "2026-12-24",
+    "type": "media"
+   }
+  ]
+ },
+ {
+  "companies": [
+   "Imperial Brands",
+   "Altria",
+   "Japan Tobacco"
+  ],
+  "sectors": [
+   "Consumer & Retail",
+   "Banks"
+  ],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "indicators": [
+   "ecbrate"
+  ],
+  "watch": [
+   "英国市场12月29日重开",
+   "Imperial Brands正式公告"
+  ],
+  "chain": [
+   "加息周期见顶",
+   "利率预期稳定",
+   "英国大盘股估值与并购"
+  ],
+  "published": "2026-12-25",
+  "id": "e-2026-12-25-europe-uk-dec24",
+  "date": "2026-12-24",
+  "importance": 2,
+  "category": "Markets",
+  "market": "Equities",
+  "geography": "UK",
+  "regions": [
+   "UK",
+   "INTL"
+  ],
+  "verification": "media",
+  "title": "FTSE 100结束两周连跌；Imperial Brands收购传闻；ECB Stournaras称可能暂停",
+  "summary": "金融股带动FTSE 100；WSJ称FTSE有望连续第六年上涨；ECB接近暂停加息。",
+  "facts": "Reuters标题：FTSE 100 ends two-week losing streak on financials boost。WSJ标题：FTSE 100 Set for Sixth Straight Year of Gains；Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears。本站快照FTSE 100 10,946.32（12:29 London）。Reuters标题：ECB likely to pause rate hikes at next meeting, Stournaras says。正式收盘与收购条款未核实。",
+  "interpretation": "欧洲、英国与美国加息周期同步接近顶部；英国低估值现金流资产继续吸引战略买家。",
+  "so_what": "2027年上半年的问题转向“高利率维持多久”。",
+  "sources": [
+   {
+    "name": "Reuters（标题）：FTSE 100 ends two-week losing streak on financials boost",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLVdlRk44clVfZWY5ejhEUDUwSDdoT1JybG1ISkNxS1FqamFQRDgyNktmS1RQOG9MNmM5Nmh5WUJrQ01LRWxfcjdDdnk2SHdqVDMwSlluRjg1bzJ0N0xoa1Y5alhxUHNOMEdocFFoQXp2M3VrOERoOHBnZW9DbTRualVCUE5sbEZ2c2pvTWVMM3NBTVpmd1dDdEVCUU5hWWJqS2RfTg?oc=5",
+    "date": "2026-12-24",
+    "type": "media"
+   },
+   {
+    "name": "Reuters（标题）：ECB likely to pause rate hikes at next meeting, Stournaras says",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdkc3ejIyYk85alpraENzbFh5QWhtVE5SbWxTbjVFSHNtMjRPSjd5Mk9UNWZJcHlGdlNqb2ZwY2tPTjVmSU1RMUM4bXBUc1huRElWaFYwUkhqUV8zdlVvN1NwNTZEUi1PUlM0eVdMT0Z2RllHeF9JUGdqVHM3d3M1MU8wMHdSTGJFZ1B1cW9YNmZ5QUNJN0tMTzVPZ0dfMU9ydXhvSW9Sa3RPb0phYkE?oc=5",
+    "date": "2026-12-24",
+    "type": "media"
+   }
+  ]
+ },
+ {
+  "companies": [],
+  "sectors": [],
+  "themes": [
+   "credit-cycle",
+   "private-credit"
+  ],
+  "indicators": [
+   "creditspread"
+  ],
+  "watch": [
+   "HY利差数据（本站未入库）",
+   "软件借款人amend & extend"
+  ],
+  "chain": [
+   "高利率",
+   "弱借款人利息覆盖下降",
+   "CCC利差走阔"
+  ],
+  "published": "2026-12-25",
+  "id": "e-2026-12-25-junk-spreads-recession",
+  "date": "2026-12-24",
+  "importance": 2,
+  "category": "Credit",
+  "market": "Credit",
+  "geography": "INTL",
+  "regions": [
+   "US",
+   "INTL"
+  ],
+  "verification": "reported",
+  "title": "深度垃圾级债券利差处于衰退水平，Bloomberg称或为“false alarm”",
+  "summary": "CCC级利差走阔与整体信用市场平稳分化。",
+  "facts": "Bloomberg标题：Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm（利差数值未核实）。Blackstone收购希腊Skroutz多数股权（ESM Magazine）。",
+  "interpretation": "信用分层：问题集中在高杠杆、利息覆盖率薄的借款人；“false alarm”前提是经济不衰退。",
+  "so_what": "对低评级借款人的再融资与契约压力测试需更保守。",
+  "sources": [
+   {
+    "name": "Bloomberg（标题）：Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdDRJRnBJVkRVaUZOR0gwdERhREtxVzNxLUdOVGdFVWpxZW9lRTlZVnhHcWhmcjZKUzBvVmF3NWIyQTUzUUs0UWM0Q1J3bExsaW9oTGVVQ250eWlDdUJONzdDbm94X0NHWlVGcEdtSDd4MFg1eVd2QWdyYnRhSDFtYTNnTWh3R1VXZ2xnVXEtSVAtRWVBT3dFVG9GU0JYRjFaQjVkZTlIdG5EenA5ZHlrMW1RTnlBZw?oc=5",
+    "date": "2026-12-24",
+    "type": "reported"
+   }
+  ],
+  "desks": [
+   "buyside"
+  ]
+ },
+ {
   "id": "e-2026-12-24-us-china-truce-july",
   "date": "2026-12-23",
   "published": "2026-12-24",
@@ -22,7 +697,7 @@
   "verification": "media",
   "title": "美中贸易休战延长六个月至2027年7月10日",
   "summary": "Bessent与Greer 12月23日声明延长原定1月10日到期的休战；中国商务部12月24日确认。",
-  "facts": "AP：Bessent与USTR Greer 12月23日发表声明，休战延长六个月至7月10日（原为1月10日）；中国商务部12月24日确认美方公告。AP称中方已表示若美方不收手将报复，分析师认为稀土限制是可能工具。覆盖范围（关税水平、稀土管制暂停是否同步延期）：未核实。",
+  "facts": "AP：Bessent与USTR Greer 12月23日发表声明，休战延长六个月至7月10日（原为1月10日）；中国商务部12月24日确认美方公告。AP称中方已表示若美方不收手将报复，分析师认为稀土限制是可能工具。【更新 12月25日】Asia Times：稀土管制暂停同步延至7月10日，并继续发放稀土、镓、锗、锑、石墨通用许可；美方暂停50%规则；关税与港口费覆盖情况未核实。",
   "interpretation": "移除1月10日悬崖，与Trump对芯片法案的犹豫同时出现，说明白宫倾向把芯片管制作为谈判筹码。",
   "so_what": "出口链客户的贸易融资与供应链融资可按六个月期限续作；提前备货形成的库存可用ABL释放现金。",
   "watch": [
@@ -54,6 +729,12 @@
     "url": "https://scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce",
     "date": "2026-12-24",
     "type": "media"
+   },
+   {
+    "name": "Asia Times：US-China trade truce extension dispels fears of rare earth ban（转述 CBS News）",
+    "url": "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/",
+    "date": "2026-12-24",
+    "type": "media"
    }
   ],
   "indicators": []
@@ -83,9 +764,9 @@
    "ai-regulation"
   ],
   "verification": "media",
-  "title": "Trump对芯片出口管制法案说“We'll see”，可能遭pocket veto",
+  "title": "Trump对芯片出口管制法案说“We'll see”（12月24日已改口称将签署）",
   "summary": "Trump警告法案可能引发大规模贸易战；10天期限与国会1月3日结束可能使法案失效。",
-  "facts": "Tech Times：参议院一致同意通过S.6088 Export Controls Modernization Act of 2026，众议院331-0。Trump称正在研究法案，被问是否签署时说“We'll see”；WSJ（经QUE）称其警告法案“likely cause a large-scale trade war, and worse”。总统有10天（不含周日）；若送达较晚，期限可能落在国会1月3日结束之后，形成pocket veto（Senate pro forma会议能否阻止有争议）。送达日期未核实。",
+  "facts": "Tech Times：参议院一致同意通过S.6088 Export Controls Modernization Act of 2026，众议院331-0。Trump称正在研究法案，被问是否签署时说“We'll see”；WSJ（经QUE）称其警告法案“likely cause a large-scale trade war, and worse”。总统有10天（不含周日）；若送达较晚，期限可能落在国会1月3日结束之后，形成pocket veto（Senate pro forma会议能否阻止有争议）。送达日期未核实。 【更新 12月25日】Trump 12月24日在CBS电话采访中称“I'm going to sign it”“I'm not going to do a veto”（Asia Times转述）；Reuters：法案12月21日送达，期限1月1日。见 e-2026-12-25-trump-will-sign-chip-bill。",
   "interpretation": "芯片股的“法律锁死”风险下降，但不确定性延续到1月初；Nvidia当日+4.36%。",
   "so_what": "Semis与设备客户对华收入预测需准备“法案生效/失效”双情景。",
   "watch": [
@@ -117,6 +798,12 @@
     "name": "WSJ（标题）：Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUVOZTlBMGwzRHczaTkyTktxMHBaT09nR3pSMi1tUHI0STRRRXFpS3R0UHl6RzJROUtRSUptcDJrb05xSXpHTzFncDZycjFRWEx4NDhqcTJzR1pJWnIySFY0NWJqTk1Rd0htV2Y0a1psZUczVFQ3SERWUHJELVBLVWYxX1o4OUFucUhfREdTVEo2cFBEUG9oX1JQWTBVU1lpbGc?oc=5",
     "date": "2026-12-23",
+    "type": "media"
+   },
+   {
+    "name": "Asia Times：US-China trade truce extension dispels fears of rare earth ban（转述 CBS News）",
+    "url": "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/",
+    "date": "2026-12-24",
     "type": "media"
    }
   ],
@@ -950,7 +1637,7 @@
   "verification": "media",
   "title": "芯片出口管制法案过两院送交 Trump：位置验证、禁售 Blackwell",
   "summary": "AP：众议院12月21日331-0通过98页法案，参议院周末一致通过；ASML 警告可能限制其在华设备维护。",
-  "facts": "AP（12月21日）：众议院331-0通过；参议院周末一致通过；送交Trump签署。条款：出口芯片须带位置验证技术；提高处罚并延长追诉时效；与盟友协调半导体设备管制；对华批准须通知国会；Rep. Meeks称禁止向中国出售Blackwell。CNBC（12月22日）：ASML警告立法可能限制其在华维护设备（CNBC链接标注MATCH Act，是否同一法案未核实）。法案名称与门槛未核实。 更新（12月24日）：Trump称“We'll see”，警告可能引发大规模贸易战；法案可能遭pocket veto（Tech Times）。见 e-2026-12-24-trump-chip-bill-doubt。",
+  "facts": "AP（12月21日）：众议院331-0通过；参议院周末一致通过；送交Trump签署。条款：出口芯片须带位置验证技术；提高处罚并延长追诉时效；与盟友协调半导体设备管制；对华批准须通知国会；Rep. Meeks称禁止向中国出售Blackwell。CNBC（12月22日）：ASML警告立法可能限制其在华维护设备（CNBC链接标注MATCH Act，是否同一法案未核实）。法案名称与门槛未核实。 更新（12月24日）：Trump称“We'll see”，警告可能引发大规模贸易战；法案可能遭pocket veto（Tech Times）。见 e-2026-12-24-trump-chip-bill-doubt。 【更新 12月25日】Trump 12月24日称将签署、不会否决（CBS 经 Asia Times）。",
   "interpretation": "位置验证把合规成本压到每颗芯片；国会通知限制以芯片换贸易让步；若覆盖设备维护，冲击扩展到ASML、Lam、AMAT、KLA的高毛利在华服务收入。",
   "so_what": "Semis与设备客户重估对华服务收入；服务器OEM与分销商关注合规成本与库存认证对营运资金的影响。",
   "watch": [

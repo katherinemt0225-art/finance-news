@@ -485,13 +485,13 @@
    "fedfunds"
   ],
   "latest": {
-   "period": "2026-12-23 结算",
-   "actual": "4.867%",
+   "period": "2026-12-24 收盘",
+   "actual": "4.85%",
    "consensus": "—",
-   "previous": "4.85%（12月22日官方）",
-   "surprise": "+1.5bps（PCE 后）",
-   "released": "2026-12-23",
-   "source": "Newsquawk（经 ZeroHedge）；前值 U.S. Treasury（本站 market.json）"
+   "previous": "4.86%（12月23日官方）",
+   "surprise": "−1bp",
+   "released": "2026-12-24",
+   "source": "OrientInk（newsletter）；前值 U.S. Treasury（本站 market.json）"
   },
   "next": null
  },
@@ -530,13 +530,13 @@
    "ust2y"
   ],
   "latest": {
-   "period": "2026-12-23 结算",
-   "actual": "5.028%",
+   "period": "2026-12-24 收盘",
+   "actual": "5.04%",
    "consensus": "—",
-   "previous": "5.02%（12月22日官方）",
-   "surprise": "+0.8bps；AP 称12月24日亚洲时段约5.01%",
-   "released": "2026-12-23",
-   "source": "Newsquawk（经 ZeroHedge）；AP"
+   "previous": "5.03%（12月23日官方）",
+   "surprise": "+1bp；10s2s 19bp",
+   "released": "2026-12-24",
+   "source": "OrientInk（newsletter）；前值 U.S. Treasury"
   },
   "next": null
  },
@@ -997,13 +997,13 @@
    "wti"
   ],
   "latest": {
-   "period": "2026-12-24 亚洲时段",
-   "actual": "$87.81",
+   "period": "2026-12-24 收盘",
+   "actual": "$88.22",
    "consensus": "—",
-   "previous": "12月23日结算 $88.45（Newsquawk；QUE 记 $90.65，冲突）",
-   "surprise": "−0.7%",
+   "previous": "$90.65（12月23日，Yahoo/QUE 口径）",
+   "surprise": "−2.68%；月内 −7.78%",
    "released": "2026-12-24",
-   "source": "AP；Newsquawk；QUE.com"
+   "source": "OrientInk；本站 market.json"
   },
   "next": null
  },
@@ -1039,13 +1039,13 @@
    "brent"
   ],
   "latest": {
-   "period": "2026-12-23 结算（2月合约）",
-   "actual": "$81.29",
+   "period": "2026-12-24 收盘",
+   "actual": "$80.93",
    "consensus": "—",
-   "previous": "$84.34（12月22日）",
-   "surprise": "−$3.05（−3.6%）；Trump 排除即时对伊军事行动、库存增加",
-   "released": "2026-12-23",
-   "source": "Newsquawk、QUE.com"
+   "previous": "$81.29（12月23日结算）",
+   "surprise": "−0.44%",
+   "released": "2026-12-24",
+   "source": "OrientInk；Yahoo"
   },
   "next": null
  },
@@ -1084,12 +1084,12 @@
    "dxy"
   ],
   "latest": {
-   "period": "2026-12-23 15:51 London",
-   "actual": "1.2736",
+   "period": "2026-12-24 15:45 London",
+   "actual": "1.2803",
    "consensus": "—",
-   "previous": "1.2778（12月22日）",
-   "surprise": "−0.3%；美元在 PCE 后走强",
-   "released": "2026-12-23",
+   "previous": "1.2736（12月23日）",
+   "surprise": "+0.5%；美元回落",
+   "released": "2026-12-24",
    "source": "Yahoo Finance delayed（本站 market.json）"
   },
   "next": null
@@ -1126,13 +1126,13 @@
    "gbpusd"
   ],
   "latest": {
-   "period": "2026-12-23 收盘",
-   "actual": "106.34",
+   "period": "2026-12-24 收盘",
+   "actual": "106.06",
    "consensus": "—",
-   "previous": "106.16（12月21日，本站）",
-   "surprise": "+0.21%（QUE）",
-   "released": "2026-12-23",
-   "source": "QUE.com；本站 market.json 快照 106.42"
+   "previous": "106.34（12月23日）",
+   "surprise": "−0.29%；月内 +1.60%",
+   "released": "2026-12-24",
+   "source": "OrientInk（newsletter）"
   },
   "next": null
  },
@@ -1211,12 +1211,12 @@
   ],
   "related": [],
   "latest": {
-   "period": "2026-12-23 15:36 London（盘中）",
-   "actual": "16.92",
+   "period": "2026-12-24 15:30 London（盘中）",
+   "actual": "15.12",
    "consensus": "—",
-   "previous": "17.00（12月21日）",
-   "surprise": "−0.5%；美股反弹",
-   "released": "2026-12-23",
+   "previous": "16.92（12月23日盘中快照）",
+   "surprise": "下降；Yahoo 行情条称收盘14.82（未核实）",
+   "released": "2026-12-24",
    "source": "Yahoo Finance delayed（本站 market.json）"
   },
   "next": null

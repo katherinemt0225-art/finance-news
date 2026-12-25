@@ -1,5 +1,72 @@
 [
  {
+  "date": "2026-12-25",
+  "title": "Market & AI Intelligence Report",
+  "subtitle": "2026年12月25日｜星期五（圣诞节）｜09:00 UK Time · 覆盖 12月24日早—12月25日早",
+  "file": "briefings/2026-12-25.html",
+  "headline": "Trump改口称将签署芯片法案、北京警告反制 × 美股平安夜续涨但SOX −0.9% × Ares以约100%溢价私有化XPLR × GENIUS州级稳定币规则落地",
+  "regime": {
+   "label": "风险偏好延续，政策风险从“是否立法”转向“如何执行与反制”",
+   "basis": "Interpretation（基于报告事实，非模型打分；美股收盘来自 newsletter 转述）",
+   "evidence": [
+    "Trump称“I'm going to sign it”、不会否决（CBS 经 Asia Times）",
+    "Dow +0.86%至50,539、S&P +0.71%；三大指数连续第二周上涨（OrientInk）",
+    "SOX −0.90%，30只成分股仅4只上涨",
+    "中国外交部警告“resolute countermeasures”；Reuters称北京考虑稀土限制",
+    "Brent −2.68%至$88.22，DXY −0.29%"
+   ]
+  },
+  "missed": [
+   "Trump称将签署S.6088芯片出口管制法案，“I'm not going to do a veto”；期限1月1日",
+   "中国外交部警告反制；休战延期内容：稀土管制暂停同步延至7月10日（Asia Times）",
+   "美股平安夜：Dow 50,539（+0.86%）、S&P 7,430.93（+0.71%）、Nasdaq +0.63%；SOX −0.90%",
+   "Ares以每单位$11收购XPLR Infrastructure（溢价约100%），$19亿TLB",
+   "美财政部GENIUS Act最终规则：$100亿以下发行人可选州级监管，12个月安全港",
+   "Goldman 2027展望：Fed 1月加息为最后一次；Goldman收购TMAP控股权（约$4.49亿）",
+   "BoJ与三大行测试央行货币区块链结算",
+   "HKMA要求银行节日期间保持网络安全戒备",
+   "人民币走强：USD/CNY 6.6683；Reuters称美元录得2022年以来最好年份",
+   "ECB Stournaras称可能暂停加息；FTSE 100结束两周连跌"
+  ],
+  "banking": [
+   {
+    "sector": "Semis & Memory",
+    "change": "Trump称将签署芯片法案；SOX −0.9%",
+    "opportunity": "营运资金额度重设、FX对冲调整",
+    "risk": "存储与设备链对华收入下修；150天盟友对齐"
+   },
+   {
+    "sector": "Industrials & Manufacturing / 稀土依赖",
+    "change": "中方警告反制，稀土限制可能成为工具",
+    "opportunity": "ABL支持提前备货；替代供应商的供应链融资",
+    "risk": "磁材供应中断；库存估值波动"
+   },
+   {
+    "sector": "Power & Utilities",
+    "change": "Ares以约100%溢价私有化XPLR；$19亿TLB",
+    "opportunity": "TLB组织与分销、利率对冲、并网资产融资",
+    "risk": "FERC/州监管审批延迟"
+   },
+   {
+    "sector": "FIG / 稳定币",
+    "change": "GENIUS州级规则；BoJ央行货币上链试点",
+    "opportunity": "储备托管、运营账户、代币化存款互通",
+    "risk": "州级监管差异带来的合规风险"
+   },
+   {
+    "sector": "FIG / 网络安全",
+    "change": "HKMA节日戒备；BofA加码AI防御",
+    "opportunity": "付款验证与欺诈防范工具",
+    "risk": "节日期间支付指令篡改"
+   }
+  ],
+  "knowledge": {
+   "term": "Go-shop",
+   "zh": "寻购期",
+   "text": "并购协议签署后，允许目标公司在一段时间内（XPLR 交易为45天）主动向其他潜在买方征集更高报价的条款。若出现更优报价，目标公司可以较低的分手费终止原协议。它常见于管理层或关联方参与、或溢价存在争议的交易，用来证明董事会已尽到“取得最佳价格”的责任。对贷款人，go-shop 期间意味着交易对手和融资结构仍可能变化。"
+  }
+ },
+ {
   "date": "2026-12-24",
   "title": "Market & AI Intelligence Report",
   "subtitle": "2026年12月24日｜星期四｜09:00 UK Time · 覆盖 12月23日早—12月24日早",
