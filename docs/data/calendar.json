@@ -467,7 +467,7 @@
   "prev": "—",
   "consensus": "—",
   "why": "两院已通过（众议院12月21日331-0）；位置验证、禁售 Blackwell、对华批准须通知国会",
-  "status": "已更新：Trump 12月24日称“I'm going to sign it”、不会否决（CBS 经 Asia Times）；Reuters 称12月21日送达、期限1月1日；正式签署待确认"
+  "status": "已更新：Trump 12月27日称不签署但不否决，1月1日成为法律（ABC、Euronews）"
  },
  {
   "date": "2026-12-23",
@@ -528,7 +528,19 @@
   "prev": "—",
   "consensus": "SMM 报道2,000亿元",
   "why": "年末流动性",
-  "status": "预计（SMM，未核实）"
+  "status": "已过日期：规模未核实"
+ },
+ {
+  "date": "2026-12-27",
+  "time": "01:30",
+  "country": "CN",
+  "type": "Economic data",
+  "event": "中国1–11月规模以上工业企业利润",
+  "importance": "Medium",
+  "prev": "1–10月 +16.0%；10月 +20.1%",
+  "consensus": "未入库",
+  "why": "制造业利润与出口链",
+  "status": "已公布：1–11月 +14.8%；11月 +4.9%（Trading Economics）"
  },
  {
   "date": "2026-12-28",
@@ -540,7 +552,7 @@
   "prev": "—",
   "consensus": "—",
   "why": "7-2投票后下一次加息时点",
-  "status": "Confirmed（investingLive）"
+  "status": "按日程发布：内容未核实"
  },
  {
   "date": "2026-12-28",
@@ -552,7 +564,31 @@
   "prev": "—",
   "consensus": "—",
   "why": "交易条款、分手费与 go-shop 细节",
-  "status": "预计（XPLR 新闻稿）"
+  "status": "已过日期：是否提交未核实"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "",
+  "country": "HK",
+  "type": "Operating data",
+  "event": "英国（Boxing Day 补假）、香港休市；美股、日股、A股交易",
+  "importance": "Low",
+  "prev": "—",
+  "consensus": "—",
+  "why": "年末流动性；美股三天后首个交易日",
+  "status": "已发生（香港休市按公众假期惯例，HKEX 公告未核实）"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "",
+  "country": "US",
+  "type": "Policy",
+  "event": "美股假期后首个交易日：定价 Trump 不签芯片法案与对华农产品订单“DEAD”",
+  "importance": "High",
+  "prev": "—",
+  "consensus": "—",
+  "why": "SOX、农业与农机股",
+  "status": "预计"
  },
  {
   "date": "2026-12-29",
@@ -567,6 +603,42 @@
   "status": "预计（时间按常规）"
  },
  {
+  "date": "2026-12-29",
+  "time": "14:00",
+  "country": "US",
+  "type": "Economic data",
+  "event": "US Case-Shiller 房价指数（10月，本周，日期待确认）",
+  "importance": "Medium",
+  "prev": "未入库",
+  "consensus": "未入库",
+  "why": "高按揭利率下的房价",
+  "status": "预计（Trading Economics 一周前瞻）"
+ },
+ {
+  "date": "2026-12-30",
+  "time": "",
+  "country": "EU",
+  "type": "Economic data",
+  "event": "西班牙12月 CPI 初值（日期待确认）",
+  "importance": "Medium",
+  "prev": "4.0%（11月）",
+  "consensus": "未入库",
+  "why": "欧元区首个12月通胀读数",
+  "status": "预计（Trading Economics）"
+ },
+ {
+  "date": "2026-12-30",
+  "time": "",
+  "country": "JP",
+  "type": "Economic data",
+  "event": "日本11月工业生产 / 零售销售（本周，日期待确认）",
+  "importance": "Medium",
+  "prev": "未入库",
+  "consensus": "工业生产 +1.3%；零售 +2.7% y/y（Trading Economics）",
+  "why": "BoJ 下一次加息时点",
+  "status": "预计"
+ },
+ {
   "date": "2026-12-30",
   "time": "19:00",
   "country": "US",
@@ -576,20 +648,32 @@
   "prev": "—",
   "consensus": "—",
   "why": "2027年加息路径的内部分歧",
-  "status": "Confirmed（FourWeekMBA 引 Fed 日历）",
+  "status": "Confirmed（Fed 日历；Trading Economics：周三发布）",
   "indicator": "fedfunds"
+ },
+ {
+  "date": "2026-12-31",
+  "time": "",
+  "country": "US",
+  "type": "Economic data",
+  "event": "US Chicago PMI（12月，日期待确认）",
+  "importance": "Medium",
+  "prev": "未入库",
+  "consensus": "未入库",
+  "why": "年末制造业景气",
+  "status": "预计（Trading Economics）"
  },
  {
   "date": "2026-12-31",
   "time": "01:30",
   "country": "CN",
   "type": "Economic data",
-  "event": "中国12月官方制造业 PMI（按惯例，日期待确认）",
-  "importance": "Medium",
+  "event": "中国12月官方制造业 / 非制造业 PMI",
+  "importance": "High",
   "prev": "未入库",
-  "consensus": "未入库",
+  "consensus": "制造业49.4；非制造业49.7（Trading Economics）",
   "why": "休战延期后的出口订单",
-  "status": "预计（日期待确认）",
+  "status": "预计",
   "indicator": "pmi"
  },
  {
@@ -609,24 +693,24 @@
   "time": "",
   "country": "US",
   "type": "Policy",
-  "event": "芯片出口管制法案（S.6088）签署期限",
+  "event": "芯片出口管制法案（Export Controls Modernization Act of 2026）未经签字成为法律",
   "importance": "High",
   "prev": "—",
-  "consensus": "Trump 称将签署",
+  "consensus": "Trump 12月27日称不签也不否决",
   "why": "法案生效；中方可能稀土反制",
-  "status": "预计（Reuters：12月21日送达，期限1月1日）"
+  "status": "预计生效（Euronews）；中方：推动实施即反制"
  },
  {
   "date": "2027-01-03",
   "time": "",
   "country": "US",
   "type": "Policy",
-  "event": "第119届国会任期结束；芯片出口管制法案（S.6088）签署期限可能终点",
+  "event": "第119届国会任期结束，第120届国会开始（民主党掌控两院）",
   "importance": "High",
   "prev": "—",
   "consensus": "—",
   "why": "新国会民主党掌控两院；芯片法案已无 pocket veto 预期",
-  "status": "Trump 12月24日称将签署（CBS 经 Asia Times）；签署期限为1月1日（Reuters）"
+  "status": "Confirmed；芯片法案将于1月1日未经签字生效，新国会关注执行监督"
  },
  {
   "date": "2027-01-05",
@@ -677,6 +761,18 @@
   "consensus": "—",
   "why": "消费电子、AI 硬件",
   "status": "Confirmed"
+ },
+ {
+  "date": "2027-01-06",
+  "time": "",
+  "country": "JP",
+  "type": "Policy",
+  "event": "SBI/Startale 日元稳定币 JPYSC 在 Ethereum 上线",
+  "importance": "Low",
+  "prev": "—",
+  "consensus": "—",
+  "why": "日本受监管稳定币与代币化支付",
+  "status": "已宣布（cryptonews）"
  },
  {
   "date": "2027-01-08",

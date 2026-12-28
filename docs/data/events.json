@@ -1,6 +1,689 @@
 [
  {
   "companies": [
+   "Nvidia"
+  ],
+  "sectors": [
+   "Semis & Memory",
+   "AI"
+  ],
+  "themes": [
+   "ai-regulation",
+   "global-trade"
+  ],
+  "indicators": [],
+  "watch": [
+   "今日美股开盘SOX与农业股表现",
+   "商务部执行规则",
+   "新国会监督动作"
+  ],
+  "chain": [
+   "Trump不签不否决",
+   "1月1日成为法律",
+   "执行可能偏松",
+   "中方反制与“实施”挂钩",
+   "半导体与农业链"
+  ],
+  "published": "2026-12-28",
+  "regions": [
+   "US",
+   "CN"
+  ],
+  "verification": "media",
+  "id": "e-2026-12-28-chip-law-without-signature",
+  "date": "2026-12-27",
+  "importance": 5,
+  "category": "Policy",
+  "market": "Policy",
+  "geography": "US",
+  "title": "Trump称不签署芯片出口管制法案，但不否决，法案1月1日成为法律",
+  "summary": "Trump 12月27日发文：“I am not going to sign the Export Controls Modernization Act of 2026”，但“will allow this misguided Legislation to move forward”；Euronews称1月1日生效。",
+  "facts": "ABC（12月27日）：Trump周日社交媒体发文，不签署但允许法案推进；称法案“does serious damage to our relationship with China”，会加快中国本土芯片生产并伤害美国农民；ABC称这是“a reversal”（平安夜曾称会签）。Euronews（12月28日）：法案1月1日成为法律，为Trump两届任期第三部未经签字生效的法案；Trump称“We already have Legislation that gives us the powers necessary”。内容（ABC）：restricted芯片（含Blackwell）对华禁止发许可；covered芯片（含H200）提前15天通知国会后可出口；限制经云服务商获取算力；追踪出口的先进AI芯片。",
+  "interpretation": "法律效果与签署相同，但总统公开否定并称已有足够权力，执行（许可审批、盟友对齐）可能偏松；新国会（1月3日起民主党掌控两院）可能以监督和追加立法收紧执行。",
+  "so_what": "Semis客户：法律基准不变，执行分化加大；H200类仍有对华出口通道。农业与农机客户需关注对华采购风险。",
+  "sources": [
+   {
+    "name": "ABC News：Trump says he won't sign chip export control bill but will let it become law",
+    "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+    "date": "2026-12-27",
+    "type": "media"
+   },
+   {
+    "name": "Euronews：Trump refuses to sign chip export controls but lets them become law",
+    "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
+    "date": "2026-12-28",
+    "type": "media"
+   }
+  ]
+ },
+ {
+  "companies": [],
+  "sectors": [
+   "Semis & Memory"
+  ],
+  "themes": [
+   "global-trade",
+   "ai-regulation"
+  ],
+  "indicators": [],
+  "watch": [
+   "商务部具体反制",
+   "稀土出口许可审批节奏",
+   "对美贸易调查结果"
+  ],
+  "chain": [
+   "法案1月1日生效",
+   "中方“实施即反制”",
+   "稀土许可/农产品采购工具",
+   "工业供应链"
+  ],
+  "published": "2026-12-28",
+  "regions": [
+   "CN",
+   "US"
+  ],
+  "verification": "media",
+  "id": "e-2026-12-28-china-mfa-implementation-countermeasures",
+  "date": "2026-12-28",
+  "importance": 4,
+  "category": "Policy",
+  "market": "Policy",
+  "geography": "CN",
+  "title": "外交部毛宁：敦促美方不要推动芯片法案实施，否则坚决反制",
+  "summary": "毛宁称法案“严重偏离两国元首达成的重要共识”，敦促美方不要推动实施，否则中方将坚决采取反制措施（SMM转述）；截至12月28日未宣布具体措施。",
+  "facts": "SMM（12月28日15:27北京时间）：外交部发言人毛宁在例行记者会上称各方已对法案表达反对和关切；法案严重偏离两国元首共识；敦促美方不要推动实施，否则坚决反制。Storm Media：北京截至12月28日未宣布具体反制，也未确认停止购买美国农产品。",
+  "interpretation": "反制条件从“签署”变为“推动实施”，给北京留出观察执行力度的时间；分析假设：更可能采取针对特定企业或用途的稀土许可收紧，而非取消休战中的稀土管制暂停。",
+  "so_what": "稀土依赖的制造业客户维持6–12个月库存与替代来源检查。",
+  "sources": [
+   {
+    "name": "SMM：Trump says he won't sign the related chip bill, Foreign Ministry responds",
+    "url": "https://news.metal.com/newscontent/2FBCLINDHBEN6HIKYGZIZWHIGNSSXZL4AIESPJY-trump-says-he-wont-sign-the-related-chip-bill-foreign-ministry-responds",
+    "date": "2026-12-28",
+    "type": "media"
+   },
+   {
+    "name": "Storm Media：Trump Lets US Chip Curbs Become Law, Says China Farm Deal Is Now Dead（转述 AP）",
+    "url": "https://world.storm.mg/articles/1194894",
+    "date": "2026-12-28",
+    "type": "media"
+   }
+  ]
+ },
+ {
+  "companies": [
+   "Deere"
+  ],
+  "sectors": [
+   "Consumer & Retail"
+  ],
+  "themes": [
+   "global-trade"
+  ],
+  "indicators": [],
+  "watch": [
+   "USDA每周出口销售对华数据",
+   "CBOT大豆价格",
+   "中方是否正式确认"
+  ],
+  "chain": [
+   "芯片法案生效",
+   "对华农产品采购暂停（Trump称）",
+   "大豆/小麦库存积压",
+   "农业与农机信用"
+  ],
+  "published": "2026-12-28",
+  "regions": [
+   "US",
+   "CN"
+  ],
+  "verification": "reported",
+  "id": "e-2026-12-28-trump-china-farm-deal-dead",
+  "date": "2026-12-27",
+  "importance": 4,
+  "category": "Policy",
+  "market": "Commodities",
+  "geography": "US",
+  "title": "Trump称中国增购美国农产品的计划“DEAD”，北京未确认",
+  "summary": "Trump称中国原本准备增购美国大豆、小麦等，“Now, all of that is DEAD”，归咎于芯片法案；未给出证据，北京未确认。",
+  "facts": "Storm Media转述AP：Trump称中国原本准备增购美国大豆、小麦及其他作物，“Now, all of that is DEAD”；未说明机制和证据；中国驻美使馆未立即回应AP。背景：中方此前承诺本作物年度至少采购2,500万吨美国大豆（Investing.com）；USDA 12月22日报告显示私人出口商另向中国销售20.4万吨。是否已完成承诺：无官方数据。",
+  "interpretation": "采购承诺是休战中最容易被悄悄收回的条款，不需要公告；Trump把损失归咎于国会，也为与北京的下一轮谈判留余地。",
+  "so_what": "农产品出口商与ABL客户需关注库存估值与订单取消风险；advance rate与估值频率需重新检查（分析假设）。",
+  "sources": [
+   {
+    "name": "Storm Media：Trump Lets US Chip Curbs Become Law, Says China Farm Deal Is Now Dead（转述 AP）",
+    "url": "https://world.storm.mg/articles/1194894",
+    "date": "2026-12-28",
+    "type": "media"
+   },
+   {
+    "name": "Euronews：Trump refuses to sign chip export controls but lets them become law",
+    "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
+    "date": "2026-12-28",
+    "type": "media"
+   }
+  ]
+ },
+ {
+  "companies": [
+   "Kioxia",
+   "Advantest",
+   "Tokyo Electron",
+   "Fujikura",
+   "Nichirei",
+   "SMFG"
+  ],
+  "sectors": [
+   "Semis & Memory",
+   "Data Centres"
+  ],
+  "themes": [
+   "ai-regulation"
+  ],
+  "indicators": [],
+  "watch": [
+   "美股开盘SOX",
+   "盟友设备管制对齐进度"
+  ],
+  "chain": [
+   "芯片法案成为法律",
+   "日本设备/存储承压",
+   "连接/电缆受益"
+  ],
+  "published": "2026-12-28",
+  "regions": [
+   "INTL"
+  ],
+  "verification": "media",
+  "id": "e-2026-12-28-nikkei-chip-stocks-fall",
+  "date": "2026-12-28",
+  "importance": 3,
+  "category": "Markets",
+  "market": "Secondary Market",
+  "geography": "INTL",
+  "mover": {
+   "name": "Nikkei 225",
+   "move": "−0.53%",
+   "note": "59,926.33（01:48 GMT）；Kioxia −2.23%"
+  },
+  "title": "日经225跌0.53%，芯片设备与存储股领跌",
+  "summary": "Reuters：12月28日01:48 GMT日经−0.53%至59,926.33，Topix −0.19%至3,903.55；Kioxia、Advantest、Tokyo Electron下跌，Fujikura上涨。",
+  "facts": "Kioxia −2.23%、Recruit −1.62%、Advantest −1.18%、Fast Retailing −0.77%、Tokyo Electron −0.76%；Fujikura +1.75%、Furukawa Electric +0.63%；Nichirei +12.78%（Oasis考虑要约收购）；SMFG +0.75%、MUFG +0.36%。Sumitomo Mitsui Trust AM上野裕之：投资者权衡行业前景不确定性后卖出芯片股。12月25日日经收60,245.04（本站快照）。",
+  "interpretation": "受管制约束的对华设备与存储被卖出，数据中心连接与电力相关股被买入，是AI链内部的切换。",
+  "so_what": "日本设备链客户面临盟友对齐条款的执行风险。",
+  "sources": [
+   {
+    "name": "Business Recorder 刊 Reuters：Japan's Nikkei falls on chip industry worries",
+    "url": "https://www.brecorder.com/news/40455616/japans-nikkei-falls-on-chip-industry-worries",
+    "date": "2026-12-28",
+    "type": "media"
+   }
+  ]
+ },
+ {
+  "companies": [],
+  "sectors": [],
+  "themes": [
+   "global-trade"
+  ],
+  "indicators": [],
+  "watch": [
+   "12月31日官方PMI（预期制造业49.4）",
+   "新出口订单"
+  ],
+  "chain": [
+   "11月利润放缓",
+   "电子与资源驱动",
+   "出口摩擦风险",
+   "PMI检验"
+  ],
+  "published": "2026-12-28",
+  "regions": [
+   "CN"
+  ],
+  "verification": "media",
+  "id": "e-2026-12-27-china-industrial-profits-nov",
+  "date": "2026-12-27",
+  "importance": 4,
+  "category": "Macro",
+  "market": "Macro",
+  "geography": "CN",
+  "title": "中国1–11月工业企业利润+14.8%，11月单月放缓至+4.9%",
+  "summary": "1–11月利润7.45万亿元，同比+14.8%（1–10月+16.0%）；11月单月+4.9%（10月+20.1%）；电子行业利润翻倍。",
+  "facts": "Trading Economics（12月27日，引国家统计局）：1–11月7.45万亿元，+14.8%；11月+4.9%，10月+20.1%。国有+12.1%、股份制+19.6%、私营+8.8%；采矿+38.3%、制造+16.4%、公用事业−17.6%；计算机通信电子+100.0%、有色冶炼+62.4%、煤炭+61.0%、化工+47.2%。预期：未核实。",
+  "interpretation": "利润增长集中于电子（AI硬件出口）与上游资源；私营企业偏弱。若芯片与农产品摩擦压低出口，电子这台发动机首先受影响。",
+  "so_what": "对中国制造业客户：利润分化加大，授信需区分电子/资源与中下游。",
+  "sources": [
+   {
+    "name": "Trading Economics：China Industrial Profits Rise 14.8% YoY in Jan-Nov",
+    "url": "https://tradingeconomics.com/china/corporate-profits/news/612632",
+    "date": "2026-12-27",
+    "type": "media"
+   }
+  ]
+ },
+ {
+  "companies": [
+   "ICBC",
+   "Agricultural Bank of China"
+  ],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "indicators": [],
+  "watch": [
+   "10年期国债收益率",
+   "1月LPR"
+  ],
+  "chain": [
+   "收益率下滑",
+   "央行提示风险",
+   "降息门槛提高",
+   "财政注资→信贷"
+  ],
+  "published": "2026-12-28",
+  "regions": [
+   "CN"
+  ],
+  "verification": "reported",
+  "id": "e-2026-12-25-pboc-bond-risks-capital-injection",
+  "date": "2026-12-25",
+  "importance": 3,
+  "category": "Banking",
+  "market": "Rates",
+  "geography": "CN",
+  "title": "人民银行提示债市风险；工行、农行完成合计2,600亿元定增",
+  "summary": "Bloomberg标题：人民银行在收益率下滑后提示债市风险；BigGo标题：工行、农行完成合计2,600亿元定向增发，财政部主导注资。",
+  "facts": "Bloomberg 12月25日标题：China’s Central Bank Flags Bond-Market Risks After Yields Slide；China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow。上证12月25日收3,557.74（−0.72%，本站快照）。BigGo Finance标题：工行、农行完成2,600亿元定增，财政部主导完成注资。收益率水平与各行金额：未核实。",
+  "interpretation": "央行防止银行与理财在长久期债券上过度集中，降息门槛提高；宽松更可能通过财政与大行注资后的信贷扩张实现。",
+  "so_what": "中资大行资本充足率提升，2027年信贷投放与对公让利空间扩大。",
+  "sources": [
+   {
+    "name": "Bloomberg（标题）：China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+    "url": "https://www.bloomberg.com/",
+    "date": "2026-12-25",
+    "type": "media"
+   },
+   {
+    "name": "BigGo Finance（标题）：ICBC, Agricultural Bank of China complete 260 billion yuan private placements",
+    "url": "https://finance.biggo.com/",
+    "date": "2026-12-25",
+    "type": "media"
+   }
+  ]
+ },
+ {
+  "companies": [
+   "JPMorgan",
+   "SBI",
+   "Startale"
+  ],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "themes": [
+   "digital-infrastructure"
+  ],
+  "indicators": [],
+  "watch": [
+   "JPYSC 1月6日上线",
+   "日本大行是否接入Kinexys"
+  ],
+  "chain": [
+   "BoJ上链测试",
+   "Kinexys进入日本",
+   "JPYSC上线",
+   "代币化存款互通"
+  ],
+  "published": "2026-12-28",
+  "regions": [
+   "INTL"
+  ],
+  "verification": "reported",
+  "id": "e-2026-12-25-jpm-kinexys-japan-jpysc",
+  "date": "2026-12-25",
+  "importance": 3,
+  "category": "Banking Product",
+  "market": "Banking",
+  "geography": "INTL",
+  "title": "JPMorgan Kinexys向日本银行开放；日元稳定币JPYSC 1月6日上线",
+  "summary": "Yahoo Finance标题：JPMorgan向日本银行开放Kinexys区块链支付；SBI与Startale的JPYSC将于1月6日在Ethereum上线。",
+  "facts": "Yahoo Finance（12月25日，标题）：JPMorgan Chase Opens Kinexys Blockchain Payments To Banks In Japan（参与银行未核实）。cryptonews（12月26日）：SBI与Startale将于1月6日在Ethereum推出日元稳定币JPYSC；Cryptonomist称届时可向SBI VC Trade以外的钱包转账。Startup Fortune标题：韩国央行2027年计划支持存款代币、未纳入稳定币。",
+  "interpretation": "日本同时出现央行货币上链测试、外资银行代币化支付网络与受监管日元稳定币；亚洲监管共识是存款代币为主干、稳定币为补充。",
+  "so_what": "有日本业务的企业客户可考虑代币化网络做日元/美元实时跨境调拨。",
+  "sources": [
+   {
+    "name": "Yahoo Finance（标题）：JPMorgan Chase (JPM) Opens Kinexys Blockchain Payments To Banks In Japan",
+    "url": "https://finance.yahoo.com/",
+    "date": "2026-12-25",
+    "type": "media"
+   },
+   {
+    "name": "cryptonews：SBI and Startale to launch yen-backed JPYSC stablecoin on Ethereum January 6",
+    "url": "https://cryptonews.net/news/altcoins/33947692",
+    "date": "2026-12-26",
+    "type": "media"
+   },
+   {
+    "name": "Startup Fortune（标题）：Bank of Korea backs deposit tokens and leaves stablecoins out of 2027 plan",
+    "url": "https://startupfortune.com/bank-of-korea-backs-deposit-tokens-and-leaves-stablecoins-out-of-2027-plan",
+    "date": "2026-12",
+    "type": "media"
+   }
+  ]
+ },
+ {
+  "companies": [
+   "SMFG",
+   "Yes Bank"
+  ],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "themes": [],
+  "indicators": [],
+  "watch": [
+   "SMFG官方公告",
+   "RBI审批"
+  ],
+  "chain": [
+   "日本利率上升",
+   "大行利润改善",
+   "海外控股收购"
+  ],
+  "published": "2026-12-28",
+  "regions": [
+   "INTL"
+  ],
+  "verification": "reported",
+  "id": "e-2026-12-25-smfg-yes-bank-51",
+  "date": "2026-12-25",
+  "importance": 3,
+  "category": "Banking",
+  "market": "Banking",
+  "geography": "INTL",
+  "deal": {
+   "acquirer": "Sumitomo Mitsui Financial Group (SMFG)",
+   "target": "Yes Bank",
+   "value": "注资最多₹40,000 crore（报道）",
+   "status": "媒体报道，官方未确认"
+  },
+  "title": "SMFG据报拟将Yes Bank持股提高到51%以上",
+  "summary": "Business Today（12月25日）：SMFG希望将Yes Bank持股翻倍至51%以上，注资最多₹40,000 crore；SMFG股价12月28日+0.75%。",
+  "facts": "Business Today报道：SMFG拟将Yes Bank持股提高至51%以上、注资最多₹40,000 crore。Reuters（经Business Recorder）：SMFG 12月28日东京盘中+0.75%。监管审批与官方确认：未核实。",
+  "interpretation": "日本大行在本土利率上升后加快海外收购，印度是重点市场。",
+  "so_what": "跨境银行并购带来并购融资、外汇对冲与资本工具发行机会。",
+  "sources": [
+   {
+    "name": "Business Today：Japan's SMFG wants to double stake in Yes Bank to over 51 percent, infuse up to Rs 40,000 crore",
+    "url": "https://www.businesstoday.in/latest/corporate/story/japans-smfg-wants-to-double-stake-in-yes-bank-to-over-51-percent-infuse-up-to-rs-40000-crore-report-575648-2026-12-25",
+    "date": "2026-12-25",
+    "type": "media"
+   },
+   {
+    "name": "Business Recorder 刊 Reuters：Japan's Nikkei falls on chip industry worries",
+    "url": "https://www.brecorder.com/news/40455616/japans-nikkei-falls-on-chip-industry-worries",
+    "date": "2026-12-28",
+    "type": "media"
+   }
+  ]
+ },
+ {
+  "companies": [
+   "Goldman Sachs",
+   "Nvidia",
+   "SoftBank"
+  ],
+  "sectors": [
+   "AI",
+   "Semis & Memory",
+   "TMT"
+  ],
+  "themes": [
+   "ai-infrastructure-financing"
+  ],
+  "indicators": [],
+  "watch": [
+   "Goldman原文",
+   "SoftBank融资安排"
+  ],
+  "chain": [
+   "资本开支吞噬现金流",
+   "估值审视",
+   "融资转向债务/私人信贷"
+  ],
+  "published": "2026-12-28",
+  "regions": [
+   "US",
+   "INTL"
+  ],
+  "verification": "reported",
+  "id": "e-2026-12-25-goldman-ai-prove-it-2027",
+  "date": "2026-12-25",
+  "importance": 3,
+  "category": "AI / Tech",
+  "market": "Secondary Market",
+  "geography": "US",
+  "desks": [
+   "buyside"
+  ],
+  "title": "Goldman称2027年是AI“Prove-It Year”；SoftBank数据中心计划受单位IPO暂停考验",
+  "summary": "媒体标题：Goldman称AI投资将从芯片热度转向现金流审视，半导体按盈利便宜、按现金流昂贵，据称将Nvidia移出重点名单；预计电脑涨价10%、手机涨价5%。",
+  "facts": "BigGo Finance、Phemex、富途牛牛（12月25日标题）：Goldman“2027 AI Prove-It Year”；半导体约15倍P/E，但现金流估值昂贵；据称Nvidia被移出Top Picks（原文未读取）。TradingView标题：Goldman预计到2027年电脑价格+10%、智能手机+5%。Bloomberg 12月25日标题：孙正义$5,000亿数据中心计划因旗下单位IPO暂停受到考验。",
+  "interpretation": "AI链利润尚未转化为自由现金流；股权融资窗口变窄后，数据中心更依赖债务与私人信贷。",
+  "so_what": "TMT授信重点转向自由现金流与资本开支覆盖。",
+  "sources": [
+   {
+    "name": "BigGo Finance（标题）：Goldman Sachs Declares 2027 the Year AI Must \"Prove It\"",
+    "url": "https://finance.biggo.com/",
+    "date": "2026-12-25",
+    "type": "media"
+   },
+   {
+    "name": "Bloomberg（标题）：Masayoshi Son’s $500 Billion Data Center Bet Tested by Unit IPO Pause",
+    "url": "https://www.bloomberg.com/",
+    "date": "2026-12-25",
+    "type": "media"
+   }
+  ]
+ },
+ {
+  "companies": [],
+  "sectors": [
+   "TMT",
+   "AI"
+  ],
+  "themes": [
+   "ai-infrastructure-financing"
+  ],
+  "indicators": [],
+  "watch": [
+   "年末上市名单",
+   "1月IPO管道"
+  ],
+  "chain": [
+   "美国管制收紧",
+   "AI硬件企业赴港融资",
+   "香港IPO活跃"
+  ],
+  "published": "2026-12-28",
+  "regions": [
+   "HK",
+   "CN"
+  ],
+  "verification": "reported",
+  "id": "e-2026-12-28-hk-ipo-ai-supply-chain",
+  "date": "2026-12-28",
+  "importance": 3,
+  "category": "Primary Market",
+  "market": "Primary Market",
+  "geography": "HK",
+  "title": "AI供应链企业扎堆香港年末IPO；香港2026年IPO居全球第二",
+  "summary": "Bloomberg标题：AI供应链企业扎堆香港年末IPO；SCMP标题：年末收尾平静，但2026年仍居全球第二。",
+  "facts": "Bloomberg 12月28日标题（原文未读取，公司与规模未核实）；SCMP标题：Hong Kong IPO market set for quiet year-end finish, but still ranks No 2 globally for 2026；SCMP：IPO带动投行招聘潮与慈善捐款激增。恒指12月24日收22,697.41。",
+  "interpretation": "一级市场与二级市场脱节：内地AI硬件企业在美国管制收紧前加速融资。",
+  "so_what": "IPO后的现金管理、外汇兑换与跨境资金池业务。",
+  "sources": [
+   {
+    "name": "Bloomberg（标题）：AI Supply Chain Firms Crowd Hong Kong’s Year-End IPO Rush",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
+    "date": "2026-12-28",
+    "type": "media"
+   },
+   {
+    "name": "SCMP（标题）：Hong Kong IPO market set for quiet year-end finish, but still ranks No 2 globally for 2026",
+    "url": "https://www.scmp.com/business/banking-finance/article/3378828/hong-kong-ipo-market-set-quiet-year-end-finish-still-ranks-no-2-globally-2026",
+    "date": "2026-12",
+    "type": "media"
+   }
+  ]
+ },
+ {
+  "companies": [],
+  "sectors": [
+   "Energy & Resources"
+  ],
+  "themes": [],
+  "indicators": [],
+  "watch": [
+   "伊朗回应",
+   "Brent能否重回$90"
+  ],
+  "chain": [
+   "中东事件",
+   "油价风险溢价",
+   "通胀预期"
+  ],
+  "published": "2026-12-28",
+  "regions": [
+   "INTL",
+   "US"
+  ],
+  "verification": "media",
+  "id": "e-2026-12-28-mideast-hezbollah-vance-iran",
+  "date": "2026-12-28",
+  "importance": 3,
+  "category": "Commodities",
+  "market": "Commodities",
+  "geography": "INTL",
+  "title": "以色列空袭打死Hezbollah指挥官；Vance提议与伊朗直接谈判；油价上涨",
+  "summary": "Reuters：以色列空袭打死一名Hezbollah指挥官，Vance提议与伊朗直接谈判；AP标题称油价上涨、美股期货下滑。",
+  "facts": "Reuters（经Business Recorder，12月28日）报道上述两项。AP标题：Asian shares and US futures slip, while oil prices rise。具体油价：未核实；最后结算Brent $88.22（12月24日）。",
+  "interpretation": "供给风险与谈判预期方向相反，油价小幅上行；若美伊直接谈判成真，风险溢价进一步下降。",
+  "so_what": "能源客户套保窗口；欧洲/英国通胀前景受油价影响。",
+  "sources": [
+   {
+    "name": "Business Recorder 刊 Reuters：Japan's Nikkei falls on chip industry worries",
+    "url": "https://www.brecorder.com/news/40455616/japans-nikkei-falls-on-chip-industry-worries",
+    "date": "2026-12-28",
+    "type": "media"
+   },
+   {
+    "name": "AP（标题，经 WTOP）：Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+    "url": "https://wtop.com/world/2026/12/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/",
+    "date": "2026-12-28",
+    "type": "media"
+   }
+  ]
+ },
+ {
+  "companies": [
+   "Bank of India"
+  ],
+  "sectors": [
+   "Banks"
+  ],
+  "themes": [
+   "digital-infrastructure"
+  ],
+  "indicators": [],
+  "watch": [
+   "事件披露",
+   "监管回应"
+  ],
+  "chain": [
+   "节日攻击窗口",
+   "支付中断",
+   "运营风险"
+  ],
+  "published": "2026-12-28",
+  "regions": [
+   "INTL"
+  ],
+  "verification": "reported",
+  "id": "e-2026-12-25-bank-of-india-breach",
+  "date": "2026-12-25",
+  "importance": 2,
+  "category": "Banking",
+  "market": "Banking",
+  "geography": "INTL",
+  "title": "Bank of India疑似数据泄露后暂停资金转账",
+  "summary": "Bloomberg标题：Bank of India在疑似数据泄露后暂停资金转账；恢复时间未核实。",
+  "facts": "Bloomberg 12月25日标题：Bank of India Halts Fund Transfers After Suspected Data Breach。影响范围与恢复时间：未核实。",
+  "interpretation": "节日期间值守薄弱，与HKMA节日网络警示一致。",
+  "so_what": "企业客户在节日期间的付款需执行双重确认。",
+  "sources": [
+   {
+    "name": "Bloomberg（标题）：Bank of India Halts Fund Transfers After Suspected Data Breach",
+    "url": "https://www.bloomberg.com/",
+    "date": "2026-12-25",
+    "type": "media"
+   }
+  ]
+ },
+ {
+  "companies": [],
+  "sectors": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "indicators": [
+   "fedfunds",
+   "pmi"
+  ],
+  "watch": [
+   "FOMC纪要",
+   "中国PMI新出口订单"
+  ],
+  "chain": [
+   "纪要",
+   "加息路径",
+   "美元与美债"
+  ],
+  "published": "2026-12-28",
+  "regions": [
+   "US",
+   "CN",
+   "INTL"
+  ],
+  "verification": "expectation",
+  "id": "e-2026-12-28-week-ahead-fomc-minutes-pmi",
+  "date": "2026-12-28",
+  "importance": 3,
+  "category": "Macro",
+  "market": "Macro",
+  "geography": "Global",
+  "title": "本周：FOMC纪要（12月30日）、中国官方PMI（12月31日，预期49.4）",
+  "summary": "Trading Economics一周前瞻：FOMC纪要周三发布；中国制造业PMI预期49.4、非制造业49.7；日本11月工业生产预期+1.3%。",
+  "facts": "Trading Economics（12月24日）：FOMC 12月纪要（周三）；US预估商品贸易、批发库存、Case-Shiller、Dallas Fed、Chicago PMI；西班牙12月CPI初值（前值4.0%）；中国PMI预期制造业49.4、非制造业49.7；日本工业生产预期+1.3%、零售+2.7% y/y、BoJ意见摘要。",
+  "interpretation": "纪要检验“1月为最后一次加息”的叙事；PMI检验休战延期与芯片摩擦对出口订单的影响。",
+  "so_what": "年末流动性薄，数据意外可能放大波动。",
+  "sources": [
+   {
+    "name": "Trading Economics：Week Ahead - Dec 28th",
+    "url": "https://tradingeconomics.com/articles/12242026175241.htm",
+    "date": "2026-12-24",
+    "type": "media"
+   }
+  ]
+ },
+ {
+  "companies": [
    "Nvidia",
    "AMD",
    "Micron",
@@ -41,7 +724,7 @@
   ],
   "verification": "media",
   "title": "Trump改口称将签署芯片出口管制法案（S.6088），不会否决",
-  "summary": "Trump在CBS电话采访中称“I'm going to sign it”“I'm not going to do a veto”；法案12月21日送达，期限1月1日。",
+  "summary": "Trump在CBS电话采访中称“I'm going to sign it”“I'm not going to do a veto”；法案12月21日送达，期限1月1日。 【12月27日更新】Trump改称不签署但不否决，法案1月1日未经签字成为法律（ABC、Euronews）。",
   "facts": "Asia Times转述CBS：Trump称“I think it's a bill that can cause lots of problems but I'm going to sign it”，“I'm not going to do a veto”；未给出签署日期。The Hill标题称签署但“details”由他决定。Reuters Explainer：法案12月21日送达，期限1月1日；参议院计划假期简短会议防止pocket veto。法案内容：限制先进AI芯片、设备与海外算力；芯片追踪；商务部60天远程访问规则；盟友150天对齐设备管制；提高处罚。",
   "interpretation": "331-0的票数、“Nvidia scandal”和新国会民主党掌控两院让否决成本过高；但执行窗口给行政部门留下裁量空间，签署不等于最严格执行。",
   "so_what": "Semis与设备客户把基准情景切换为“法案生效”；150天盟友对齐意味着欧洲/日本设备链在2027年5月前后面临第二轮冲击。",
@@ -69,8 +752,15 @@
     "url": "https://www.forbes.com/sites/saradorn/2026/12/24/trump-reportedly-will-sign-ai-chip-control-bill-despite-reservations-as-congress-plans-much-more-action/",
     "date": "2026-12-24",
     "type": "media"
+   },
+   {
+    "name": "ABC News：Trump says he won't sign chip export control bill but will let it become law",
+    "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+    "date": "2026-12-27",
+    "type": "media"
    }
-  ]
+  ],
+  "updated": "2026-12-28"
  },
  {
   "companies": [
@@ -112,7 +802,7 @@
   ],
   "verification": "media",
   "title": "中方警告对芯片法案采取“resolute countermeasures”；稀土管制暂停已同步延至7月",
-  "summary": "外交部郭嘉昆称法案将严重损害国际贸易秩序；Reuters称北京考虑更广泛稀土限制。休战延期覆盖稀土管制暂停与通用许可。",
+  "summary": "外交部郭嘉昆称法案将严重损害国际贸易秩序；Reuters称北京考虑更广泛稀土限制。休战延期覆盖稀土管制暂停与通用许可。 【12月28日更新】毛宁：敦促美方不要推动实施，否则坚决反制；尚未宣布具体措施（SMM）。",
   "facts": "Asia Times：休战延长至2027年7月10日，覆盖釜山共识——中方继续暂停2025年10月9日宣布的稀土出口管制，并对美国最终用户发放稀土、镓、锗、锑、石墨通用许可；美方暂停“50%规则”。外交部发言人郭嘉昆称否则将“respond with resolute countermeasures”。Reuters报道北京考虑更广泛稀土出口限制，包括可能的全面禁令。关税与港口费是否包含在延期中：未核实。",
   "interpretation": "稀土暂停是休战的核心条款，也是北京回应芯片法案最直接的筹码；分析假设：更可能先针对特定企业或用途，而非全面取消暂停。",
   "so_what": "依赖稀土磁材的工业客户应重新检查6–12个月库存与替代来源；ABL对稀土类库存的advance rate应保守。",
@@ -134,8 +824,15 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says",
     "date": "2026-12-23",
     "type": "media"
+   },
+   {
+    "name": "SMM：Trump says he won't sign the related chip bill, Foreign Ministry responds",
+    "url": "https://news.metal.com/newscontent/2FBCLINDHBEN6HIKYGZIZWHIGNSSXZL4AIESPJY-trump-says-he-wont-sign-the-related-chip-bill-foreign-ministry-responds",
+    "date": "2026-12-28",
+    "type": "media"
    }
-  ]
+  ],
+  "updated": "2026-12-28"
  },
  {
   "companies": [

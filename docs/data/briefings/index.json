@@ -1,5 +1,72 @@
 [
  {
+  "date": "2026-12-28",
+  "title": "Market & AI Intelligence Report",
+  "subtitle": "2026年12月28日｜星期一｜09:00 UK Time · 覆盖 12月25日早—12月28日早",
+  "file": "briefings/2026-12-28.html",
+  "headline": "Trump不签也不否决、芯片法案1月1日成为法律 × 北京：推动实施即反制 × Trump称对华农产品订单“DEAD” × 日经芯片链领跌",
+  "regime": {
+   "label": "假期后风险偏好转弱，政策风险从“立法”转向“执行与报复”",
+   "basis": "Interpretation（基于报告事实，非模型打分；美股自12月24日后无交易）",
+   "evidence": [
+    "Trump：“I am not going to sign…”但允许法案推进（ABC）",
+    "Euronews：1月1日成为法律",
+    "毛宁：不要推动实施，否则坚决反制（SMM）",
+    "Trump称对华农产品增购计划“DEAD”（AP经Storm）",
+    "日经−0.53%至59,926.33，Kioxia −2.23%（Reuters）"
+   ]
+  },
+  "missed": [
+   "Trump 12月27日称不签署芯片法案但不否决，法案1月1日成为法律",
+   "法案分restricted（Blackwell，对华禁许可）与covered（H200，提前15天通知国会）两类",
+   "外交部毛宁：敦促美方不要推动实施，否则坚决反制",
+   "Trump称中国增购美国大豆、小麦的计划“DEAD”；北京未确认",
+   "日经225 −0.53%，日本设备与存储股领跌，Fujikura上涨",
+   "中国1–11月工业利润+14.8%，11月单月+4.9%（10月+20.1%）",
+   "人民银行提示债市风险；工行、农行完成2,600亿元定增（标题）",
+   "JPMorgan Kinexys向日本银行开放；JPYSC 1月6日上线",
+   "SMFG据报拟将Yes Bank持股提至51%以上",
+   "以色列空袭打死Hezbollah指挥官，Vance提议与伊朗直接谈判；英港今日休市"
+  ],
+  "banking": [
+   {
+    "sector": "Semis & Memory",
+    "change": "芯片法案1月1日生效，总统公开否定；日本设备/存储股领跌",
+    "opportunity": "按restricted/covered重估对华收入后重设营运资金额度与FX对冲",
+    "risk": "对华收入下修；执行规则不确定"
+   },
+   {
+    "sector": "Consumer & Retail / 农业食品",
+    "change": "Trump称对华农产品订单“DEAD”",
+    "opportunity": "农产品出口商ABL库存融资、商品价格对冲",
+    "risk": "订单取消导致库存积压与抵押价值下降"
+   },
+   {
+    "sector": "Industrials & Manufacturing",
+    "change": "中方反制与“实施”挂钩；工业利润11月放缓",
+    "opportunity": "稀土依赖客户提前备货融资、替代供应链融资",
+    "risk": "稀土许可个案收紧导致停产"
+   },
+   {
+    "sector": "TMT / Data Centres",
+    "change": "Goldman“prove-it year”；AI供应链赴港IPO",
+    "opportunity": "数据中心项目债务融资、IPO后现金管理",
+    "risk": "自由现金流无法覆盖资本开支"
+   },
+   {
+    "sector": "FIG",
+    "change": "Kinexys进入日本；JPYSC上线；SMFG–Yes Bank",
+    "opportunity": "跨境代币化支付、银行并购融资与对冲",
+    "risk": "网络安全事件（Bank of India）导致支付中断"
+   }
+  ],
+  "knowledge": {
+   "term": "Law without signature",
+   "zh": "未经签字生效",
+   "text": "美国宪法第一条第七款规定，总统在收到国会通过的法案后10天内（不含周日）既不签署也不否决，法案自动成为法律；但如果国会在这10天内休会阻止退回，法案失效，即“口袋否决”（pocket veto）。芯片法案12月21日送达，参议院假期开短会防止口袋否决，因此Trump不签字也会在1月1日生效。法律效果与签署相同，但总统公开不认可往往预示执行偏松。"
+  }
+ },
+ {
   "date": "2026-12-25",
   "title": "Market & AI Intelligence Report",
   "subtitle": "2026年12月25日｜星期五（圣诞节）｜09:00 UK Time · 覆盖 12月24日早—12月25日早",
