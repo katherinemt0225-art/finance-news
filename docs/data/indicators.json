@@ -530,13 +530,13 @@
    "ust2y"
   ],
   "latest": {
-   "period": "2026-12-24 收盘",
-   "actual": "5.04%",
+   "period": "2026-12-28 收盘",
+   "actual": "5.03%",
    "consensus": "—",
-   "previous": "5.03%（12月23日官方）",
-   "surprise": "+1bp；10s2s 19bp",
-   "released": "2026-12-24",
-   "source": "OrientInk（newsletter）；前值 U.S. Treasury"
+   "previous": "5.04%（12月24日）",
+   "surprise": "−1bp；周二早5.0256%（Reuters）",
+   "released": "2026-12-28",
+   "source": "AP；Reuters"
   },
   "next": null
  },
@@ -997,13 +997,13 @@
    "wti"
   ],
   "latest": {
-   "period": "2026-12-24 收盘",
-   "actual": "$88.22",
+   "period": "2026-12-29 早盘",
+   "actual": "$88.98（AP）/ $90.15（Reuters）",
    "consensus": "—",
-   "previous": "$90.65（12月23日，Yahoo/QUE 口径）",
-   "surprise": "−2.68%；月内 −7.78%",
-   "released": "2026-12-24",
-   "source": "OrientInk；本站 market.json"
+   "previous": "$88.22（12月24日收盘）",
+   "surprise": "AP +1.1%；Reuters持平；读数差异可能来自合约月份（未核实）",
+   "released": "2026-12-29",
+   "source": "AP；Reuters"
   },
   "next": null
  },
@@ -1039,13 +1039,13 @@
    "brent"
   ],
   "latest": {
-   "period": "2026-12-24 收盘",
-   "actual": "$80.93",
+   "period": "2026-12-29 早盘",
+   "actual": "$80.82（AP）/ $80.06（Reuters）",
    "consensus": "—",
-   "previous": "$81.29（12月23日结算）",
-   "surprise": "−0.44%",
-   "released": "2026-12-24",
-   "source": "OrientInk；Yahoo"
+   "previous": "$80.19（12月28日，2月合约，MB Edge）",
+   "surprise": "小幅上涨",
+   "released": "2026-12-29",
+   "source": "AP；Reuters；MB Edge（newsletter）"
   },
   "next": null
  },
@@ -1126,13 +1126,13 @@
    "gbpusd"
   ],
   "latest": {
-   "period": "2026-12-24 收盘",
-   "actual": "106.06",
+   "period": "2026-12-29 早盘",
+   "actual": "106.37",
    "consensus": "—",
-   "previous": "106.34（12月23日）",
-   "surprise": "−0.29%；月内 +1.60%",
-   "released": "2026-12-24",
-   "source": "OrientInk（newsletter）"
+   "previous": "106.43（12月28日，MB Edge）",
+   "surprise": "2026年累计约+8%（Reuters）",
+   "released": "2026-12-29",
+   "source": "Reuters"
   },
   "next": null
  },
@@ -1211,13 +1211,13 @@
   ],
   "related": [],
   "latest": {
-   "period": "2026-12-24 15:30 London（盘中）",
-   "actual": "15.12",
+   "period": "2026-12-28 收盘",
+   "actual": "15.43",
    "consensus": "—",
-   "previous": "16.92（12月23日盘中快照）",
-   "surprise": "下降；Yahoo 行情条称收盘14.82（未核实）",
-   "released": "2026-12-24",
-   "source": "Yahoo Finance delayed（本站 market.json）"
+   "previous": "14.82（12月24日）",
+   "surprise": "+4.1%；盘中17.29",
+   "released": "2026-12-28",
+   "source": "MB Edge（newsletter）"
   },
   "next": null
  },

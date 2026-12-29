@@ -1,5 +1,72 @@
 [
  {
+  "date": "2026-12-29",
+  "title": "Market & AI Intelligence Report",
+  "subtitle": "2026年12月29日｜星期二｜09:00 UK Time · 覆盖 12月28日早—12月29日早",
+  "file": "briefings/2026-12-29.html",
+  "headline": "美国空袭古巴、古巴断交 × 美股只跌0.16%、SOX反弹 × CXMT移出1260H × 亚洲普涨、日元逼近干预线",
+  "regime": {
+   "label": "地缘冲击被快速消化，风险偏好仍在；焦点转向FOMC纪要与日元",
+   "basis": "Interpretation（基于报告事实，非模型打分；行情来自媒体与newsletter）",
+   "evidence": [
+    "S&P −0.16%，盘中最多−0.70%（MB Edge）",
+    "VIX收15.43，盘中17.29（MB Edge）",
+    "SOX +0.84%，ASML +4.28%（MB Edge）",
+    "日经+0.7%、Kospi+1.2%（AP）",
+    "USD/JPY 162.65，接近7月干预高位（Reuters）"
+   ]
+  },
+  "missed": [
+   "美国12月28日凌晨空袭哈瓦那军事设施与港口船厂，古巴断交",
+   "S&P −0.16%、Nasdaq −0.38%、Dow −0.11%，结束两周连涨",
+   "SOX +0.84%：设备股涨，Micron −1.83%，Nvidia收平",
+   "国防部将CXMT移出1260H清单",
+   "稀土股大涨：Critical Metals +19.4%",
+   "12月28日亚洲SMIC −5.6%、Kospi −2%；12月29日亚洲普涨",
+   "USD/JPY约162.7，市场定价2027年至少再加息两次",
+   "霍尔木兹又有两艘油轮被击中",
+   "Imperial Brands £302亿收购，1月15日期限",
+   "据报Trump称台湾受攻击“inevitable”（未核实）"
+  ],
+  "banking": [
+   {
+    "sector": "Semis & Memory",
+    "change": "设备股反弹、存储股下跌；CXMT移出1260H",
+    "opportunity": "按设备/存储分开评估对华敞口；设备订单前置的备货融资",
+    "risk": "存储价格竞争；执行规则不确定"
+   },
+   {
+    "sector": "Consumer & Retail / 旅游",
+    "change": "空袭古巴，FAA关闭领空；邮轮股跌2%–4%",
+    "opportunity": "邮轮航空客户流动性备用额度；折扣零售库存ABL",
+    "risk": "加勒比航线取消影响一季度现金流"
+   },
+   {
+    "sector": "Consumer & Retail / 烟草（UK）",
+    "change": "Imperial Brands £302亿最终提议",
+    "opportunity": "并购过桥贷款、债券再融资、外汇对冲",
+    "risk": "正式要约未提出；监管与分拆风险"
+   },
+   {
+    "sector": "Energy & Resources",
+    "change": "稀土股大涨；霍尔木兹油轮遇袭；天然气跌14%",
+    "opportunity": "非中国稀土项目融资；贸易融资",
+    "risk": "天然气生产商现金流下降"
+   },
+   {
+    "sector": "FIG",
+    "change": "USD/JPY逼近干预线；Strategy暂停买币",
+    "opportunity": "日元期权对冲；代币化支付",
+    "risk": "干预导致日元急升"
+   }
+  ],
+  "knowledge": {
+   "term": "Section 1260H List",
+   "zh": "1260H 中国军事企业清单",
+   "text": "美国国防部依据《国防授权法》第1260H条每年公布“在美国运营的中国军事企业”名单。它不是出口管制，不直接禁止交易，但会限制美国国防部采购，并影响投资者、客户和银行的合规判断。12月28日国防部经Federal Register公告把长鑫存储（CXMT）移出清单，同一天芯片出口法案即将生效，说明立法收紧与行政放松可以同时发生。"
+  }
+ },
+ {
   "date": "2026-12-28",
   "title": "Market & AI Intelligence Report",
   "subtitle": "2026年12月28日｜星期一｜09:00 UK Time · 覆盖 12月25日早—12月28日早",

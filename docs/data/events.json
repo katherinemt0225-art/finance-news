@@ -1,5 +1,728 @@
 [
  {
+  "id": "e-2026-12-29-us-strikes-cuba",
+  "date": "2026-12-28",
+  "published": "2026-12-29",
+  "importance": 5,
+  "category": "Policy",
+  "market": "Policy",
+  "geography": "US",
+  "regions": [
+   "US",
+   "INTL"
+  ],
+  "sectors": [],
+  "companies": [
+   "American Airlines",
+   "Royal Caribbean",
+   "Carnival",
+   "Norwegian Cruise Line"
+  ],
+  "themes": [
+   "global-trade"
+  ],
+  "verification": "media",
+  "title": "美国空袭哈瓦那军事设施，古巴断交",
+  "summary": "美国战机12月28日凌晨轰炸哈瓦那军事设施与港口海军船厂，Trump称目标是古巴无人机与导弹项目；古巴断绝外交关系、驱逐美国外交官。",
+  "facts": "AP：打击摧毁一处军事设施和哈瓦那港一个海军船厂，Trump称旨在“eliminate”古巴无人机和导弹项目；古巴断绝仅存外交关系并驱逐美国外交官。Reuters：截至周二古巴未军事报复。MB Edge：Trump称“phase one”，但对WSJ称“not looking for”更多打击；FAA关闭古巴领空，American Airlines取消24个航班；Schumer称“reckless military adventurism”。伤亡未披露。",
+  "interpretation": "市场视为有限度一次性行动；经济敞口集中在航空、邮轮与加勒比旅游；新国会可能推动战争权力决议。",
+  "so_what": "旅游、邮轮、航空客户关注一季度现金流；防务股未涨，不代表新采购需求。",
+  "watch": [
+   "古巴是否军事回应",
+   "是否有第二轮打击",
+   "国会战争权力决议",
+   "FAA领空关闭持续时间"
+  ],
+  "chain": [
+   "美国空袭古巴",
+   "古巴断交",
+   "邮轮航空股下跌",
+   "大盘小跌后回补"
+  ],
+  "sources": [
+   {
+    "name": "AP（经 ABC News）：Asian shares advance despite losses in US technology stocks after strikes on Cuba",
+    "url": "https://abcnews.com/Business/wireStory/asian-shares-advance-despite-losses-us-technology-stocks-139227787",
+    "date": "2026-12-28",
+    "type": "media"
+   },
+   {
+    "name": "Reuters（经 Investing.com）：Asia shares gain on hopes Cuba tensions will be brief",
+    "url": "https://ca.investing.com/news/stock-market-news/asia-shares-gain-on-hopes-cuba-tensions-will-be-brief-5030419",
+    "date": "2026-12-29",
+    "type": "media"
+   },
+   {
+    "name": "MB Edge（Milton Berg，newsletter）：A Strike on Cuba and a Chip Fight With China",
+    "url": "https://miltonbergedge.com/daily/2026-12-28",
+    "date": "2026-12-28",
+    "type": "newsletter"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-29-us-stocks-dec28-close",
+  "date": "2026-12-28",
+  "published": "2026-12-29",
+  "importance": 4,
+  "category": "Markets",
+  "market": "Equities",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [],
+  "companies": [
+   "Nvidia",
+   "Meta",
+   "Alphabet",
+   "Oracle",
+   "Tesla"
+  ],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "美股假期后首日小跌：S&P −0.16%，盘中最多跌0.7%",
+  "summary": "12月28日S&P 500 −0.16%至7,418.97，Dow −0.11%，Nasdaq −0.38%；VIX 15.43；能源领涨、公用事业最差。",
+  "facts": "MB Edge：S&P 7,418.97（−0.16%，盘中低点−0.70%），Nasdaq 25,090.63（−0.38%），Dow 50,481.92（−0.11%），Russell 2000 2,692.19（−0.34%），VIX 15.43（盘中17.29）。AP：S&P结束两周连涨；Meta −1.1%、Alphabet −0.9%、Oracle −1.9%。Fool：能源领涨、公用事业最差。Reuters：周二S&P期货−0.2%。",
+  "interpretation": "卖压集中在开盘补定价，随后回补；资金从大科技转向防御型消费与芯片设备。",
+  "so_what": "年末流动性薄但风险偏好未明显恶化；关键变量是FOMC纪要。",
+  "watch": [
+   "12月30日FOMC纪要",
+   "Santa Claus rally窗口"
+  ],
+  "chain": [
+   "周末消息",
+   "开盘补跌",
+   "盘中回补",
+   "收盘小跌"
+  ],
+  "sources": [
+   {
+    "name": "The Motley Fool：Stock Market Today, Dec. 28",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/",
+    "date": "2026-12-28",
+    "type": "media"
+   },
+   {
+    "name": "AP（经 ABC News）：Asian shares advance despite losses in US technology stocks after strikes on Cuba",
+    "url": "https://abcnews.com/Business/wireStory/asian-shares-advance-despite-losses-us-technology-stocks-139227787",
+    "date": "2026-12-28",
+    "type": "media"
+   },
+   {
+    "name": "MB Edge（Milton Berg，newsletter）：A Strike on Cuba and a Chip Fight With China",
+    "url": "https://miltonbergedge.com/daily/2026-12-28",
+    "date": "2026-12-28",
+    "type": "newsletter"
+   }
+  ],
+  "indicators": [
+   "vix",
+   "ust10y"
+  ],
+  "mover": {
+   "name": "S&P 500",
+   "move": "−0.16%",
+   "note": "7,418.97；盘中最多−0.70%"
+  }
+ },
+ {
+  "id": "e-2026-12-29-chip-equipment-rebound-sox",
+  "date": "2026-12-28",
+  "published": "2026-12-29",
+  "importance": 4,
+  "category": "Equities",
+  "market": "Equities",
+  "geography": "US",
+  "regions": [
+   "US",
+   "CN",
+   "INTL"
+  ],
+  "sectors": [
+   "Semis & Memory",
+   "AI"
+  ],
+  "companies": [
+   "ASML",
+   "Lam Research",
+   "Applied Materials",
+   "KLA",
+   "Nvidia",
+   "Micron",
+   "SMIC",
+   "SK Hynix",
+   "Samsung Electronics"
+  ],
+  "themes": [
+   "ai-regulation",
+   "global-trade"
+  ],
+  "verification": "media",
+  "title": "芯片法案首个美股交易日：SOX +0.84%，设备股涨、存储股跌",
+  "summary": "SOX收涨0.84%（早盘曾跌1.7%以上），ASML +4.28%、Lam +3.84%；Nvidia收平；Micron −1.83%；亚洲当日SMIC −5.6%、Kospi −2%。",
+  "facts": "MB Edge：SOX 9,825.07（+0.84%），ASML +4.28%、Lam +3.84%、Teradyne +3.50%、Intel +2.40%、KLA +2.28%、AMAT +2.17%、Broadcom +1.44%；Nvidia持平于$141.85；Micron −1.83%。Fortune（12月28日亚洲）：SMIC −5.6%、SK Hynix −2.4%、Samsung −2.7%、Kospi −2%；Floodlines的Anna Wu称市场视法案为“full step-up in China chip curbs”。",
+  "interpretation": "美股在“法律生效但执行偏松”的解读下买回设备股；压力集中于中国本土芯片与存储链。",
+  "so_what": "设备与存储风险方向分化，授信不宜把芯片链视为整体。",
+  "watch": [
+   "1月1日法案生效后执行规则",
+   "中国反制",
+   "SMIC走势"
+  ],
+  "chain": [
+   "法案1月1日生效",
+   "亚洲先跌",
+   "美股买回设备股",
+   "亚洲周二跟涨"
+  ],
+  "sources": [
+   {
+    "name": "MB Edge（Milton Berg，newsletter）：A Strike on Cuba and a Chip Fight With China",
+    "url": "https://miltonbergedge.com/daily/2026-12-28",
+    "date": "2026-12-28",
+    "type": "newsletter"
+   },
+   {
+    "name": "Fortune：Asian chip stocks slide as Trump lets export-control bill become law",
+    "url": "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill",
+    "date": "2026-12-28",
+    "type": "media"
+   },
+   {
+    "name": "AP（经 ABC News）：Asian shares advance despite losses in US technology stocks after strikes on Cuba",
+    "url": "https://abcnews.com/Business/wireStory/asian-shares-advance-despite-losses-us-technology-stocks-139227787",
+    "date": "2026-12-28",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "mover": {
+   "name": "PHLX Semiconductor (SOX)",
+   "move": "+0.84%",
+   "note": "9,825.07；早盘曾跌1.7%以上"
+  }
+ },
+ {
+  "id": "e-2026-12-29-asia-rebound",
+  "date": "2026-12-29",
+  "published": "2026-12-29",
+  "importance": 4,
+  "category": "Markets",
+  "market": "Equities",
+  "geography": "Asia",
+  "regions": [
+   "INTL",
+   "HK",
+   "CN"
+  ],
+  "sectors": [
+   "Semis & Memory"
+  ],
+  "companies": [
+   "Tokyo Electron",
+   "Advantest",
+   "SK Hynix",
+   "MediaTek"
+  ],
+  "themes": [
+   "global-trade"
+  ],
+  "verification": "media",
+  "title": "亚洲周二普涨：日经+0.7%、Kospi+1.2%、台股+1.8%、恒指+1.1%",
+  "summary": "AP：日经225 +0.7%至60,377.70，Kospi +1.2%至5,200.88，台股+1.8%，恒指+1.1%至22,634.27，上证+0.2%至3,560.18。",
+  "facts": "AP：日经60,377.70（+0.7%，Tokyo Electron +1.5%、Advantest +2%）；Kospi 5,200.88（+1.2%，SK Hynix +2.7%）；台股+1.8%（MediaTek +4.5%）；恒指22,634.27（+1.1%，与本站12月24日快照口径不一致，未核实）；上证3,560.18（+0.2%）；ASX 200 9,077.10（+0.6%）。Reuters：MSCI亚太除日本+0.2%。",
+  "interpretation": "亚洲跟随美国设备股修正周一的“最坏定价”。",
+  "so_what": "中国本土芯片股是否企稳需看收盘。",
+  "watch": [
+   "今日亚洲收盘",
+   "香港新股表现"
+  ],
+  "chain": [
+   "美股设备股反弹",
+   "亚洲芯片股跟涨"
+  ],
+  "sources": [
+   {
+    "name": "AP（经 ABC News）：Asian shares advance despite losses in US technology stocks after strikes on Cuba",
+    "url": "https://abcnews.com/Business/wireStory/asian-shares-advance-despite-losses-us-technology-stocks-139227787",
+    "date": "2026-12-28",
+    "type": "media"
+   },
+   {
+    "name": "Reuters（经 Investing.com）：Asia shares gain on hopes Cuba tensions will be brief",
+    "url": "https://ca.investing.com/news/stock-market-news/asia-shares-gain-on-hopes-cuba-tensions-will-be-brief-5030419",
+    "date": "2026-12-29",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "mover": {
+   "name": "Nikkei 225",
+   "move": "+0.7%",
+   "note": "60,377.70"
+  }
+ },
+ {
+  "id": "e-2026-12-29-rare-earth-stocks-rally",
+  "date": "2026-12-28",
+  "published": "2026-12-29",
+  "importance": 3,
+  "category": "Equities",
+  "market": "Equities",
+  "geography": "US",
+  "regions": [
+   "US",
+   "CN"
+  ],
+  "sectors": [
+   "Energy & Resources",
+   "Industrials & Manufacturing"
+  ],
+  "companies": [
+   "Critical Metals",
+   "USA Rare Earth",
+   "MP Materials"
+  ],
+  "themes": [
+   "global-trade"
+  ],
+  "verification": "media",
+  "title": "稀土股大涨，押注北京以稀土反制",
+  "summary": "Critical Metals +19.4%、USA Rare Earth +13.1%、MP Materials +1.3%；北京尚未宣布具体反制措施。",
+  "facts": "MB Edge：Critical Metals +19.4%至$3.51，USA Rare Earth +13.1%至$6.89，MP Materials +1.3%。Fortune引Reuters（12月23日）：中国考虑更广泛稀土出口限制，包括可能全面禁止；休战框架下北京承诺不扩大稀土管制；无具体措施宣布。",
+  "interpretation": "股价提前定价稀土反制；全面禁令将违反休战承诺，针对性措施可能性更大（分析假设）。",
+  "so_what": "下游制造客户备货与替代供应融资需求可能上升。",
+  "watch": [
+   "商务部对法案生效的回应",
+   "稀土许可审批节奏"
+  ],
+  "chain": [
+   "法案生效",
+   "市场预期稀土反制",
+   "非中国稀土股大涨"
+  ],
+  "sources": [
+   {
+    "name": "MB Edge（Milton Berg，newsletter）：A Strike on Cuba and a Chip Fight With China",
+    "url": "https://miltonbergedge.com/daily/2026-12-28",
+    "date": "2026-12-28",
+    "type": "newsletter"
+   },
+   {
+    "name": "Fortune：Asian chip stocks slide as Trump lets export-control bill become law",
+    "url": "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill",
+    "date": "2026-12-28",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-29-pentagon-removes-cxmt-1260h",
+  "date": "2026-12-28",
+  "published": "2026-12-29",
+  "importance": 3,
+  "category": "Policy",
+  "market": "Policy",
+  "geography": "US",
+  "regions": [
+   "US",
+   "CN"
+  ],
+  "sectors": [
+   "Semis & Memory"
+  ],
+  "companies": [
+   "CXMT",
+   "Micron"
+  ],
+  "themes": [
+   "ai-regulation",
+   "global-trade"
+  ],
+  "verification": "media",
+  "title": "美国国防部将长鑫存储（CXMT）移出1260H中国军事企业清单",
+  "summary": "AP：国防部经Federal Register公告移出CXMT，CXMT上海股价+0.7%；Micron −1.83%。",
+  "facts": "AP：美国国防部经Federal Register公告，将CXMT移出“在美国运营的中国军事企业”清单；CXMT在上海涨0.7%。MB Edge引Yahoo Finance称Micron下跌与此相关（−1.83%）。",
+  "interpretation": "国会收紧芯片出口的同时，行政部门放松对中国存储企业的标签，印证“执行偏松”。",
+  "so_what": "美国存储厂商面临竞争压力；设备商受益于执行偏松。",
+  "watch": [
+   "Federal Register原文",
+   "CXMT进入美国与盟友供应链"
+  ],
+  "chain": [
+   "国防部移出CXMT",
+   "中国DRAM进入门槛降低",
+   "Micron承压"
+  ],
+  "sources": [
+   {
+    "name": "AP（经 ABC News）：Asian shares advance despite losses in US technology stocks after strikes on Cuba",
+    "url": "https://abcnews.com/Business/wireStory/asian-shares-advance-despite-losses-us-technology-stocks-139227787",
+    "date": "2026-12-28",
+    "type": "media"
+   },
+   {
+    "name": "MB Edge（Milton Berg，newsletter）：A Strike on Cuba and a Chip Fight With China",
+    "url": "https://miltonbergedge.com/daily/2026-12-28",
+    "date": "2026-12-28",
+    "type": "newsletter"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-29-yen-near-intervention",
+  "date": "2026-12-29",
+  "published": "2026-12-29",
+  "importance": 3,
+  "category": "FX",
+  "market": "FX",
+  "geography": "JP",
+  "regions": [
+   "INTL",
+   "US"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "USD/JPY约162.7，接近7月美日联合干预高位",
+  "summary": "Reuters：美元兑日元维持在162.65附近，接近7月干预时高位；市场定价2027年Fed至少再加息两次，美元2026年累计涨约8%。",
+  "facts": "Reuters：USD/JPY 162.65，接近7月东京与华盛顿联合干预时的高位；DXY 106.37；货币市场定价2027年至少再加息两次；美元年内涨约8%。AP：162.71（前值162.74）。",
+  "interpretation": "BoJ加息未缩小美日利差，日元弱势只能靠干预打断；假期流动性薄时干预效果最大。",
+  "so_what": "日元头寸与日元成本客户检查对冲。",
+  "watch": [
+   "日本财务省表态",
+   "FOMC纪要"
+  ],
+  "chain": [
+   "Fed加息周期",
+   "美日利差不缩",
+   "日元接近干预线"
+  ],
+  "sources": [
+   {
+    "name": "Reuters（经 Investing.com）：Asia shares gain on hopes Cuba tensions will be brief",
+    "url": "https://ca.investing.com/news/stock-market-news/asia-shares-gain-on-hopes-cuba-tensions-will-be-brief-5030419",
+    "date": "2026-12-29",
+    "type": "media"
+   },
+   {
+    "name": "AP（经 ABC News）：Asian shares advance despite losses in US technology stocks after strikes on Cuba",
+    "url": "https://abcnews.com/Business/wireStory/asian-shares-advance-despite-losses-us-technology-stocks-139227787",
+    "date": "2026-12-28",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "dxy",
+   "fedfunds"
+  ]
+ },
+ {
+  "id": "e-2026-12-29-hormuz-tankers-struck",
+  "date": "2026-12-29",
+  "published": "2026-12-29",
+  "importance": 3,
+  "category": "Commodities",
+  "market": "Commodities",
+  "geography": "INTL",
+  "regions": [
+   "INTL"
+  ],
+  "sectors": [
+   "Energy & Resources"
+  ],
+  "companies": [],
+  "themes": [
+   "global-trade"
+  ],
+  "verification": "media",
+  "title": "霍尔木兹海峡又有两艘油轮被击中，油价小幅偏强",
+  "summary": "Reuters：另有两艘油轮在霍尔木兹被击中；AP称Brent +1.1%至$88.98，Reuters称Brent持平于$90.15（合约月份可能不同）。",
+  "facts": "Reuters（12月29日）：两艘油轮在通过霍尔木兹海峡时被击中；WTI +0.2%至$80.06，Brent持平于$90.15。AP：Brent +1.1%至$88.98，WTI +1.2%至$80.82。MB Edge：12月28日WTI 2月合约$80.19（−0.91%），天然气1月合约约$2.96（跌近14%）。",
+  "interpretation": "油价对航运袭击的反应越来越小，风险更多体现在运费与保险费上。",
+  "so_what": "中东航线贸易融资客户的运输与保险成本持续偏高。",
+  "watch": [
+   "UKMTO通报",
+   "Brent是否突破$90"
+  ],
+  "chain": [
+   "油轮遇袭",
+   "运费保险上升",
+   "油价小幅波动"
+  ],
+  "sources": [
+   {
+    "name": "Reuters（经 Investing.com）：Asia shares gain on hopes Cuba tensions will be brief",
+    "url": "https://ca.investing.com/news/stock-market-news/asia-shares-gain-on-hopes-cuba-tensions-will-be-brief-5030419",
+    "date": "2026-12-29",
+    "type": "media"
+   },
+   {
+    "name": "AP（经 ABC News）：Asian shares advance despite losses in US technology stocks after strikes on Cuba",
+    "url": "https://abcnews.com/Business/wireStory/asian-shares-advance-despite-losses-us-technology-stocks-139227787",
+    "date": "2026-12-28",
+    "type": "media"
+   },
+   {
+    "name": "MB Edge（Milton Berg，newsletter）：A Strike on Cuba and a Chip Fight With China",
+    "url": "https://miltonbergedge.com/daily/2026-12-28",
+    "date": "2026-12-28",
+    "type": "newsletter"
+   }
+  ],
+  "indicators": [
+   "brent",
+   "wti"
+  ]
+ },
+ {
+  "id": "e-2026-12-29-trump-taiwan-inevitable-report",
+  "date": "2026-12-28",
+  "published": "2026-12-29",
+  "importance": 3,
+  "category": "Policy",
+  "market": "Policy",
+  "geography": "US",
+  "regions": [
+   "US",
+   "INTL",
+   "CN"
+  ],
+  "sectors": [
+   "Semis & Memory"
+  ],
+  "companies": [],
+  "themes": [
+   "global-trade"
+  ],
+  "verification": "reported",
+  "title": "据报Trump称台湾受攻击“inevitable”，台湾外交部回应",
+  "summary": "Fortune：Trump在一则WSJ看到的信息中据报称台湾受攻击“inevitable”并称台湾是中国一部分；台湾外交部：“Taiwan is Taiwan”。",
+  "facts": "Fortune（12月28日）转述WSJ：Trump据报称台湾受到攻击“inevitable”，并写到台湾是中国的一部分；台湾外交部回应“Taiwan is Taiwan.”原文与语境未核实。台股12月29日+1.8%（AP）。",
+  "interpretation": "若证实，影响远大于古巴，因先进芯片产能集中于台湾；台股上涨说明市场尚未当真。",
+  "so_what": "半导体供应链地缘风险溢价的潜在来源。",
+  "watch": [
+   "白宫澄清",
+   "WSJ原文"
+  ],
+  "chain": [
+   "据报表态",
+   "台海风险溢价"
+  ],
+  "sources": [
+   {
+    "name": "Fortune：Asian chip stocks slide as Trump lets export-control bill become law",
+    "url": "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill",
+    "date": "2026-12-28",
+    "type": "media"
+   },
+   {
+    "name": "AP（经 ABC News）：Asian shares advance despite losses in US technology stocks after strikes on Cuba",
+    "url": "https://abcnews.com/Business/wireStory/asian-shares-advance-despite-losses-us-technology-stocks-139227787",
+    "date": "2026-12-28",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-29-trump-fed-enemy",
+  "date": "2026-12-28",
+  "published": "2026-12-29",
+  "importance": 2,
+  "category": "Central Bank",
+  "market": "Rates",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "reported",
+  "title": "据newsletter，Trump称Fed是“biggest and most dangerous enemy”；纪要周三发布",
+  "summary": "MB Edge：Trump在Truth Social称Fed是“our Country's biggest and most dangerous enemy”；12月纪要周三14:00 ET发布。",
+  "facts": "MB Edge（newsletter）：Trump在Truth Social攻击Fed（原帖未核实）；Fed主席Kevin Warsh领导下12月9日加息25bps；纪要12月30日14:00 ET。",
+  "interpretation": "加息周期中政治压力上升，可能带来长端“央行独立性”风险溢价。",
+  "so_what": "关注长端利率与期限溢价。",
+  "watch": [
+   "FOMC纪要",
+   "10Y是否站稳5%"
+  ],
+  "chain": [
+   "白宫攻击Fed",
+   "独立性风险",
+   "长端利率"
+  ],
+  "sources": [
+   {
+    "name": "MB Edge（Milton Berg，newsletter）：A Strike on Cuba and a Chip Fight With China",
+    "url": "https://miltonbergedge.com/daily/2026-12-28",
+    "date": "2026-12-28",
+    "type": "newsletter"
+   }
+  ],
+  "indicators": [
+   "fedfunds",
+   "ust10y"
+  ]
+ },
+ {
+  "id": "e-2026-12-29-dallas-fed-mfg-dec",
+  "date": "2026-12-28",
+  "published": "2026-12-29",
+  "importance": 2,
+  "category": "Economic Data",
+  "market": "Macro",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "Industrials & Manufacturing"
+  ],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "Dallas Fed德州制造业指数20.2，远高于预期7.5",
+  "summary": "MB Edge：12月Dallas Fed制造业指数20.2，预期7.5（Dallas Fed原文未读取）。",
+  "facts": "MB Edge（newsletter）：Dallas Fed Texas manufacturing index 20.2，consensus 7.5；前值未披露。",
+  "interpretation": "制造业强于预期与就业转弱相反，Fed更难给出明确方向。",
+  "so_what": "德州工业客户订单景气偏强。",
+  "watch": [
+   "Chicago PMI",
+   "ISM制造业"
+  ],
+  "chain": [
+   "区域制造业走强",
+   "Fed路径分歧"
+  ],
+  "sources": [
+   {
+    "name": "MB Edge（Milton Berg，newsletter）：A Strike on Cuba and a Chip Fight With China",
+    "url": "https://miltonbergedge.com/daily/2026-12-28",
+    "date": "2026-12-28",
+    "type": "newsletter"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-29-imperial-brands-final-proposal",
+  "date": "2026-12-24",
+  "published": "2026-12-29",
+  "importance": 3,
+  "category": "Deals",
+  "market": "Equities",
+  "geography": "UK",
+  "regions": [
+   "UK"
+  ],
+  "sectors": [
+   "Consumer & Retail"
+  ],
+  "companies": [
+   "Imperial Brands",
+   "Altria",
+   "Japan Tobacco"
+  ],
+  "themes": [],
+  "verification": "media",
+  "title": "Imperial Brands董事会“minded to recommend”Altria/JT每股£40、约£302亿的最终提议",
+  "summary": "第五次提议，每股£40、总值约£302亿；双方须于1月15日前提出正式要约或放弃；股价涨5%。",
+  "facts": "Brit Brief（12月24日）：Altria与Japan Tobacco提出每股£40、约£302亿的“best and final proposal”；董事会若收到正式要约将“unanimously be minded to recommend”，但需先确认deliverability；1月15日前须提出正式要约或放弃；股价涨5%。溢价、业务分拆、融资未披露。",
+  "interpretation": "仍有落空风险；£302亿现金收购通常需过桥贷款再用债券置换。",
+  "so_what": "并购融资、外汇对冲；供应商与分销客户关注change-of-control条款（分析假设）。",
+  "watch": [
+   "1月15日PUSU期限",
+   "Rule 2.7正式公告",
+   "融资银行"
+  ],
+  "chain": [
+   "最终提议",
+   "董事会倾向推荐",
+   "正式要约",
+   "过桥贷款与再融资"
+  ],
+  "sources": [
+   {
+    "name": "Brit Brief：Imperial Brands backs £30.2bn takeover bid",
+    "url": "https://britbrief.co.uk/business/acquisitions/imperial-brands-backs-302bn-takeover-bid.html",
+    "date": "2026-12-24",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "deal": {
+   "acquirer": "Altria、Japan Tobacco",
+   "target": "Imperial Brands",
+   "value": "约£302亿（每股£40）",
+   "status": "董事会minded to recommend；正式要约期限1月15日"
+  }
+ },
+ {
+  "id": "e-2026-12-29-crypto-stocks-strategy-pause",
+  "date": "2026-12-28",
+  "published": "2026-12-29",
+  "importance": 2,
+  "category": "Equities",
+  "market": "Equities",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "FIG"
+  ],
+  "companies": [
+   "Strategy",
+   "Coinbase",
+   "Robinhood"
+  ],
+  "themes": [],
+  "verification": "media",
+  "title": "Strategy暂停比特币购买，加密资产股回落",
+  "summary": "Fool：Strategy暂停比特币购买计划，股价−3.49%；比特币−2.02%；Coinbase −3.58%、Robinhood −3.67%（MB Edge）。",
+  "facts": "Fool：MicroStrategy暂停比特币购买，−3.49%；比特币−2.02%（约$48,600）。MB Edge：Coinbase −3.58%，Robinhood −3.67%。",
+  "interpretation": "最大企业买家暂停购买，削弱“企业资金池持续买入”叙事。",
+  "so_what": "银行主导的代币化业务相对稳健，币价挂钩业务波动加大。",
+  "watch": [
+   "比特币ETF资金流"
+  ],
+  "chain": [
+   "Strategy暂停买币",
+   "币价下跌",
+   "加密股回落"
+  ],
+  "sources": [
+   {
+    "name": "The Motley Fool：Stock Market Today, Dec. 28",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/",
+    "date": "2026-12-28",
+    "type": "media"
+   },
+   {
+    "name": "MB Edge（Milton Berg，newsletter）：A Strike on Cuba and a Chip Fight With China",
+    "url": "https://miltonbergedge.com/daily/2026-12-28",
+    "date": "2026-12-28",
+    "type": "newsletter"
+   }
+  ],
+  "indicators": []
+ },
+ {
   "companies": [
    "Nvidia"
   ],

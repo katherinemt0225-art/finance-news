@@ -588,7 +588,19 @@
   "prev": "—",
   "consensus": "—",
   "why": "SOX、农业与农机股",
-  "status": "预计"
+  "status": "已公布：S&P −0.16%、Nasdaq −0.38%、Dow −0.11%；SOX +0.84%（MB Edge）；同日美国空袭古巴"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "15:30",
+  "country": "US",
+  "type": "Economic data",
+  "event": "Dallas Fed 德州制造业指数（12月）",
+  "importance": "Low",
+  "prev": "未入库",
+  "consensus": "7.5",
+  "why": "区域制造业景气",
+  "status": "已公布：20.2（MB Edge，newsletter；Dallas Fed 原文未读取）"
  },
  {
   "date": "2026-12-29",
@@ -600,7 +612,7 @@
   "prev": "—",
   "consensus": "—",
   "why": "年终流动性",
-  "status": "预计（时间按常规）"
+  "status": "今日重开"
  },
  {
   "date": "2026-12-29",
@@ -677,6 +689,18 @@
   "indicator": "pmi"
  },
  {
+  "date": "2026-12-31",
+  "time": "13:30",
+  "country": "US",
+  "type": "Economic data",
+  "event": "US 每周初请失业金人数",
+  "importance": "Medium",
+  "prev": "未入库",
+  "consensus": "未入库",
+  "why": "11月非农−6k后的劳动力市场",
+  "status": "预计（AP：周四）"
+ },
+ {
   "date": "2027-01-01",
   "time": "",
   "country": "UK",
@@ -709,7 +733,7 @@
   "importance": "High",
   "prev": "—",
   "consensus": "—",
-  "why": "新国会民主党掌控两院；芯片法案已无 pocket veto 预期",
+  "why": "新国会民主党掌控两院；芯片法案已无 pocket veto 预期；古巴空袭后的战争权力决议",
   "status": "Confirmed；芯片法案将于1月1日未经签字生效，新国会关注执行监督"
  },
  {
@@ -811,6 +835,18 @@
   "why": "1月 FOMC 前关键通胀数据",
   "status": "Confirmed",
   "indicator": "cpi"
+ },
+ {
+  "date": "2027-01-15",
+  "time": "",
+  "country": "UK",
+  "type": "Corporate",
+  "event": "Imperial Brands：Altria/Japan Tobacco 正式要约或放弃期限（PUSU）",
+  "importance": "Medium",
+  "prev": "—",
+  "consensus": "每股£40，约£302亿；董事会minded to recommend",
+  "why": "英国大型并购、并购融资",
+  "status": "已宣布（Brit Brief，12月24日）"
  },
  {
   "date": "2027-01-20",
