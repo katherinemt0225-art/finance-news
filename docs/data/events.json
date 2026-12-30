@@ -1,5 +1,881 @@
 [
  {
+  "id": "e-2026-12-30-us-stocks-dec29-close",
+  "date": "2026-12-29",
+  "published": "2026-12-30",
+  "importance": 4,
+  "category": "Markets",
+  "market": "Equities",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "美股连跌两天，S&P 500出现“death cross”",
+  "summary": "S&P 500 −0.34%至7,393.40，Nasdaq −0.61%；50日均线跌破200日均线，2025年4月以来首次；只有能源、材料、医疗收涨。",
+  "facts": "AP：S&P 500 7,393.40（−25.57），Nasdaq 24,936.33（−154.30），Dow 50,455.94（−25.98），Russell 2000 2,686.33；约58%成分股下跌；距10月6日纪录低5.4%，年初至今+8%。StockTitan：death cross为2025年4月以来首次。Weisberger：XLE +1.30%、XLB +0.22%、XLV +0.21%，XLC −0.84%、XLRE −0.69%；成交量约为20日均量0.5–0.6倍。",
+  "interpretation": "下跌组合是“利率上行+油价支撑”：利率敏感板块领跌、能源领涨；成交清淡使信号可靠性打折。",
+  "so_what": "年末买盘变薄，1月发行与再融资窗口前需关注利率与股价同时走弱的风险。",
+  "watch": [
+   "FOMC纪要（12月30日19:00）",
+   "10Y是否突破5.10%",
+   "Santa Claus rally窗口（至1月5日）"
+  ],
+  "chain": [
+   "国债拍卖疲弱",
+   "长端收益率上升",
+   "利率敏感板块领跌",
+   "S&P death cross"
+  ],
+  "sources": [
+   {
+    "name": "AP（经 Yahoo Finance）：How major US stock indexes fared Tuesday 12/29/2026",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html",
+    "date": "2026-12-29",
+    "type": "media"
+   },
+   {
+    "name": "StockTitan：Stock Market Today, December 29, 2026",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+    "date": "2026-12-29",
+    "type": "media"
+   },
+   {
+    "name": "Dave Weisberger（Substack newsletter）：The Fed Up Report: Closing Recap, Tuesday December 29, 2026",
+    "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-c84",
+    "date": "2026-12-29",
+    "type": "newsletter"
+   }
+  ],
+  "indicators": [
+   "vix",
+   "ust10y"
+  ]
+ },
+ {
+  "id": "e-2026-12-30-treasury-7y-auction-weak",
+  "date": "2026-12-29",
+  "published": "2026-12-30",
+  "importance": 4,
+  "category": "Rates",
+  "market": "Rates",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle",
+   "credit-cycle"
+  ],
+  "verification": "media",
+  "title": "7年期美债拍卖bid-to-cover 2.30，2021年12月以来最低",
+  "summary": "$440亿7年期中标4.985%，认购倍数2.30；连同周一2年、5年期拍卖均偏弱；10Y平价收益率升至5.07%，曲线熊陡。",
+  "facts": "StockTitan、Weisberger：7年期$440亿，中标4.985%，bid-to-cover 2.30（前次2.43，平均约2.47），间接认购50.5%；周一$690亿2年期与$700亿5年期“weak demand”。10Y 5.07%（前值5.04%），盘中高5.10%；30Y 5.46%；2Y 4.85%；2s10s +22bp；10Y实际利率2.89%。",
+  "interpretation": "年末流动性压低认购倍数，但三场连续偏弱、美元走强与日元接近干预线叠加，显示海外需求与期限溢价问题。",
+  "so_what": "企业发债与贷款基准利率上升且波动加大，利率锁定对冲价值上升。",
+  "watch": [
+   "FOMC纪要",
+   "日本是否干预（可能抛售美债）",
+   "1月再融资发行规模"
+  ],
+  "chain": [
+   "拍卖需求弱",
+   "期限溢价上升",
+   "10Y升至5.07%",
+   "企业融资成本上升"
+  ],
+  "sources": [
+   {
+    "name": "StockTitan：Stock Market Today, December 29, 2026",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+    "date": "2026-12-29",
+    "type": "media"
+   },
+   {
+    "name": "Dave Weisberger（Substack newsletter）：The Fed Up Report: Closing Recap, Tuesday December 29, 2026",
+    "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-c84",
+    "date": "2026-12-29",
+    "type": "newsletter"
+   }
+  ],
+  "indicators": [
+   "ust10y",
+   "ust2y"
+  ]
+ },
+ {
+  "id": "e-2026-12-30-micron-cxmt-memory-selloff",
+  "date": "2026-12-29",
+  "published": "2026-12-30",
+  "importance": 4,
+  "category": "Corporate",
+  "market": "Equities",
+  "geography": "US",
+  "regions": [
+   "US",
+   "CN",
+   "INTL"
+  ],
+  "sectors": [
+   "Semis & Memory",
+   "TMT"
+  ],
+  "companies": [
+   "Micron",
+   "CXMT",
+   "Nvidia",
+   "SK Hynix",
+   "Samsung Electronics"
+  ],
+  "themes": [
+   "global-trade"
+  ],
+  "verification": "media",
+  "title": "Micron跌4.54%，存储股因CXMT竞争担忧连跌",
+  "summary": "五角大楼将CXMT移出中国军事企业清单后，Micron两天累计约−6.3%；今早SK Hynix −3.8%、Samsung −3%；Nvidia −1.23%，SMH −1.7%。",
+  "facts": "StockTitan：Micron −4.54%，市场担心CXMT竞争；CXMT移除于周一提交，系为遵守8月Hesai案法院裁决；Nvidia −1.23%；SMH −1.70%。AP（12月30日）：SK Hynix −3.8%、Samsung −3%、Tokyo Electron −1.5%；Nvidia年初至今约−25%。",
+  "interpretation": "CXMT去标签增加全球DRAM供给预期、压缩价格上行空间；设备股周一反弹未能延续。",
+  "so_what": "存储客户的库存融资与营运资金额度需复核；设备与存储风险方向分化。",
+  "watch": [
+   "1月1日芯片法案生效后的执行细则",
+   "DRAM合约价",
+   "CXMT海外客户进展"
+  ],
+  "chain": [
+   "CXMT移出1260H",
+   "DRAM竞争预期上升",
+   "Micron与韩国存储股下跌"
+  ],
+  "sources": [
+   {
+    "name": "StockTitan：Stock Market Today, December 29, 2026",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+    "date": "2026-12-29",
+    "type": "media"
+   },
+   {
+    "name": "AP（经 ABC News）：Asian shares are mixed after a pullback in major tech stocks drags Wall St lower",
+    "url": "https://abcnews.com/Business/wireStory/asian-shares-mixed-after-pullback-major-tech-stocks-139254049",
+    "date": "2026-12-30",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "mover": {
+   "ticker": "MU",
+   "move": "−4.54%"
+  }
+ },
+ {
+  "id": "e-2026-12-30-alphabet-gemini-code-breach",
+  "date": "2026-12-29",
+  "published": "2026-12-30",
+  "importance": 4,
+  "category": "Corporate",
+  "market": "Equities",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "AI",
+   "TMT"
+  ],
+  "companies": [
+   "Alphabet",
+   "Okta"
+  ],
+  "themes": [
+   "ai-regulation"
+  ],
+  "verification": "media",
+  "title": "Alphabet披露Gemini模型代码在云测试环境中被复制",
+  "summary": "Alphabet 8-K：入侵者12月24–25日复制两款Gemini 4模型版本的代码，称未涉及客户、用户或训练数据；GOOGL −1.59%，网络安全股上涨。",
+  "facts": "StockTitan（引SEC 8-K）：代码来自“Gemini 4 Hydrogen”与“Gemini 4 Carbon”版本，位于云测试环境，发生于12月24–25日；Google已封锁访问，未涉及客户、用户或训练数据。GOOGL −1.59%；BUG ETF +2.31%，Okta +4.99%。是否涉及模型权重、入侵者身份未披露。",
+  "interpretation": "市场暂按“代码而非权重”定价，仅给出约1.6%折价；事件将成为2月AI CEO听证的话题。",
+  "so_what": "网络安全预算被迫增加，相关供应商收入能见度提升。",
+  "watch": [
+   "是否涉及模型权重",
+   "监管与国会反应",
+   "其他AI实验室的类似披露"
+  ],
+  "chain": [
+   "Gemini代码被复制",
+   "8-K披露",
+   "GOOGL下跌",
+   "网络安全股上涨"
+  ],
+  "sources": [
+   {
+    "name": "StockTitan：Stock Market Today, December 29, 2026",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+    "date": "2026-12-29",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "mover": {
+   "ticker": "GOOGL",
+   "move": "−1.59%"
+  }
+ },
+ {
+  "id": "e-2026-12-30-fomc-minutes-preview",
+  "date": "2026-12-30",
+  "published": "2026-12-30",
+  "importance": 4,
+  "category": "Policy",
+  "market": "Rates",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "expectation",
+  "title": "今晚19:00 London发布12月FOMC纪要，1月加息概率约82%",
+  "summary": "12月加息至4.00%–4.25%，SEP 2027年末中位数4.625%；CME FedWatch显示1月再加息概率约82%。",
+  "facts": "StockTitan：SEP 2027年末中位数4.625%，18位官员中8位在4.875%；CME FedWatch 1月加息概率82%（引Yahoo）；纪要12月30日14:00 ET发布。Longbridge标题称约85%。Weisberger预计2027年加息50–75bps（个人观点）。",
+  "interpretation": "加息已被充分定价，纪要的意外更可能偏鸽；若强调通胀粘性，市场将开始定价1月之后的加息。",
+  "so_what": "浮动利率客户的利息成本路径取决于纪要信号。",
+  "watch": [
+   "“further firming”措辞与人数",
+   "短期融资市场讨论",
+   "1月26–27日FOMC"
+  ],
+  "chain": [
+   "FOMC纪要",
+   "1月加息概率变化",
+   "2Y与10Y重新定价"
+  ],
+  "sources": [
+   {
+    "name": "StockTitan：Stock Market Today, December 29, 2026",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+    "date": "2026-12-29",
+    "type": "media"
+   },
+   {
+    "name": "Longbridge：Fed Minutes Land Wednesday With January Hike Odds at 85%",
+    "url": "https://longbridge.com/en/news/309835854",
+    "date": "2026-12-29",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "fedfunds",
+   "dotplot"
+  ]
+ },
+ {
+  "id": "e-2026-12-30-case-shiller-oct",
+  "date": "2026-12-29",
+  "published": "2026-12-30",
+  "importance": 2,
+  "category": "Macro",
+  "market": "Macro",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle",
+   "consumer-spending"
+  ],
+  "verification": "media",
+  "title": "Case-Shiller 20城房价10月+2.4% y/y，符合预期",
+  "summary": "20城+2.4%（预期2.4%，前值2.6%），全国+1.9%（前值2.1%）；FHFA 10月−0.6% m/m。",
+  "facts": "Weisberger（引S&P DJI）：20城+2.4% y/y，预期2.4%，前值2.6%；全国+1.9%，前值2.1%；FHFA −0.6% m/m、+1.5% y/y（预期与前值未核实）。Dallas Fed德州服务业12月：营收3.0、就业8.4、投入价格36.0、工资19.1（前值16.5）。",
+  "interpretation": "房价增速放缓是高利率传导到住房的证据；服务业投入价格与工资分项上升则支持通胀粘性。",
+  "so_what": "住房相关消费与按揭需求偏弱，房地产客户估值承压。",
+  "watch": [
+   "新屋与成屋销售",
+   "按揭利率"
+  ],
+  "chain": [
+   "高利率",
+   "房价增速放缓"
+  ],
+  "sources": [
+   {
+    "name": "Dave Weisberger（Substack newsletter）：The Fed Up Report: Closing Recap, Tuesday December 29, 2026",
+    "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-c84",
+    "date": "2026-12-29",
+    "type": "newsletter"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-30-asia-dec30-mixed",
+  "date": "2026-12-30",
+  "published": "2026-12-30",
+  "importance": 3,
+  "category": "Markets",
+  "market": "Equities",
+  "geography": "INTL",
+  "regions": [
+   "INTL",
+   "CN",
+   "HK"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [],
+  "verification": "media",
+  "title": "亚洲周三分化：芯片拖累日韩，恒指+1.1%",
+  "summary": "日经+0.4%至60,985.36，Kospi −1.6%（与Saxo收盘口径不一致），恒指+1.1%至22,744.52，上证−0.1%；日韩周四起休市至1月4日。",
+  "facts": "AP：日经+0.4%至60,985.36，Kospi −1.6%至5,153.39，台股−0.2%，恒指+1.1%至22,744.52，上证−0.1%至3,560.65，ASX 200 −0.1%至9,067.80；SK Hynix −3.8%。Saxo：Kospi周二收盘5,160.97（按此AP跌幅约−0.15%），日经周二收60,755.81，恒指22,496.09。",
+  "interpretation": "韩国存储股跟随Micron；香港受假期后补涨与新股热度支撑；年末休市前减仓可能放大波动。",
+  "so_what": "亚洲芯片链客户年末估值与抵押品价值波动加大。",
+  "watch": [
+   "12月31日港澳半日市",
+   "中国PMI",
+   "1月4日日韩重开"
+  ],
+  "chain": [
+   "Micron下跌",
+   "韩国存储股跟跌",
+   "香港独立反弹"
+  ],
+  "sources": [
+   {
+    "name": "AP（经 ABC News）：Asian shares are mixed after a pullback in major tech stocks drags Wall St lower",
+    "url": "https://abcnews.com/Business/wireStory/asian-shares-mixed-after-pullback-major-tech-stocks-139254049",
+    "date": "2026-12-30",
+    "type": "media"
+   },
+   {
+    "name": "Saxo：Asia Market Quick Take – 30 December 2026",
+    "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--30-december-2026-30122026",
+    "date": "2026-12-30",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-30-stanchart-outage-hkma",
+  "date": "2026-12-29",
+  "published": "2026-12-30",
+  "importance": 4,
+  "category": "Banking",
+  "market": "Banking",
+  "geography": "HK",
+  "regions": [
+   "HK",
+   "UK",
+   "INTL"
+  ],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "companies": [
+   "Standard Chartered"
+  ],
+  "themes": [],
+  "verification": "media",
+  "title": "渣打一个月内第二次多市场宕机，HKMA要求报告",
+  "summary": "12月28日香港、马来西亚、新加坡数字银行服务中断，12月29日恢复；HKMA“highly concerned”；媒体标题称当天香港银行经贴现窗借入HK$353亿。",
+  "facts": "PYMNTS：12月28日香港、马来西亚、新加坡受影响，渣打称“not cyber security-related”；本月早前曾因“unusual” activity暂停亚洲与非洲多个市场服务约45小时。SCMP：12月29日称“fully resumed”；HKMA表示“highly concerned”，指出并非首次，要求提交报告与“effective measures”。Startup Fortune/Bloomberg标题：香港银行当天借入HK$353亿，HKMA隔夜贷款创纪录（正文未读）。渣打伦敦股价12月29日−0.4%（本站快照）。",
+  "interpretation": "若HK$353亿属实，说明一家结算行的IT故障转化为同业流动性需求，运营韧性问题升级。",
+  "so_what": "企业客户应检查主办行集中度、备用账户与FPS多银行设置。",
+  "watch": [
+   "HKMA是否采取进一步监管措施",
+   "渣打事故报告",
+   "PRA/FCA是否关注"
+  ],
+  "chain": [
+   "渣打系统中断",
+   "结算资金缺口",
+   "贴现窗借款",
+   "HKMA监管介入"
+  ],
+  "sources": [
+   {
+    "name": "SCMP：Standard Chartered apologises for online banking service disruptions in Hong Kong",
+    "url": "https://www.scmp.com/news/hong-kong/society/article/3379591/standard-chartered-apologises-online-banking-service-disruptions-hong-kong",
+    "date": "2026-12-29",
+    "type": "media"
+   },
+   {
+    "name": "PYMNTS：Standard Chartered Suffers Digital Banking Outage in Asia",
+    "url": "https://www.pymnts.com/news/banking/2026/standard-chartered-suffers-digital-banking-outage-asia/",
+    "date": "2026-12-28",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-30-hk-ipo-alkaidsemi",
+  "date": "2026-12-29",
+  "published": "2026-12-30",
+  "importance": 2,
+  "category": "Capital Markets",
+  "market": "Equities",
+  "geography": "HK",
+  "regions": [
+   "HK",
+   "CN"
+  ],
+  "sectors": [
+   "Semis & Memory",
+   "TMT"
+  ],
+  "companies": [
+   "Alkaidsemi"
+  ],
+  "themes": [],
+  "verification": "reported",
+  "title": "芯片设计商Alkaidsemi香港上市首日涨94%，Kunlun跌16%",
+  "summary": "Reuters标题：Alkaidsemi首日收涨94%，Kunlun下跌16%；南向资金12月29日净卖出HK$24.21亿。",
+  "facts": "Reuters标题（12月29日，正文未读）：Alkaidsemi首日收涨94%、Kunlun跌16%。Moomoo标题：南向资金净卖出HK$24.21亿，保险资金继续增持。",
+  "interpretation": "进口替代逻辑支撑中国本土芯片设计股，但首日表现两极分化，市场在挑选。",
+  "so_what": "年末香港新股活跃，ECM与过桥融资机会延续。",
+  "watch": [
+   "年末其他新股首日表现",
+   "芯片法案生效后的估值"
+  ],
+  "chain": [
+   "芯片法案",
+   "进口替代预期",
+   "本土芯片设计股受追捧"
+  ],
+  "sources": [
+   {
+    "name": "Reuters（经 Google News）：Chinese chip designer Alkaidsemi ends up 94% in Hong Kong debut; Kunlun falls 16%",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVnhPVWtJNE1KVGFNODJsWEVxcF92VGhWQk80TFc1X0xDY1hIUmZJUmkwV1d2c3hZYVltaFh5d2dWYVJ5d2V3UEVUMm9BbGtlTWVZRDUxNG0xdGMwVlY5Rk1XWXh3UzFoZ296bHVLV18yb2lDdUZ",
+    "date": "2026-12-29",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-30-china-loan-subsidy-2027",
+  "date": "2026-12-30",
+  "published": "2026-12-30",
+  "importance": 3,
+  "category": "Policy",
+  "market": "Policy",
+  "geography": "CN",
+  "regions": [
+   "CN"
+  ],
+  "sectors": [
+   "Banks",
+   "Consumer & Retail"
+  ],
+  "companies": [
+   "Lufax"
+  ],
+  "themes": [
+   "consumer-spending",
+   "credit-cycle"
+  ],
+  "verification": "media",
+  "title": "中国将贷款财政贴息延长至2027年末，注资融资担保基金100亿元",
+  "summary": "中小微、设备更新、服务业与个人消费贷款贴息延至2027年末；陆金所预警2026年净亏损最多197亿元。",
+  "facts": "Saxo：贴息延长至2027年末，覆盖中小微企业、设备更新、服务业与个人消费贷款；向国家融资担保基金注资100亿元；陆金所预警2026年净亏损最多197亿元。Weisberger：人民银行12月29日净回笼1,530亿元。官方原文未读取。",
+  "interpretation": "财政贴息在不压缩银行净息差的前提下降低实际融资成本；担保基金注资分担小微信用风险，陆金所亏损显示风险真实存在。",
+  "so_what": "中资银行贷款需求获支撑；小微信贷资产质量仍需警惕。",
+  "watch": [
+   "12月31日官方PMI",
+   "1月LPR",
+   "财政部原文细则"
+  ],
+  "chain": [
+   "财政贴息",
+   "实际融资成本下降",
+   "贷款需求回升"
+  ],
+  "sources": [
+   {
+    "name": "Saxo：Asia Market Quick Take – 30 December 2026",
+    "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--30-december-2026-30122026",
+    "date": "2026-12-30",
+    "type": "media"
+   },
+   {
+    "name": "Dave Weisberger（Substack newsletter）：The Fed Up Report: Closing Recap, Tuesday December 29, 2026",
+    "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-c84",
+    "date": "2026-12-29",
+    "type": "newsletter"
+   }
+  ],
+  "indicators": [
+   "lpr"
+  ]
+ },
+ {
+  "id": "e-2026-12-30-oil-falls-hormuz",
+  "date": "2026-12-30",
+  "published": "2026-12-30",
+  "importance": 3,
+  "category": "Commodities",
+  "market": "Commodities",
+  "geography": "INTL",
+  "regions": [
+   "INTL",
+   "US"
+  ],
+  "sectors": [
+   "Energy & Resources"
+  ],
+  "companies": [],
+  "themes": [
+   "global-trade"
+  ],
+  "verification": "media",
+  "title": "霍尔木兹袭击未阻止油价回落：Brent今早约$86",
+  "summary": "Brent今早−1.3%至$86.01、WTI −1.3%至$77.94；周二WTI收$78.76；UKMTO称周一两艘油轮在阿曼附近被击中。",
+  "facts": "AP：Brent −1.3%至$86.01，WTI −1.3%至$77.94。Weisberger：WTI 2月合约周二收$78.76，Brent约$86.87，黄金$3,554.60（−1.46%）。StockTitan引UKMTO：周一两艘油轮在阿曼附近过霍尔木兹时被击中。CNBC标题：Trump称美国对霍尔木兹有“total control”。",
+  "interpretation": "市场更相信供应不会中断，袭击成本体现在运费保险而非油价。",
+  "so_what": "能源客户2027年预算不宜假设$90以上油价；中东航线贸易融资成本仍高。",
+  "watch": [
+   "霍尔木兹事件数",
+   "OPEC+会议",
+   "美伊谈判"
+  ],
+  "chain": [
+   "油轮遇袭",
+   "美方称控制海峡",
+   "油价回落"
+  ],
+  "sources": [
+   {
+    "name": "AP（经 ABC News）：Asian shares are mixed after a pullback in major tech stocks drags Wall St lower",
+    "url": "https://abcnews.com/Business/wireStory/asian-shares-mixed-after-pullback-major-tech-stocks-139254049",
+    "date": "2026-12-30",
+    "type": "media"
+   },
+   {
+    "name": "Dave Weisberger（Substack newsletter）：The Fed Up Report: Closing Recap, Tuesday December 29, 2026",
+    "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-c84",
+    "date": "2026-12-29",
+    "type": "newsletter"
+   },
+   {
+    "name": "StockTitan：Stock Market Today, December 29, 2026",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+    "date": "2026-12-29",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "brent",
+   "wti"
+  ]
+ },
+ {
+  "id": "e-2026-12-30-ftse-reopen-flat",
+  "date": "2026-12-29",
+  "published": "2026-12-30",
+  "importance": 2,
+  "category": "Markets",
+  "market": "Equities",
+  "geography": "UK",
+  "regions": [
+   "UK"
+  ],
+  "sectors": [
+   "Banks",
+   "Energy & Resources"
+  ],
+  "companies": [
+   "HSBC",
+   "Standard Chartered",
+   "Lloyds Banking Group",
+   "NatWest Group"
+  ],
+  "themes": [],
+  "verification": "media",
+  "title": "伦敦假期后重开：FTSE 100持平，能源托底",
+  "summary": "FTSE 100约10,946.64，与12月24日收盘持平；FTSE 250 +0.5%；HSBC −0.9%、渣打 −0.4%，Lloyds、NatWest上涨。",
+  "facts": "本站快照（16:22 London）：FTSE 100 10,946.64（12月24日收盘10,946.32，BBN Times），FTSE 250 24,882.3（+0.50%）；HSBC 1,219.6p（−0.89%）、渣打1,919.5p（−0.39%）、Lloyds 94.96p（+0.34%）、NatWest 600.8p（+0.47%）。Reuters标题：Energy stocks lift FTSE 100 as markets weigh US strikes。",
+  "interpretation": "英国本地银行上涨、亚洲业务银行下跌；英镑走弱主要源于美元走强。",
+  "so_what": "英国客户的汇率风险主要来自美元端。",
+  "watch": [
+   "12月31日伦敦提前收市",
+   "1月1日能源价格上限上调"
+  ],
+  "chain": [
+   "伦敦重开",
+   "能源股上涨",
+   "FTSE持平"
+  ],
+  "sources": [
+   {
+    "name": "本站 market.json（Yahoo Finance delayed）快照",
+    "url": "https://katherinemt0225-art.github.io/finance-news/data/market.json",
+    "date": "2026-12-29",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "gbpusd"
+  ]
+ },
+ {
+  "id": "e-2026-12-30-house-ai-ceo-hearing-feb",
+  "date": "2026-12-29",
+  "published": "2026-12-30",
+  "importance": 3,
+  "category": "Policy",
+  "market": "Policy",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "AI",
+   "TMT"
+  ],
+  "companies": [
+   "Tesla",
+   "Anthropic",
+   "OpenAI",
+   "Meta"
+  ],
+  "themes": [
+   "ai-regulation"
+  ],
+  "verification": "media",
+  "title": "众议院能源与商业委员会：AI CEO将于2月出席听证",
+  "summary": "候任主席Frank Pallone宣布Musk、Amodei、Altman、Zuckerberg等前沿AI公司CEO将于2月出席听证。",
+  "facts": "CNBC（12月29日）：Pallone宣布前沿AI公司CEO将于2月在委员会作证；具体日期未公布。",
+  "interpretation": "民主党掌控两院后AI监管成为早期议题；Gemini代码泄露为听证提供话题。",
+  "so_what": "AI公司估值与数据中心融资的监管不确定性上升。",
+  "watch": [
+   "听证日期",
+   "议题范围（安全、数据中心能耗、出口）"
+  ],
+  "chain": [
+   "新国会",
+   "AI CEO听证",
+   "AI监管预期上升"
+  ],
+  "sources": [
+   {
+    "name": "CNBC：House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+    "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+    "date": "2026-12-29",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-30-moderna-patent-appeal",
+  "date": "2026-12-29",
+  "published": "2026-12-30",
+  "importance": 2,
+  "category": "Corporate",
+  "market": "Equities",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "Healthcare"
+  ],
+  "companies": [
+   "Moderna",
+   "Arbutus Biopharma"
+  ],
+  "themes": [],
+  "verification": "media",
+  "title": "Moderna新冠疫苗专利上诉胜诉，股价+6.89%",
+  "summary": "上诉法院在与Arbutus/Genevant的专利案中支持Moderna；Moderna +6.89%，Arbutus −18.21%。",
+  "facts": "StockTitan：Moderna +6.89%，Arbutus −18.21%；Arbutus可能寻求全庭复审或最高法院审查；Moderna已按3月和解支付$9.5亿，若上诉最终失败还需支付最多$13亿。",
+  "interpretation": "或有负债的不确定性下降，改善Moderna现金流可见度。",
+  "so_what": "医疗客户的诉讼或有负债是授信时的关键变量。",
+  "watch": [
+   "Arbutus是否申请复审"
+  ],
+  "chain": [
+   "上诉判决",
+   "或有负债下降",
+   "股价上涨"
+  ],
+  "sources": [
+   {
+    "name": "StockTitan：Stock Market Today, December 29, 2026",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+    "date": "2026-12-29",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "mover": {
+   "ticker": "MRNA",
+   "move": "+6.89%"
+  }
+ },
+ {
+  "id": "e-2026-12-30-korea-bank-blockchain-sandbox",
+  "date": "2026-12-29",
+  "published": "2026-12-30",
+  "importance": 2,
+  "category": "Banking",
+  "market": "Banking",
+  "geography": "INTL",
+  "regions": [
+   "INTL"
+  ],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "companies": [],
+  "themes": [
+   "digital-infrastructure"
+  ],
+  "verification": "reported",
+  "title": "韩国放行银行区块链支付沙盒，排除稳定币",
+  "summary": "多家媒体标题称韩国FSC给予银行区块链支付与转账沙盒豁免，但排除稳定币。",
+  "facts": "Cryptopolitan、The Defiant、Crypto News等标题（12月29日，正文未读）：韩国允许银行进行区块链试点，但不包括稳定币；一则标题称豁免于12月3日授予。",
+  "interpretation": "与亚洲监管路径一致：允许银行用区块链做结算，对私营稳定币保持距离。",
+  "so_what": "银行主导的存款代币与代币化支付在亚洲扩展。",
+  "watch": [
+   "FSC正式文件",
+   "参与银行名单"
+  ],
+  "chain": [
+   "监管沙盒",
+   "银行区块链支付试点"
+  ],
+  "sources": [
+   {
+    "name": "Cryptopolitan（经 Google News）：South Korea opens blockchain to banks as crypto firms face money laundering fines",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWFFyTzFNdENXQWdlRlVSazFodHpubFRERG91U2pHMktzRUYwMTMtLUJSY1pkR1F4Z2RYTlhSbE1STU5VTkdwX0hhWGJRdTFvTVctclNjUEJJYnFXMmw2U3NZeUVDcy1XZVdoVlkwNm5fNF9VRjZ",
+    "date": "2026-12-29",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-30-sellside-2027-ai-debt",
+  "date": "2026-12-29",
+  "published": "2026-12-30",
+  "importance": 3,
+  "category": "Credit",
+  "market": "Credit",
+  "geography": "US",
+  "regions": [
+   "US",
+   "INTL"
+  ],
+  "sectors": [
+   "AI",
+   "Data Centres",
+   "TMT"
+  ],
+  "companies": [
+   "Wells Fargo",
+   "Morgan Stanley",
+   "Goldman Sachs",
+   "Oracle"
+  ],
+  "themes": [
+   "ai-infrastructure-financing",
+   "credit-cycle",
+   "private-credit"
+  ],
+  "verification": "reported",
+  "title": "卖方2027展望：AI现金流考验与近万亿美元AI债务供给",
+  "summary": "媒体标题：Wells Fargo把2027年S&P目标下调至8,400；Morgan Stanley预计2027年AI债务交易$9,400亿；GSAM警告AI债务可能推高融资成本。",
+  "facts": "BigGo Finance标题：Wells Fargo下调2027年S&P 500目标至8,400，称AI交易面临“cash-flow test”。shattered.io标题：Morgan Stanley Sees $940B of AI Debt Deals in 2027。Citywire标题：GSAM warns AI debt could raise borrowing costs。TIKR评论标题引Morgan Stanley：警惕AI投资周期突然结束，Oracle债券会最先下跌。均未读正文。",
+  "interpretation": "AI债务与国债争夺长期资金，可能解释拍卖疲弱与曲线熊陡；FCF为负的大型资本开支企业首当其冲。",
+  "so_what": "非AI企业的发债窗口可能被挤占，需提前规划发行时点。",
+  "watch": [
+   "1月IG发行规模",
+   "超大规模云厂商发债",
+   "Oracle信用利差"
+  ],
+  "chain": [
+   "AI资本开支",
+   "AI债务供给上升",
+   "期限溢价与利差上升",
+   "企业融资成本上升"
+  ],
+  "sources": [
+   {
+    "name": "BigGo Finance（经 Google News）：Wells Fargo Cuts 2027 S&P 500 Target to 8,400",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wMVpsTk9tRllXZXJaZDViU2swZXNCOFdrTmhITUlraWJjQ0ZrWW4wbVFWMTBBaGtwWlZEeFR3Yno3OFVZT243cEM5ZGRvUnQxel80aFNUV1lsQWxYZ2hBcm1FWS1rUWJMX0FrTE0wNmh5Q2dQV1E",
+    "date": "2026-12-29",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "creditspread"
+  ],
+  "desks": [
+   "buyside"
+  ]
+ },
+ {
+  "id": "e-2026-12-30-poundstretcher-brink",
+  "date": "2026-12-29",
+  "published": "2026-12-30",
+  "importance": 2,
+  "category": "Corporate",
+  "market": "Equities",
+  "geography": "UK",
+  "regions": [
+   "UK"
+  ],
+  "sectors": [
+   "Consumer & Retail"
+  ],
+  "companies": [
+   "Poundstretcher"
+  ],
+  "themes": [
+   "consumer-spending",
+   "credit-cycle"
+  ],
+  "verification": "reported",
+  "title": "英国折扣零售商Poundstretcher据报濒临破产",
+  "summary": "FT标题称Poundstretcher“on brink of collapse”；门店、债权人与顾问未核实。",
+  "facts": "FT标题（12月29日，正文未读）：Discount retailer Poundstretcher on brink of collapse。",
+  "interpretation": "1月能源价格上限上调约26%叠加人工与租金成本，低利润率折扣零售最脆弱。",
+  "so_what": "供应商应收账款与信用保险首先受影响；ABL借款基数评估频率可能需提高。",
+  "watch": [
+   "是否任命管理人",
+   "门店关闭数量"
+  ],
+  "chain": [
+   "成本上升",
+   "现金流紧张",
+   "破产风险"
+  ],
+  "sources": [
+   {
+    "name": "Financial Times（经 Google News）：Discount retailer Poundstretcher on brink of collapse",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT3VUZll2Q3cyZno3Y2EtSWxYbEZ0V25meUI4ZzlraS1NSHljN0NfbUc4Rm80LTFWZS1uUjZZTFotMk1LYXRrOUFYZVctNTVmOWFVeGpzMVFsXzFvczJUTUk4UWxKTGwyNnQtR3BaQ1R0MzhDMFR",
+    "date": "2026-12-29",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
   "id": "e-2026-12-29-us-strikes-cuba",
   "date": "2026-12-28",
   "published": "2026-12-29",
@@ -24,7 +900,7 @@
   "verification": "media",
   "title": "美国空袭哈瓦那军事设施，古巴断交",
   "summary": "美国战机12月28日凌晨轰炸哈瓦那军事设施与港口海军船厂，Trump称目标是古巴无人机与导弹项目；古巴断绝外交关系、驱逐美国外交官。",
-  "facts": "AP：打击摧毁一处军事设施和哈瓦那港一个海军船厂，Trump称旨在“eliminate”古巴无人机和导弹项目；古巴断绝仅存外交关系并驱逐美国外交官。Reuters：截至周二古巴未军事报复。MB Edge：Trump称“phase one”，但对WSJ称“not looking for”更多打击；FAA关闭古巴领空，American Airlines取消24个航班；Schumer称“reckless military adventurism”。伤亡未披露。",
+  "facts": "AP：打击摧毁一处军事设施和哈瓦那港一个海军船厂，Trump称旨在“eliminate”古巴无人机和导弹项目；古巴断绝仅存外交关系并驱逐美国外交官。Reuters：截至周二古巴未军事报复。MB Edge：Trump称“phase one”，但对WSJ称“not looking for”更多打击；FAA关闭古巴领空，American Airlines取消24个航班；Schumer称“reckless military adventurism”。伤亡未披露。 更新（12月30日）：联合国安理会12月29日举行紧急会议（结果未核实）；Trump称与古巴高层的对话将继续；FAA缩小禁飞范围，部分领空禁令至12月30日14:00 ET；American Airlines暂停古巴航班至1月1日（StockTitan；CNBC标题称至少至1月2日）。",
   "interpretation": "市场视为有限度一次性行动；经济敞口集中在航空、邮轮与加勒比旅游；新国会可能推动战争权力决议。",
   "so_what": "旅游、邮轮、航空客户关注一季度现金流；防务股未涨，不代表新采购需求。",
   "watch": [
@@ -57,6 +933,12 @@
     "url": "https://miltonbergedge.com/daily/2026-12-28",
     "date": "2026-12-28",
     "type": "newsletter"
+   },
+   {
+    "name": "StockTitan：Stock Market Today, December 29, 2026",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+    "date": "2026-12-29",
+    "type": "media"
    }
   ],
   "indicators": []
@@ -346,7 +1228,7 @@
   "verification": "media",
   "title": "美国国防部将长鑫存储（CXMT）移出1260H中国军事企业清单",
   "summary": "AP：国防部经Federal Register公告移出CXMT，CXMT上海股价+0.7%；Micron −1.83%。",
-  "facts": "AP：美国国防部经Federal Register公告，将CXMT移出“在美国运营的中国军事企业”清单；CXMT在上海涨0.7%。MB Edge引Yahoo Finance称Micron下跌与此相关（−1.83%）。",
+  "facts": "AP：美国国防部经Federal Register公告，将CXMT移出“在美国运营的中国军事企业”清单；CXMT在上海涨0.7%。MB Edge引Yahoo Finance称Micron下跌与此相关（−1.83%）。 更新（12月30日）：StockTitan称移除系为遵守8月Hesai案法院裁决；Micron 12月29日再跌4.54%，两天累计约−6.3%。",
   "interpretation": "国会收紧芯片出口的同时，行政部门放松对中国存储企业的标签，印证“执行偏松”。",
   "so_what": "美国存储厂商面临竞争压力；设备商受益于执行偏松。",
   "watch": [
@@ -370,6 +1252,12 @@
     "url": "https://miltonbergedge.com/daily/2026-12-28",
     "date": "2026-12-28",
     "type": "newsletter"
+   },
+   {
+    "name": "StockTitan：Stock Market Today, December 29, 2026",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+    "date": "2026-12-29",
+    "type": "media"
    }
   ],
   "indicators": []
@@ -446,7 +1334,7 @@
   "verification": "media",
   "title": "霍尔木兹海峡又有两艘油轮被击中，油价小幅偏强",
   "summary": "Reuters：另有两艘油轮在霍尔木兹被击中；AP称Brent +1.1%至$88.98，Reuters称Brent持平于$90.15（合约月份可能不同）。",
-  "facts": "Reuters（12月29日）：两艘油轮在通过霍尔木兹海峡时被击中；WTI +0.2%至$80.06，Brent持平于$90.15。AP：Brent +1.1%至$88.98，WTI +1.2%至$80.82。MB Edge：12月28日WTI 2月合约$80.19（−0.91%），天然气1月合约约$2.96（跌近14%）。",
+  "facts": "Reuters（12月29日）：两艘油轮在通过霍尔木兹海峡时被击中；WTI +0.2%至$80.06，Brent持平于$90.15。AP：Brent +1.1%至$88.98，WTI +1.2%至$80.82。MB Edge：12月28日WTI 2月合约$80.19（−0.91%），天然气1月合约约$2.96（跌近14%）。 更新（12月30日）：StockTitan引UKMTO称两艘油轮于周一在阿曼附近被击中；油价此后回落，Brent 12月30日早约$86.01（AP）。",
   "interpretation": "油价对航运袭击的反应越来越小，风险更多体现在运费与保险费上。",
   "so_what": "中东航线贸易融资客户的运输与保险成本持续偏高。",
   "watch": [
@@ -476,6 +1364,12 @@
     "url": "https://miltonbergedge.com/daily/2026-12-28",
     "date": "2026-12-28",
     "type": "newsletter"
+   },
+   {
+    "name": "StockTitan：Stock Market Today, December 29, 2026",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+    "date": "2026-12-29",
+    "type": "media"
    }
   ],
   "indicators": [

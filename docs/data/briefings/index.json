@@ -1,5 +1,72 @@
 [
  {
+  "date": "2026-12-30",
+  "title": "Market & AI Intelligence Report",
+  "subtitle": "2026年12月30日｜星期三｜09:00 UK Time · 覆盖 12月29日早—12月30日早",
+  "file": "briefings/2026-12-30.html",
+  "headline": "美股连跌、S&P death cross × 7年期拍卖需求五年最弱、10Y 5.07% × Micron −4.5%、Gemini代码被窃 × 渣打再宕机、HKMA介入 × 今晚FOMC纪要",
+  "regime": {
+   "label": "利率重新主导：长端上行压制科技与利率敏感板块",
+   "basis": "Interpretation（基于报告事实，非模型打分；行情来自AP与newsletter）",
+   "evidence": [
+    "S&P −0.34%，death cross（StockTitan）",
+    "7年期bid-to-cover 2.30，2021年12月以来最低（StockTitan）",
+    "10Y 5.07%，2s10s +22bp（Weisberger）",
+    "XLC −0.84%、XLRE −0.69%，XLE +1.30%（Weisberger）",
+    "1月加息概率约82%（CME FedWatch，经StockTitan）"
+   ]
+  },
+  "missed": [
+   "S&P −0.34%至7,393.40，Nasdaq −0.61%，S&P出现death cross",
+   "7年期美债拍卖bid-to-cover 2.30，三场拍卖连续偏弱",
+   "10Y升至5.07%，曲线熊陡",
+   "Micron −4.54%（CXMT竞争担忧），今早SK Hynix −3.8%",
+   "Alphabet披露Gemini模型代码被复制，网络安全股上涨",
+   "渣打一个月内第二次宕机，HKMA要求报告",
+   "中国贷款贴息延长至2027年末",
+   "油价回落：Brent今早约$86",
+   "AI CEO将于2月出席众议院听证",
+   "今晚19:00 FOMC纪要"
+  ],
+  "banking": [
+   {
+    "sector": "FIG / 支付",
+    "change": "渣打再次宕机；媒体称贴现窗借款HK$353亿",
+    "opportunity": "多银行现金管理、备用支付通道",
+    "risk": "结算行故障引发同业流动性需求"
+   },
+   {
+    "sector": "全行业 / 利率",
+    "change": "拍卖疲弱，10Y 5.07%，曲线熊陡",
+    "opportunity": "发债前利率锁定、利率上限对冲",
+    "risk": "再融资成本上升"
+   },
+   {
+    "sector": "TMT / Data Centres",
+    "change": "卖方展望：AI现金流考验、AI债务供给近万亿",
+    "opportunity": "AI基础设施项目融资与债券承销",
+    "risk": "FCF为负的资本开支；发行窗口拥挤"
+   },
+   {
+    "sector": "Semis & Memory",
+    "change": "Micron两天约−6%，韩国存储股跟跌",
+    "opportunity": "库存融资与营运资金额度复核",
+    "risk": "DRAM价格竞争"
+   },
+   {
+    "sector": "Consumer & Retail（UK）",
+    "change": "Poundstretcher据报濒临破产",
+    "opportunity": "供应商应收账款融资、库存ABL",
+    "risk": "折扣零售违约与供应链传染"
+   }
+  ],
+  "knowledge": {
+   "term": "Bid-to-Cover Ratio",
+   "zh": "认购倍数",
+   "text": "国债拍卖中投标总额除以发行额，衡量需求强弱。12月29日7年期美债的认购倍数为2.30，为2021年12月以来最低（前次2.43）。拍卖需求弱时，财政部只能以更高收益率发行，进而抬高企业债与贷款的定价基准。看认购倍数时也要看间接投标人占比（通常代表海外需求），本次为50.5%。"
+  }
+ },
+ {
   "date": "2026-12-29",
   "title": "Market & AI Intelligence Report",
   "subtitle": "2026年12月29日｜星期二｜09:00 UK Time · 覆盖 12月28日早—12月29日早",

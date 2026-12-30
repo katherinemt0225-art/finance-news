@@ -402,7 +402,7 @@
    "released": "2026-12-09",
    "source": "Federal Reserve FOMC statement"
   },
-  "next": "2027-01-27（FOMC 1月26–27日）"
+  "next": "2026-12-30 19:00 纪要；2027-01-27（FOMC 1月26–27日；CME FedWatch 加息概率约82%）"
  },
  {
   "id": "dotplot",
@@ -485,13 +485,13 @@
    "fedfunds"
   ],
   "latest": {
-   "period": "2026-12-24 收盘",
+   "period": "2026-12-29 收盘",
    "actual": "4.85%",
    "consensus": "—",
-   "previous": "4.86%（12月23日官方）",
-   "surprise": "−1bp",
-   "released": "2026-12-24",
-   "source": "OrientInk（newsletter）；前值 U.S. Treasury（本站 market.json）"
+   "previous": "4.85%（12月28日）",
+   "surprise": "0bp；2s10s +22bp（前值+19bp）",
+   "released": "2026-12-29",
+   "source": "Dave Weisberger（newsletter，引U.S. Treasury平价收益率）"
   },
   "next": null
  },
@@ -530,13 +530,13 @@
    "ust2y"
   ],
   "latest": {
-   "period": "2026-12-28 收盘",
-   "actual": "5.03%",
+   "period": "2026-12-29 收盘",
+   "actual": "5.07%（平价收益率）",
    "consensus": "—",
-   "previous": "5.04%（12月24日）",
-   "surprise": "−1bp；周二早5.0256%（Reuters）",
-   "released": "2026-12-28",
-   "source": "AP；Reuters"
+   "previous": "5.04%（12月28日）",
+   "surprise": "+3bp；盘中高5.10%（近四周高点）；7年期拍卖bid-to-cover 2.30",
+   "released": "2026-12-29",
+   "source": "Dave Weisberger（newsletter，引U.S. Treasury）；StockTitan"
   },
   "next": null
  },
@@ -997,13 +997,13 @@
    "wti"
   ],
   "latest": {
-   "period": "2026-12-29 早盘",
-   "actual": "$88.98（AP）/ $90.15（Reuters）",
+   "period": "2026-12-30 亚洲早盘",
+   "actual": "$86.01",
    "consensus": "—",
-   "previous": "$88.22（12月24日收盘）",
-   "surprise": "AP +1.1%；Reuters持平；读数差异可能来自合约月份（未核实）",
-   "released": "2026-12-29",
-   "source": "AP；Reuters"
+   "previous": "约$86.87（12月29日 BZ=F 收盘，Weisberger）",
+   "surprise": "AP：−1.3%",
+   "released": "2026-12-30",
+   "source": "AP；Dave Weisberger（newsletter）"
   },
   "next": null
  },
@@ -1039,13 +1039,13 @@
    "brent"
   ],
   "latest": {
-   "period": "2026-12-29 早盘",
-   "actual": "$80.82（AP）/ $80.06（Reuters）",
+   "period": "2026-12-30 亚洲早盘",
+   "actual": "$77.94",
    "consensus": "—",
-   "previous": "$80.19（12月28日，2月合约，MB Edge）",
-   "surprise": "小幅上涨",
-   "released": "2026-12-29",
-   "source": "AP；Reuters；MB Edge（newsletter）"
+   "previous": "$78.76（12月29日，2月合约收盘，Weisberger）",
+   "surprise": "AP：−1.3%；12月29日Weisberger称−1.81%（按StockTitan周一结算$79.89约−1.4%）",
+   "released": "2026-12-30",
+   "source": "AP；Dave Weisberger；StockTitan"
   },
   "next": null
  },
@@ -1084,12 +1084,12 @@
    "dxy"
   ],
   "latest": {
-   "period": "2026-12-24 15:45 London",
-   "actual": "1.2803",
+   "period": "2026-12-29 16:36 London",
+   "actual": "1.2746",
    "consensus": "—",
-   "previous": "1.2736（12月23日）",
-   "surprise": "+0.5%；美元回落",
-   "released": "2026-12-24",
+   "previous": "1.2786（12月28日）",
+   "surprise": "−0.3%；美元走强",
+   "released": "2026-12-29",
    "source": "Yahoo Finance delayed（本站 market.json）"
   },
   "next": null
@@ -1126,13 +1126,13 @@
    "gbpusd"
   ],
   "latest": {
-   "period": "2026-12-29 早盘",
-   "actual": "106.37",
+   "period": "2026-12-29 收盘",
+   "actual": "106.79",
    "consensus": "—",
-   "previous": "106.43（12月28日，MB Edge）",
-   "surprise": "2026年累计约+8%（Reuters）",
+   "previous": "106.43（12月28日）",
+   "surprise": "+0.33%",
    "released": "2026-12-29",
-   "source": "Reuters"
+   "source": "Dave Weisberger（newsletter）"
   },
   "next": null
  },
@@ -1211,13 +1211,13 @@
   ],
   "related": [],
   "latest": {
-   "period": "2026-12-28 收盘",
-   "actual": "15.43",
+   "period": "2026-12-29 收盘",
+   "actual": "约15.55",
    "consensus": "—",
-   "previous": "14.82（12月24日）",
-   "surprise": "+4.1%；盘中17.29",
-   "released": "2026-12-28",
-   "source": "MB Edge（newsletter）"
+   "previous": "15.43（12月28日）",
+   "surprise": "+0.78%；盘中16.06（Weisberger）",
+   "released": "2026-12-29",
+   "source": "Yahoo Finance 侧栏快照（时间未注明）；Weisberger"
   },
   "next": null
  },

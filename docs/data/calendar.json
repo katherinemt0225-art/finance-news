@@ -604,6 +604,18 @@
  },
  {
   "date": "2026-12-29",
+  "time": "",
+  "country": "US",
+  "type": "Data",
+  "event": "Dallas Fed 德州服务业指数（12月）",
+  "importance": "Low",
+  "prev": "就业指数约0.4（推算）",
+  "consensus": "未入库",
+  "why": "服务业通胀与就业",
+  "status": "已公布：营收3.0、就业8.4、投入价格36.0、工资19.1（Weisberger）"
+ },
+ {
+  "date": "2026-12-29",
   "time": "08:00",
   "country": "UK",
   "type": "Operating data",
@@ -612,7 +624,7 @@
   "prev": "—",
   "consensus": "—",
   "why": "年终流动性",
-  "status": "今日重开"
+  "status": "已发生：FTSE 100 约10,946.64，与12月24日收盘基本持平；FTSE 250 +0.5%（本站快照）"
  },
  {
   "date": "2026-12-29",
@@ -621,10 +633,34 @@
   "type": "Economic data",
   "event": "US Case-Shiller 房价指数（10月，本周，日期待确认）",
   "importance": "Medium",
-  "prev": "未入库",
-  "consensus": "未入库",
+  "prev": "2.6%",
+  "consensus": "2.4%",
   "why": "高按揭利率下的房价",
-  "status": "预计（Trading Economics 一周前瞻）"
+  "status": "已公布：20城 +2.4% y/y（预期2.4%，前值2.6%）；全国 +1.9%；FHFA 10月 −0.6% m/m（Weisberger 引 S&P DJI）"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "15:00",
+  "country": "Global",
+  "type": "Geopolitics",
+  "event": "联合国安理会就美国空袭古巴举行紧急会议",
+  "importance": "Medium",
+  "prev": "—",
+  "consensus": "—",
+  "why": "古巴事件是否升级",
+  "status": "已发生：会议结果未核实"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "18:00",
+  "country": "US",
+  "type": "Auction",
+  "event": "US 7年期国债拍卖（$440亿）",
+  "importance": "High",
+  "prev": "bid-to-cover 2.43（11月25日）",
+  "consensus": "—",
+  "why": "长端需求与期限溢价",
+  "status": "已公布：中标4.985%，bid-to-cover 2.30（2021年12月以来最低），间接认购50.5%（StockTitan、Weisberger）"
  },
  {
   "date": "2026-12-30",
@@ -636,7 +672,7 @@
   "prev": "4.0%（11月）",
   "consensus": "未入库",
   "why": "欧元区首个12月通胀读数",
-  "status": "预计（Trading Economics）"
+  "status": "按日程：结果未核实"
  },
  {
   "date": "2026-12-30",
@@ -648,7 +684,7 @@
   "prev": "未入库",
   "consensus": "工业生产 +1.3%；零售 +2.7% y/y（Trading Economics）",
   "why": "BoJ 下一次加息时点",
-  "status": "预计"
+  "status": "按日程：结果未核实"
  },
  {
   "date": "2026-12-30",
@@ -660,8 +696,20 @@
   "prev": "—",
   "consensus": "—",
   "why": "2027年加息路径的内部分歧",
-  "status": "Confirmed（Fed 日历；Trading Economics：周三发布）",
+  "status": "Confirmed：今日19:00 London；CME FedWatch 1月加息概率约82%（Yahoo，经 StockTitan）",
   "indicator": "fedfunds"
+ },
+ {
+  "date": "2026-12-30",
+  "time": "19:00",
+  "country": "US",
+  "type": "Policy",
+  "event": "FAA 古巴部分领空禁令到期（14:00 ET）",
+  "importance": "Low",
+  "prev": "—",
+  "consensus": "—",
+  "why": "航空与邮轮客户运营",
+  "status": "预计（StockTitan）"
  },
  {
   "date": "2026-12-31",
@@ -674,6 +722,30 @@
   "consensus": "未入库",
   "why": "年末制造业景气",
   "status": "预计（Trading Economics）"
+ },
+ {
+  "date": "2026-12-31",
+  "time": "",
+  "country": "Global",
+  "type": "Holiday",
+  "event": "日本、韩国休市（至1月3日）；香港、澳大利亚半日市",
+  "importance": "Medium",
+  "prev": "—",
+  "consensus": "—",
+  "why": "年末流动性",
+  "status": "已公布（AP）"
+ },
+ {
+  "date": "2026-12-31",
+  "time": "",
+  "country": "CN",
+  "type": "Policy",
+  "event": "习近平新年贺词",
+  "importance": "Medium",
+  "prev": "—",
+  "consensus": "—",
+  "why": "经济与对美关系表述",
+  "status": "预计（Saxo）"
  },
  {
   "date": "2026-12-31",
@@ -695,7 +767,7 @@
   "type": "Economic data",
   "event": "US 每周初请失业金人数",
   "importance": "Medium",
-  "prev": "未入库",
+  "prev": "18.1万",
   "consensus": "未入库",
   "why": "11月非农−6k后的劳动力市场",
   "status": "预计（AP：周四）"
@@ -735,6 +807,18 @@
   "consensus": "—",
   "why": "新国会民主党掌控两院；芯片法案已无 pocket veto 预期；古巴空袭后的战争权力决议",
   "status": "Confirmed；芯片法案将于1月1日未经签字生效，新国会关注执行监督"
+ },
+ {
+  "date": "2027-01-04",
+  "time": "",
+  "country": "US",
+  "type": "Index",
+  "event": "日韩股市重开；IonQ 纳入 S&P MidCap 400",
+  "importance": "Low",
+  "prev": "—",
+  "consensus": "—",
+  "why": "指数调整资金流",
+  "status": "Confirmed（StockTitan）"
  },
  {
   "date": "2027-01-05",
