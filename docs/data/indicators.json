@@ -402,7 +402,7 @@
    "released": "2026-12-09",
    "source": "Federal Reserve FOMC statement"
   },
-  "next": "2026-12-30 19:00 纪要；2027-01-27（FOMC 1月26–27日；CME FedWatch 加息概率约82%）"
+  "next": "2027-01-27（FOMC 1月26–27日）；12月纪要已于12月30日公布：almost all支持继续加息"
  },
  {
   "id": "dotplot",
@@ -485,13 +485,13 @@
    "fedfunds"
   ],
   "latest": {
-   "period": "2026-12-29 收盘",
-   "actual": "4.85%",
+   "period": "2026-12-30 收盘",
+   "actual": "4.83%",
    "consensus": "—",
-   "previous": "4.85%（12月28日）",
-   "surprise": "0bp；2s10s +22bp（前值+19bp）",
-   "released": "2026-12-29",
-   "source": "Dave Weisberger（newsletter，引U.S. Treasury平价收益率）"
+   "previous": "4.85%（12月29日）",
+   "surprise": "−2bp；2s10s +23bp",
+   "released": "2026-12-30",
+   "source": "Dave Weisberger（newsletter，引Treasury平价曲线）"
   },
   "next": null
  },
@@ -530,13 +530,13 @@
    "ust2y"
   ],
   "latest": {
-   "period": "2026-12-29 收盘",
-   "actual": "5.07%（平价收益率）",
+   "period": "2026-12-30 收盘",
+   "actual": "5.06%（平价收益率）",
    "consensus": "—",
-   "previous": "5.04%（12月28日）",
-   "surprise": "+3bp；盘中高5.10%（近四周高点）；7年期拍卖bid-to-cover 2.30",
-   "released": "2026-12-29",
-   "source": "Dave Weisberger（newsletter，引U.S. Treasury）；StockTitan"
+   "previous": "5.07%（12月29日）",
+   "surprise": "−1bp；纪要后盘中由5.085%降至5.056%",
+   "released": "2026-12-30",
+   "source": "Dave Weisberger（newsletter）"
   },
   "next": null
  },
@@ -997,13 +997,13 @@
    "wti"
   ],
   "latest": {
-   "period": "2026-12-30 亚洲早盘",
-   "actual": "$86.01",
+   "period": "2026-12-31 04:20 GMT",
+   "actual": "$87.43",
    "consensus": "—",
-   "previous": "约$86.87（12月29日 BZ=F 收盘，Weisberger）",
-   "surprise": "AP：−1.3%",
-   "released": "2026-12-30",
-   "source": "AP；Dave Weisberger（newsletter）"
+   "previous": "约$84.32（按Reuters涨幅推算）；Weisberger 12月30日读数约$85.10",
+   "surprise": "+$3.11（+3.7%），伊朗打击报道",
+   "released": "2026-12-31",
+   "source": "Reuters（经Business Recorder）"
   },
   "next": null
  },
@@ -1039,13 +1039,13 @@
    "brent"
   ],
   "latest": {
-   "period": "2026-12-30 亚洲早盘",
-   "actual": "$77.94",
+   "period": "2026-12-31 04:20 GMT",
+   "actual": "$79.28",
    "consensus": "—",
-   "previous": "$78.76（12月29日，2月合约收盘，Weisberger）",
-   "surprise": "AP：−1.3%；12月29日Weisberger称−1.81%（按StockTitan周一结算$79.89约−1.4%）",
-   "released": "2026-12-30",
-   "source": "AP；Dave Weisberger；StockTitan"
+   "previous": "$77.10（12月30日16:00 ET，Weisberger）",
+   "surprise": "+$2.92（+3.8%）；12月30日因EIA库存+496万桶跌2.11%",
+   "released": "2026-12-31",
+   "source": "Reuters（经Business Recorder）；Weisberger"
   },
   "next": null
  },
@@ -1084,13 +1084,13 @@
    "dxy"
   ],
   "latest": {
-   "period": "2026-12-29 16:36 London",
-   "actual": "1.2746",
+   "period": "2026-12-30 16:16 London",
+   "actual": "1.2716",
    "consensus": "—",
-   "previous": "1.2786（12月28日）",
-   "surprise": "−0.3%；美元走强",
-   "released": "2026-12-29",
-   "source": "Yahoo Finance delayed（本站 market.json）"
+   "previous": "1.2778（12月29日）",
+   "surprise": "−0.5%；美元走强",
+   "released": "2026-12-30",
+   "source": "Yahoo Finance delayed（本站market.json）"
   },
   "next": null
  },
@@ -1126,12 +1126,12 @@
    "gbpusd"
   ],
   "latest": {
-   "period": "2026-12-29 收盘",
-   "actual": "106.79",
+   "period": "2026-12-30 收盘",
+   "actual": "106.99",
    "consensus": "—",
-   "previous": "106.43（12月28日）",
-   "surprise": "+0.33%",
-   "released": "2026-12-29",
+   "previous": "106.79",
+   "surprise": "+0.19%",
+   "released": "2026-12-30",
    "source": "Dave Weisberger（newsletter）"
   },
   "next": null
@@ -1172,13 +1172,13 @@
    "ust10y"
   ],
   "latest": {
-   "period": "—",
-   "actual": "未获取可靠收盘数据",
+   "period": "2026-12-30",
+   "actual": "HY OAS 351bp",
    "consensus": "—",
-   "previous": "—",
+   "previous": "未核实",
    "surprise": "—",
-   "released": null,
-   "source": "报告未填入未经核实的报价"
+   "released": "2026-12-30",
+   "source": "Dave Weisberger（newsletter，原始来源未注明）；IG未获取"
   },
   "next": null
  },
@@ -1211,13 +1211,13 @@
   ],
   "related": [],
   "latest": {
-   "period": "2026-12-29 收盘",
-   "actual": "约15.55",
+   "period": "2026-12-30 收盘",
+   "actual": "16.82",
    "consensus": "—",
-   "previous": "15.43（12月28日）",
-   "surprise": "+0.78%；盘中16.06（Weisberger）",
-   "released": "2026-12-29",
-   "source": "Yahoo Finance 侧栏快照（时间未注明）；Weisberger"
+   "previous": "15.55",
+   "surprise": "+8.17%；盘中17.51",
+   "released": "2026-12-30",
+   "source": "Dave Weisberger（newsletter，Yahoo数据）"
   },
   "next": null
  },
@@ -1256,8 +1256,16 @@
    "gdp_us",
    "ukgdp"
   ],
-  "latest": null,
-  "next": "2026-12-31 01:30（中国官方 PMI，预期制造业49.4、非制造业49.7）"
+  "latest": {
+   "period": "2026年12月（国家统计局官方）",
+   "actual": "制造业49.5；非制造业50.5",
+   "consensus": "FXStreet称符合预期；TE此前预期制造业49.4、非制造业49.7",
+   "previous": "制造业49.4；非制造业49.7",
+   "surprise": "制造业连续第三个月<50；非制造业回到扩张（FXStreet标题写50，正文50.5）",
+   "released": "2026-12-31",
+   "source": "国家统计局（经FXStreet）"
+  },
+  "next": "2027-01-31（1月官方PMI，日期待确认）"
  },
  {
   "id": "lpr",

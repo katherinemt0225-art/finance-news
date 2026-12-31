@@ -672,7 +672,7 @@
   "prev": "4.0%（11月）",
   "consensus": "未入库",
   "why": "欧元区首个12月通胀读数",
-  "status": "按日程：结果未核实"
+  "status": "已公布：降至九个月低点（WSJ标题，数值未核实）"
  },
  {
   "date": "2026-12-30",
@@ -688,6 +688,30 @@
  },
  {
   "date": "2026-12-30",
+  "time": "14:45",
+  "country": "US",
+  "type": "Economic data",
+  "event": "US Chicago PMI（12月）",
+  "importance": "Medium",
+  "prev": "57.4",
+  "consensus": "56.4（WSJ调查）",
+  "why": "年末制造业景气",
+  "status": "已公布：53.9，低于预期（Weisberger）"
+ },
+ {
+  "date": "2026-12-30",
+  "time": "15:30",
+  "country": "US",
+  "type": "Economic data",
+  "event": "EIA 原油库存（截至12月25日当周）",
+  "importance": "Medium",
+  "prev": "+82.8万桶",
+  "consensus": "−90万桶（WSJ调查）",
+  "why": "油价与能源客户",
+  "status": "已公布：+496万桶（Weisberger）"
+ },
+ {
+  "date": "2026-12-30",
   "time": "19:00",
   "country": "US",
   "type": "Central bank",
@@ -696,7 +720,7 @@
   "prev": "—",
   "consensus": "—",
   "why": "2027年加息路径的内部分歧",
-  "status": "Confirmed：今日19:00 London；CME FedWatch 1月加息概率约82%（Yahoo，经 StockTitan）",
+  "status": "已公布：almost all认为进一步加息可能合适；a couple提出大于25bps；数位上调中性利率（Weisberger摘录）",
   "indicator": "fedfunds"
  },
  {
@@ -709,43 +733,19 @@
   "prev": "—",
   "consensus": "—",
   "why": "航空与邮轮客户运营",
-  "status": "预计（StockTitan）"
- },
- {
-  "date": "2026-12-31",
-  "time": "",
-  "country": "US",
-  "type": "Economic data",
-  "event": "US Chicago PMI（12月，日期待确认）",
-  "importance": "Medium",
-  "prev": "未入库",
-  "consensus": "未入库",
-  "why": "年末制造业景气",
-  "status": "预计（Trading Economics）"
+  "status": "已过期：后续安排未核实"
  },
  {
   "date": "2026-12-31",
   "time": "",
   "country": "Global",
   "type": "Holiday",
-  "event": "日本、韩国休市（至1月3日）；香港、澳大利亚半日市",
+  "event": "日本、韩国休市（至1月3日）；香港、伦敦、澳大利亚半日市",
   "importance": "Medium",
   "prev": "—",
   "consensus": "—",
   "why": "年末流动性",
-  "status": "已公布（AP）"
- },
- {
-  "date": "2026-12-31",
-  "time": "",
-  "country": "CN",
-  "type": "Policy",
-  "event": "习近平新年贺词",
-  "importance": "Medium",
-  "prev": "—",
-  "consensus": "—",
-  "why": "经济与对美关系表述",
-  "status": "预计（Saxo）"
+  "status": "已发生：恒指半日市+0.22%收22,773.48（Longbridge）"
  },
  {
   "date": "2026-12-31",
@@ -757,8 +757,20 @@
   "prev": "未入库",
   "consensus": "制造业49.4；非制造业49.7（Trading Economics）",
   "why": "休战延期后的出口订单",
-  "status": "预计",
+  "status": "已公布：制造业49.5（前值49.4），非制造业50.5（前值49.7）（FXStreet）",
   "indicator": "pmi"
+ },
+ {
+  "date": "2026-12-31",
+  "time": "11:00",
+  "country": "CN",
+  "type": "Policy",
+  "event": "习近平新年贺词",
+  "importance": "Medium",
+  "prev": "—",
+  "consensus": "—",
+  "why": "经济与对美关系表述",
+  "status": "预计：北京时间19:00播出（惯例），内容未核实"
  },
  {
   "date": "2026-12-31",
@@ -771,6 +783,18 @@
   "consensus": "未入库",
   "why": "11月非农−6k后的劳动力市场",
   "status": "预计（AP：周四）"
+ },
+ {
+  "date": "2026-12-31",
+  "time": "19:00",
+  "country": "US",
+  "type": "Market",
+  "event": "美债提前收市（14:00 ET）；Fed H.4.1",
+  "importance": "Low",
+  "prev": "—",
+  "consensus": "—",
+  "why": "年末流动性",
+  "status": "Confirmed（Weisberger）"
  },
  {
   "date": "2027-01-01",
@@ -795,6 +819,30 @@
   "consensus": "Trump 12月27日称不签也不否决",
   "why": "法案生效；中方可能稀土反制",
   "status": "预计生效（Euronews）；中方：推动实施即反制"
+ },
+ {
+  "date": "2027-01-01",
+  "time": "",
+  "country": "US",
+  "type": "Policy",
+  "event": "美国精炼铜进口关税15%生效（2028年起30%，据报道）",
+  "importance": "Medium",
+  "prev": "—",
+  "consensus": "—",
+  "why": "铜价、矿业与加工客户成本",
+  "status": "据报道（Longbridge引白宫12月30日消息，白宫原文未核实）"
+ },
+ {
+  "date": "2027-01-01",
+  "time": "",
+  "country": "Global",
+  "type": "Holiday",
+  "event": "元旦：英美港中等主要市场休市",
+  "importance": "Low",
+  "prev": "—",
+  "consensus": "—",
+  "why": "流动性",
+  "status": "Confirmed"
  },
  {
   "date": "2027-01-03",

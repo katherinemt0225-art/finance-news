@@ -1,5 +1,72 @@
 [
  {
+  "date": "2026-12-31",
+  "title": "Market & AI Intelligence Report",
+  "subtitle": "2026年12月31日｜星期四｜09:00 UK Time · 覆盖 12月30日早—12月31日早",
+  "file": "briefings/2026-12-31.html",
+  "headline": "鹰派FOMC纪要 × 美股连跌三天、Russell −1.5% × 伊朗打击报道推Brent +3.7% × 中国制造业PMI 49.5 × 港股全年 −11%",
+  "regime": {
+   "label": "利率与油价双压：Fed路径上移、地缘风险回到能源",
+   "basis": "Interpretation（基于报告事实，非模型打分；行情来自newsletter与Reuters）",
+   "evidence": [
+    "纪要：almost all认为进一步加息可能合适，a couple提出>25bps（Weisberger）",
+    "S&P −0.84%，Russell 2000 −1.53%，11个板块全跌（Weisberger）",
+    "VIX 16.82（+8.17%）",
+    "Brent 04:20 GMT $87.43（+3.7%）（Reuters）",
+    "10Y 5.06%（−1bp），2s10s +23bp"
+   ]
+  },
+  "missed": [
+   "FOMC纪要偏鹰：almost all支持继续加息，a couple提出>25bps，数位上调中性利率",
+   "S&P −0.84%至7,331.44，连跌三天；Russell 2000 −1.53%",
+   "NYT：Trump考虑再打伊朗；胡塞袭击沙特能源设施，Brent +3.7%",
+   "中国12月制造业PMI 49.5，非制造业50.5",
+   "恒指半日市收22,773.48，全年−11.15%，恒生科技−36%",
+   "Chicago PMI 53.9（预期56.4）；EIA库存+496万桶",
+   "Oracle据报从Broadcom获最多$157亿芯片融资",
+   "亚洲银行网络攻击约$2,000万未授权转账",
+   "SMFG取得Yes Bank控股权",
+   "英国房价全年−0.1%（Nationwide）"
+  ],
+  "banking": [
+   {
+    "sector": "全行业 / 利率",
+    "change": "纪要偏鹰，可能>25bps；中性利率上调",
+    "opportunity": "利率上限与掉期；长端固定利率锁定",
+    "risk": "小盘高杠杆客户利息覆盖率下降"
+   },
+   {
+    "sector": "Energy & Resources",
+    "change": "Brent +3.7%；美国精炼铜关税（据报道）",
+    "opportunity": "collar价格对冲；矿业预付款融资",
+    "risk": "油价区间变宽；进口铜加工成本上升"
+   },
+   {
+    "sector": "TMT / Data Centres",
+    "change": "Oracle—Broadcom $157亿芯片融资（据报道）；NRG $32亿电厂",
+    "opportunity": "数据中心电力项目融资、设备租赁",
+    "risk": "承租人集中、vendor financing循环"
+   },
+   {
+    "sector": "FIG / 支付",
+    "change": "亚洲银行网络攻击、中国收紧支付控制、招行接入Whale",
+    "opportunity": "多银行支付通道、代币化跨境结算",
+    "risk": "付款延迟影响营运资金"
+   },
+   {
+    "sector": "Consumer & Real Estate（UK/US）",
+    "change": "英国房价−0.1%；美国餐饮破产创纪录",
+    "opportunity": "健康零售商库存ABL",
+    "risk": "可选消费与餐饮违约"
+   }
+  ],
+  "knowledge": {
+   "term": "Neutral Rate (r*)",
+   "zh": "中性利率",
+   "text": "既不刺激也不抑制经济的政策利率水平，无法直接观测，只能估计。12月FOMC纪要称数位与会者因投资需求和生产率增长上调了中性利率估计。中性利率越高，当前4.00%–4.25%的利率就越不算紧，继续加息的理由越充分；对借款人而言，这意味着利率“回到低位”的预期需要下调。"
+  }
+ },
+ {
   "date": "2026-12-30",
   "title": "Market & AI Intelligence Report",
   "subtitle": "2026年12月30日｜星期三｜09:00 UK Time · 覆盖 12月29日早—12月30日早",

@@ -1,5 +1,622 @@
 [
  {
+  "id": "e-2026-12-31-fomc-minutes-hawkish",
+  "date": "2026-12-31",
+  "published": "2026-12-31",
+  "importance": 5,
+  "category": "Policy",
+  "market": "Rates",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "FOMC纪要：几乎所有与会者认为进一步加息可能合适，“a couple”提出大于25bps",
+  "summary": "12月会议纪要偏鹰：全员支持加息至4.00%–4.25%，almost all支持继续加息，数位上调中性利率估计。",
+  "facts": "Weisberger摘录：所有与会者支持12月9日加息；“almost all judged that further increases would likely be appropriate”；“a couple”称若通胀未令人信服地改善，“increases larger than 25 basis points could become appropriate”；数位因投资需求和生产率上调中性利率估计；工资增长“moderate and broadly consistent with the 2% goal”。AFP：利率期货显示1月与3月均加息概率约60%。纪要后FedWatch 1月概率未核实。",
+  "interpretation": "继续加息已被定价，新信息是“大于25bps”的可能和中性利率上调，意味着本轮终点可能高于市场此前假设。",
+  "so_what": "浮动利率客户应按2027年至少再加两次做压力测试；长端未跟涨，是锁定固定利率的相对窗口。",
+  "watch": [
+   "1月8日NFP",
+   "1月13日CPI",
+   "1月26–27日FOMC异议票"
+  ],
+  "chain": [
+   "鹰派纪要",
+   "短端路径上移",
+   "小盘与高杠杆承压"
+  ],
+  "sources": [
+   {
+    "name": "Dave Weisberger / The Fed Up Report：Closing Recap, Wednesday December 30, 2026（newsletter）",
+    "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-wednesday-8a5",
+    "date": "2026-12-30",
+    "type": "newsletter"
+   },
+   {
+    "name": "AFP（经 Malay Mail）：Asian markets stumble at year-end as Fed rate fears weigh",
+    "url": "https://www.malaymail.com/news/money/2026/12/31/asian-markets-stumble-at-year-end-as-fed-rate-fears-weigh/249093",
+    "date": "2026-12-31",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "fedfunds",
+   "dotplot"
+  ]
+ },
+ {
+  "id": "e-2026-12-31-us-stocks-dec30-close",
+  "date": "2026-12-31",
+  "published": "2026-12-31",
+  "importance": 4,
+  "category": "Markets",
+  "market": "Equities",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "美股连跌三天：S&P −0.84%，Russell 2000 −1.53%，11个板块全跌",
+  "summary": "12月30日S&P 500收7,331.44，Nasdaq 24,729.82，Dow 49,962.51，VIX升至16.82。",
+  "facts": "S&P 500 7,331.44（−0.84%），Nasdaq 24,729.82（−0.83%），Dow 49,962.51（−0.98%），Russell 2000 2,645.17（−1.53%）；XLV −0.56%最好，XLB −1.70%最差；VIX 16.82（+8.17%）；CrowdStrike +3.41%，Micron −1.98%，Coinbase −3.22%，Meta盘后−2.34%（Weisberger）。",
+  "interpretation": "下跌由Fed路径驱动，小盘股对浮动利率最敏感；全面下跌说明是整体降风险。",
+  "so_what": "年末风险偏好走弱，1月发行窗口开局可能偏谨慎。",
+  "watch": [
+   "1月4–5日Santa Claus窗口",
+   "VIX能否回到16以下"
+  ],
+  "chain": [
+   "纪要偏鹰",
+   "小盘领跌",
+   "风险偏好下降"
+  ],
+  "sources": [
+   {
+    "name": "Dave Weisberger / The Fed Up Report：Closing Recap, Wednesday December 30, 2026（newsletter）",
+    "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-wednesday-8a5",
+    "date": "2026-12-30",
+    "type": "newsletter"
+   }
+  ],
+  "indicators": [
+   "vix"
+  ]
+ },
+ {
+  "id": "e-2026-12-31-oil-iran-strike-report",
+  "date": "2026-12-31",
+  "published": "2026-12-31",
+  "importance": 5,
+  "category": "Geopolitics",
+  "market": "Commodities",
+  "geography": "INTL",
+  "regions": [
+   "INTL",
+   "US"
+  ],
+  "sectors": [
+   "Energy & Resources"
+  ],
+  "companies": [],
+  "themes": [
+   "global-trade"
+  ],
+  "verification": "media",
+  "title": "NYT称Trump考虑再打伊朗，胡塞袭击沙特能源设施，Brent亚洲早盘+3.7%至$87.43",
+  "summary": "Brent涨$3.11至$87.43，WTI涨$2.92至$79.28（04:20 GMT）。",
+  "facts": "Reuters：Brent +3.7%至$87.43、WTI +3.8%至$79.28（04:20 GMT）；NYT援引美以官员称Trump考虑新一轮打击伊朗，未做最终决定；胡塞宣称袭击Najran、Jazan能源设施及Yanbu以东Aramco泵站；利雅得危险警报约10分钟后解除。前一日WTI收$77.10（−2.11%，Weisberger）。",
+  "interpretation": "供应过剩叙事被地缘风险打断；霍尔木兹与红海风险叠加会扩大油价波动区间。",
+  "so_what": "能源客户宜用collar管理更宽的价格区间；油价上行抬高通胀与Fed加息理由。",
+  "watch": [
+   "美国是否宣布行动",
+   "霍尔木兹航运",
+   "OPEC+回应"
+  ],
+  "chain": [
+   "伊朗打击报道",
+   "油价跳涨",
+   "通胀预期上行"
+  ],
+  "sources": [
+   {
+    "name": "Reuters（经 Business Recorder）：Oil prices up nearly 4% following report that US is weighing new Iran strikes",
+    "url": "https://www.brecorder.com/news/40456135/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes",
+    "date": "2026-12-31",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "brent",
+   "wti"
+  ]
+ },
+ {
+  "id": "e-2026-12-31-china-pmi-dec",
+  "date": "2026-12-31",
+  "published": "2026-12-31",
+  "importance": 4,
+  "category": "Macro",
+  "market": "Macro",
+  "geography": "CN",
+  "regions": [
+   "CN"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "global-trade"
+  ],
+  "verification": "media",
+  "title": "中国12月官方制造业PMI 49.5，连续第三个月收缩；非制造业50.5",
+  "summary": "制造业49.5（前值49.4），非制造业50.5（前值49.7）。",
+  "facts": "FXStreet：制造业49.5（前值49.4），非制造业50.5（前值49.7），称均符合预期；其标题写非制造业“50”，正文为50.5。本站此前记录TE预期为49.4/49.7。综合PMI与分项未入库。",
+  "interpretation": "服务与建筑改善、制造业仍收缩，政策支持偏内需与基建；消费补贴退坡将考验一季度。",
+  "so_what": "对华出口链客户订单恢复尚未出现。",
+  "watch": [
+   "新年贺词",
+   "1月20日LPR",
+   "RatingDog/财新PMI"
+  ],
+  "chain": [
+   "PMI",
+   "内需分化",
+   "政策加码预期"
+  ],
+  "sources": [
+   {
+    "name": "FXStreet：China's NBS Manufacturing PMI rises to 49.5 in December",
+    "url": "https://www.fxstreet.com/news/chinas-nbs-manufacturing-pmi-rises-to-495-in-december-non-manufacturing-pmi-improves-to-50-202612310132",
+    "date": "2026-12-31",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "pmi"
+  ]
+ },
+ {
+  "id": "e-2026-12-31-hk-year-end-close",
+  "date": "2026-12-31",
+  "published": "2026-12-31",
+  "importance": 3,
+  "category": "Markets",
+  "market": "Equities",
+  "geography": "HK",
+  "regions": [
+   "HK",
+   "CN"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [],
+  "verification": "media",
+  "title": "港股半日市恒指+0.22%收22,773.48，全年−11.15%，恒生科技全年−36%",
+  "summary": "2026年最后交易日：铜矿股领涨；全年恒指−11.15%，国企−13.02%，恒生科技−36.03%。",
+  "facts": "Longbridge（智通AI摘要）：恒指+49.67点至22,773.48，国企7,753.47（+0.28%），恒生科技3,528.55（+0.09%），成交HK$1,068.3亿；洛阳钼业+13.35%、五矿资源+14.91%、紫金+6.87%；归因于美国精炼铜关税调整（据报道1月1日15%、2028年30%）。AFP：上海全年约−9%，台北约+34%，首尔、东京约+20%。",
+  "interpretation": "亚洲按AI硬件暴露度分化；港股受AI估值回调、解禁与芯片摩擦压制。",
+  "so_what": "以港股估值为抵押的融资需关注年内回撤幅度。",
+  "watch": [
+   "1月1日芯片法案后的中方反应",
+   "1月解禁"
+  ],
+  "chain": [
+   "年末收官",
+   "全年分化"
+  ],
+  "sources": [
+   {
+    "name": "Longbridge（智通财经 AI 摘要）：HK Stocks Close (Dec 31)",
+    "url": "https://longbridge.com/en/news/310141180",
+    "date": "2026-12-31",
+    "type": "media"
+   },
+   {
+    "name": "AFP（经 Malay Mail）：Asian markets stumble at year-end as Fed rate fears weigh",
+    "url": "https://www.malaymail.com/news/money/2026/12/31/asian-markets-stumble-at-year-end-as-fed-rate-fears-weigh/249093",
+    "date": "2026-12-31",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-31-us-data-chicago-pmi-eia",
+  "date": "2026-12-31",
+  "published": "2026-12-31",
+  "importance": 3,
+  "category": "Macro",
+  "market": "Macro",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [],
+  "verification": "media",
+  "title": "Chicago PMI 53.9低于预期56.4；EIA原油库存+496万桶远超预期",
+  "summary": "12月30日美国数据：制造业景气放缓，原油库存大增。",
+  "facts": "Chicago PMI 53.9（WSJ预期56.4，RTTNews 56.0；前值57.4）；EIA原油+4.96M桶（WSJ预期−0.9M；前值+0.828M），汽油−0.5M；17周国库券$750亿，4.430%，bid-to-cover 3.15（Weisberger）。",
+  "interpretation": "增长放缓与政策收紧并存，对周期股不利。",
+  "so_what": "制造业客户订单可能边际放缓。",
+  "watch": [
+   "初请失业金",
+   "1月ISM"
+  ],
+  "chain": [
+   "PMI回落",
+   "增长放缓"
+  ],
+  "sources": [
+   {
+    "name": "Dave Weisberger / The Fed Up Report：Closing Recap, Wednesday December 30, 2026（newsletter）",
+    "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-wednesday-8a5",
+    "date": "2026-12-30",
+    "type": "newsletter"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-31-oracle-broadcom-openai-financing",
+  "date": "2026-12-31",
+  "published": "2026-12-31",
+  "importance": 4,
+  "category": "Corporate",
+  "market": "Credit",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "TMT",
+   "AI",
+   "Data Centres",
+   "Semis & Memory"
+  ],
+  "companies": [
+   "Oracle",
+   "Broadcom",
+   "OpenAI",
+   "Nvidia"
+  ],
+  "themes": [
+   "ai-infrastructure-financing"
+  ],
+  "verification": "reported",
+  "title": "据报道Oracle将从Broadcom获得最多$157亿，用于购买OpenAI定制芯片并出租",
+  "summary": "The Information报道（经CNBC）；另有标题称该$157亿设备融资背后是Nvidia，口径冲突。",
+  "facts": "CNBC引The Information：Oracle可能购买芯片并租给OpenAI，定制推理芯片可降低对Nvidia依赖。Let's Data Science、Crypto Briefing标题称Nvidia在背后（未核实）。MS观点：若AI支出停止，Oracle债券最先下跌（媒体标题）。",
+  "interpretation": "供应商融资把芯片商收入与客户信用捆绑，AI放缓时损失会沿链条同时出现。",
+  "so_what": "数据中心与设备融资要看承租人信用与租约期限。",
+  "watch": [
+   "Oracle债券利差",
+   "OpenAI融资"
+  ],
+  "chain": [
+   "vendor financing",
+   "杠杆上升",
+   "信用联动"
+  ],
+  "sources": [
+   {
+    "name": "CNBC：Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+    "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+    "date": "2026-12-30",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "deal": {
+   "type": "Vendor financing",
+   "size": "最多$157亿（据报道）",
+   "parties": [
+    "Oracle",
+    "Broadcom"
+   ]
+  }
+ },
+ {
+  "id": "e-2026-12-31-asia-bank-cyberattacks",
+  "date": "2026-12-31",
+  "published": "2026-12-31",
+  "importance": 4,
+  "category": "Regulation",
+  "market": "Banks",
+  "geography": "HK",
+  "regions": [
+   "HK",
+   "CN",
+   "INTL"
+  ],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "companies": [],
+  "themes": [],
+  "verification": "media",
+  "title": "亚洲银行网络攻击致约$2,000万未授权转账；中国银行收紧支付控制，HKMA要求加强防御",
+  "summary": "CNBC：四起攻击约$2,000万；Reuters：中国银行收紧支付控制；HKMA计划“AI vs AI”测试。",
+  "facts": "CNBC：四起针对亚洲银行的攻击导致约$2,000万未授权转账，客户2027年可能面临更严限额和更长等待。Reuters（消息人士）标题：中国银行在AI驱动网络攻击后收紧支付控制。The Standard、SCMP标题：HKMA呼吁加强防御、计划AI网络防御测试。",
+  "interpretation": "继渣打宕机后，亚洲银行风险从信用转向系统与运营。",
+  "so_what": "跨境付款审核变慢、限额下调，影响客户营运资金。",
+  "watch": [
+   "HKMA测试细则",
+   "渣打报告"
+  ],
+  "chain": [
+   "AI攻击",
+   "支付控制收紧",
+   "付款延迟"
+  ],
+  "sources": [
+   {
+    "name": "CNBC：Asian bank cyberattacks led to $20 million in unauthorized transfers",
+    "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+    "date": "2026-12-30",
+    "type": "media"
+   },
+   {
+    "name": "本站 feeds.json 标题汇总（FT/Reuters/Bloomberg/SCMP 等，正文未读）",
+    "url": "https://katherinemt0225-art.github.io/finance-news/",
+    "date": "2026-12-30",
+    "type": "headline"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-31-smfg-yes-bank",
+  "date": "2026-12-31",
+  "published": "2026-12-31",
+  "importance": 3,
+  "category": "Deal",
+  "market": "Banks",
+  "geography": "INTL",
+  "regions": [
+   "INTL"
+  ],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "companies": [
+   "SMFG",
+   "Yes Bank"
+  ],
+  "themes": [],
+  "verification": "reported",
+  "title": "SMFG取得印度Yes Bank控股权（FT称$57亿，另有报道约$81亿）",
+  "summary": "日本大银行扩张印度，金额口径不一。",
+  "facts": "FT标题：SMFG to take control of India’s Yes Bank in $5.7bn deal；Retail Banker International标题称约$81亿（可能含要约部分，未核实）。",
+  "interpretation": "日本银行在低增长本土之外寻找高增长资产。",
+  "so_what": "印度业务客户的主办行格局可能变化。",
+  "watch": [
+   "印度监管批准",
+   "公开要约条款"
+  ],
+  "chain": [
+   "跨境银行并购"
+  ],
+  "sources": [
+   {
+    "name": "本站 feeds.json 标题汇总（FT/Reuters/Bloomberg/SCMP 等，正文未读）",
+    "url": "https://katherinemt0225-art.github.io/finance-news/",
+    "date": "2026-12-30",
+    "type": "headline"
+   }
+  ],
+  "indicators": [],
+  "deal": {
+   "type": "M&A",
+   "size": "$57亿（FT）/约$81亿（Retail Banker International标题）",
+   "parties": [
+    "SMFG",
+    "Yes Bank"
+   ]
+  }
+ },
+ {
+  "id": "e-2026-12-31-cmb-ant-whale-sofi-stablecoin",
+  "date": "2026-12-31",
+  "published": "2026-12-31",
+  "importance": 3,
+  "category": "Banking",
+  "market": "Banks",
+  "geography": "CN",
+  "regions": [
+   "CN",
+   "HK",
+   "US",
+   "INTL"
+  ],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "companies": [
+   "China Merchants Bank",
+   "Ant International",
+   "SoFi",
+   "Paxos"
+  ],
+  "themes": [
+   "digital-infrastructure"
+  ],
+  "verification": "reported",
+  "title": "Tokenisation：招行加入蚂蚁Whale跨境结算平台；SoFi与Paxos向OCC申请支付稳定币",
+  "summary": "银行主导的代币化结算与美国GENIUS Act框架下的银行稳定币同步推进。",
+  "facts": "多家媒体标题：招行加入Whale，实现三市场7×24即时跨境转账；SoFi Bank、Paxos提交OCC申请；韩国银行1月起可接入区块链（标题级，正文未读）。",
+  "interpretation": "受监管平台上的代币化结算成为主流路径。",
+  "so_what": "7×24跨境结算可减少节假日资金占用。",
+  "watch": [
+   "GENIUS Act实施细则",
+   "Whale接入银行"
+  ],
+  "chain": [
+   "代币化存款",
+   "跨境结算提速"
+  ],
+  "sources": [
+   {
+    "name": "本站 feeds.json 标题汇总（FT/Reuters/Bloomberg/SCMP 等，正文未读）",
+    "url": "https://katherinemt0225-art.github.io/finance-news/",
+    "date": "2026-12-30",
+    "type": "headline"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-31-uk-nationwide-house-prices-2026",
+  "date": "2026-12-31",
+  "published": "2026-12-31",
+  "importance": 3,
+  "category": "Macro",
+  "market": "Macro",
+  "geography": "UK",
+  "regions": [
+   "UK"
+  ],
+  "sectors": [
+   "Real Estate & Infra",
+   "Banks"
+  ],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle",
+   "consumer-spending"
+  ],
+  "verification": "reported",
+  "title": "Nationwide：英国房价2026年同比−0.1%，为2023年以来首次年度下跌",
+  "summary": "月度数据与预期未核实；Nationwide预计利率进一步上升（标题）。",
+  "facts": "FT、Reuters、Bloomberg标题：全年−0.1%，首次年度下跌（Reuters称2024年以来）。Introducer Today标题：Nationwide预计利率进一步上升。",
+  "interpretation": "BoE 5-4投票、2月可能加息，按揭利率难降，房价持平。",
+  "so_what": "住宅开发销售价格假设应以持平为基准。",
+  "watch": [
+   "2月4日BoE",
+   "Halifax房价"
+  ],
+  "chain": [
+   "高按揭利率",
+   "房价持平",
+   "按揭新增放缓"
+  ],
+  "sources": [
+   {
+    "name": "本站 feeds.json 标题汇总（FT/Reuters/Bloomberg/SCMP 等，正文未读）",
+    "url": "https://katherinemt0225-art.github.io/finance-news/",
+    "date": "2026-12-30",
+    "type": "headline"
+   }
+  ],
+  "indicators": [
+   "bankrate"
+  ]
+ },
+ {
+  "id": "e-2026-12-31-us-restaurant-bankruptcies",
+  "date": "2026-12-31",
+  "published": "2026-12-31",
+  "importance": 2,
+  "category": "Credit",
+  "market": "Credit",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "Consumer & Retail"
+  ],
+  "companies": [],
+  "themes": [
+   "credit-cycle",
+   "consumer-spending"
+  ],
+  "verification": "media",
+  "title": "美国2026年餐饮破产至少790起，创纪录",
+  "summary": "BankruptcyData数据，经CNBC。",
+  "facts": "CNBC：2026年美国餐饮破产至少790起（BankruptcyData）。",
+  "interpretation": "高利率、人工成本与消费降级首先冲击餐饮。",
+  "so_what": "小企业信贷违约上升，需关注特许经营贷款。",
+  "watch": [
+   "1月零售销售"
+  ],
+  "chain": [
+   "高利率",
+   "小企业违约"
+  ],
+  "sources": [
+   {
+    "name": "CNBC：Restaurant bankruptcies hit record high in 2026",
+    "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+    "date": "2026-12-30",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2026-12-31-kalshi-coinbase-perps-stay",
+  "date": "2026-12-31",
+  "published": "2026-12-31",
+  "importance": 2,
+  "category": "Regulation",
+  "market": "Equities",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "FIG"
+  ],
+  "companies": [
+   "Coinbase",
+   "Kalshi"
+  ],
+  "themes": [],
+  "verification": "media",
+  "title": "纽约联邦法官暂停单一股票永续合约批准，Coinbase −3.22%",
+  "summary": "涉及Kalshi、Coinbase Derivatives、Bitnomial。",
+  "facts": "CNBC：法官在诉讼期间暂停相关批准；Coinbase −3.22%（Weisberger）。",
+  "interpretation": "加密衍生品向传统证券延伸遇到法律阻力。",
+  "so_what": "交易平台收入预期下调。",
+  "watch": [
+   "诉讼进展"
+  ],
+  "chain": [
+   "法院暂停",
+   "产品下架"
+  ],
+  "sources": [
+   {
+    "name": "CNBC：Bombshell court ruling takes down one of crypto’s hottest trades",
+    "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+    "date": "2026-12-30",
+    "type": "media"
+   },
+   {
+    "name": "Dave Weisberger / The Fed Up Report：Closing Recap, Wednesday December 30, 2026（newsletter）",
+    "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-wednesday-8a5",
+    "date": "2026-12-30",
+    "type": "newsletter"
+   }
+  ],
+  "indicators": []
+ },
+ {
   "id": "e-2026-12-30-us-stocks-dec29-close",
   "date": "2026-12-29",
   "published": "2026-12-30",
@@ -245,7 +862,7 @@
   "verification": "expectation",
   "title": "今晚19:00 London发布12月FOMC纪要，1月加息概率约82%",
   "summary": "12月加息至4.00%–4.25%，SEP 2027年末中位数4.625%；CME FedWatch显示1月再加息概率约82%。",
-  "facts": "StockTitan：SEP 2027年末中位数4.625%，18位官员中8位在4.875%；CME FedWatch 1月加息概率82%（引Yahoo）；纪要12月30日14:00 ET发布。Longbridge标题称约85%。Weisberger预计2027年加息50–75bps（个人观点）。",
+  "facts": "StockTitan：SEP 2027年末中位数4.625%，18位官员中8位在4.875%；CME FedWatch 1月加息概率82%（引Yahoo）；纪要12月30日14:00 ET发布。Longbridge标题称约85%。Weisberger预计2027年加息50–75bps（个人观点）。 结果（12月31日更新）：纪要显示almost all认为进一步加息可能合适，a couple提出大于25bps，数位上调中性利率；详见 e-2026-12-31-fomc-minutes-hawkish（Weisberger）。",
   "interpretation": "加息已被充分定价，纪要的意外更可能偏鸽；若强调通胀粘性，市场将开始定价1月之后的加息。",
   "so_what": "浮动利率客户的利息成本路径取决于纪要信号。",
   "watch": [
@@ -270,6 +887,12 @@
     "url": "https://longbridge.com/en/news/309835854",
     "date": "2026-12-29",
     "type": "media"
+   },
+   {
+    "name": "Dave Weisberger / The Fed Up Report：Closing Recap, Wednesday December 30, 2026（newsletter）",
+    "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-wednesday-8a5",
+    "date": "2026-12-30",
+    "type": "newsletter"
    }
   ],
   "indicators": [
@@ -543,7 +1166,7 @@
   "verification": "media",
   "title": "霍尔木兹袭击未阻止油价回落：Brent今早约$86",
   "summary": "Brent今早−1.3%至$86.01、WTI −1.3%至$77.94；周二WTI收$78.76；UKMTO称周一两艘油轮在阿曼附近被击中。",
-  "facts": "AP：Brent −1.3%至$86.01，WTI −1.3%至$77.94。Weisberger：WTI 2月合约周二收$78.76，Brent约$86.87，黄金$3,554.60（−1.46%）。StockTitan引UKMTO：周一两艘油轮在阿曼附近过霍尔木兹时被击中。CNBC标题：Trump称美国对霍尔木兹有“total control”。",
+  "facts": "AP：Brent −1.3%至$86.01，WTI −1.3%至$77.94。Weisberger：WTI 2月合约周二收$78.76，Brent约$86.87，黄金$3,554.60（−1.46%）。StockTitan引UKMTO：周一两艘油轮在阿曼附近过霍尔木兹时被击中。CNBC标题：Trump称美国对霍尔木兹有“total control”。 后续（12月31日）：WTI 12月30日收$77.10（−2.11%，EIA库存+496万桶）；12月31日因伊朗打击报道反弹，Brent $87.43（+3.7%，Reuters）。",
   "interpretation": "市场更相信供应不会中断，袭击成本体现在运费保险而非油价。",
   "so_what": "能源客户2027年预算不宜假设$90以上油价；中东航线贸易融资成本仍高。",
   "watch": [
