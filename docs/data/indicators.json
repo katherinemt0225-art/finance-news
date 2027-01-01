@@ -530,13 +530,13 @@
    "ust2y"
   ],
   "latest": {
-   "period": "2026-12-30 收盘",
-   "actual": "5.06%（平价收益率）",
+   "period": "2026-12-31 收盘",
+   "actual": "约5.21%（Treasury日度数据）；Xinhua 5.208%",
    "consensus": "—",
-   "previous": "5.07%（12月29日）",
-   "surprise": "−1bp；纪要后盘中由5.085%降至5.056%",
-   "released": "2026-12-30",
-   "source": "Dave Weisberger（newsletter）"
+   "previous": "5.06%（12月30日）",
+   "surprise": "约+15bp；1999年以来最高年末水平；2025年末4.18%",
+   "released": "2026-12-31",
+   "source": "StockTitan（引Treasury）；Xinhua（经The Star）"
   },
   "next": null
  },
@@ -997,11 +997,11 @@
    "wti"
   ],
   "latest": {
-   "period": "2026-12-31 04:20 GMT",
-   "actual": "$87.43",
+   "period": "2026-12-31 结算（3月合约）",
+   "actual": "$90.33",
    "consensus": "—",
-   "previous": "约$84.32（按Reuters涨幅推算）；Weisberger 12月30日读数约$85.10",
-   "surprise": "+$3.11（+3.7%），伊朗打击报道",
+   "previous": "$84.32",
+   "surprise": "+$6.01（+7.1%）；全年约+48%",
    "released": "2026-12-31",
    "source": "Reuters（经Business Recorder）"
   },
@@ -1039,13 +1039,13 @@
    "brent"
   ],
   "latest": {
-   "period": "2026-12-31 04:20 GMT",
-   "actual": "$79.28",
+   "period": "2026-12-31 结算（2月合约）",
+   "actual": "$80.87",
    "consensus": "—",
-   "previous": "$77.10（12月30日16:00 ET，Weisberger）",
-   "surprise": "+$2.92（+3.8%）；12月30日因EIA库存+496万桶跌2.11%",
+   "previous": "$76.36",
+   "surprise": "+$4.51（+5.9%）；全年约+41%",
    "released": "2026-12-31",
-   "source": "Reuters（经Business Recorder）；Weisberger"
+   "source": "Reuters（经Business Recorder）"
   },
   "next": null
  },
@@ -1084,12 +1084,12 @@
    "dxy"
   ],
   "latest": {
-   "period": "2026-12-30 16:16 London",
-   "actual": "1.2716",
+   "period": "2026-12-31 16:30 London",
+   "actual": "1.2688",
    "consensus": "—",
-   "previous": "1.2778（12月29日）",
-   "surprise": "−0.5%；美元走强",
-   "released": "2026-12-30",
+   "previous": "1.2732",
+   "surprise": "−0.3%；美元走强",
+   "released": "2026-12-31",
    "source": "Yahoo Finance delayed（本站market.json）"
   },
   "next": null
@@ -1126,13 +1126,13 @@
    "gbpusd"
   ],
   "latest": {
-   "period": "2026-12-30 收盘",
-   "actual": "106.99",
+   "period": "2026-12-31 16:20 London（盘中）",
+   "actual": "107.28",
    "consensus": "—",
-   "previous": "106.79",
-   "surprise": "+0.19%",
-   "released": "2026-12-30",
-   "source": "Dave Weisberger（newsletter）"
+   "previous": "107.00",
+   "surprise": "+0.26%",
+   "released": "2026-12-31",
+   "source": "Yahoo Finance delayed（本站market.json）"
   },
   "next": null
  },

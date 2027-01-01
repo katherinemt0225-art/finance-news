@@ -1,5 +1,631 @@
 [
  {
+  "id": "e-2027-01-01-oil-surges-iran-strike-weighing",
+  "date": "2027-01-01",
+  "published": "2027-01-01",
+  "importance": 5,
+  "category": "Commodities",
+  "market": "Commodities",
+  "geography": "Global",
+  "regions": [
+   "INTL",
+   "US"
+  ],
+  "sectors": [
+   "Energy & Resources"
+  ],
+  "companies": [],
+  "themes": [
+   "global-trade"
+  ],
+  "verification": "media",
+  "title": "Brent单日+7.1%至$90.33：Trump考虑再打伊朗，称“nothing imminent”",
+  "summary": "12月31日Brent结算$90.33（+$6.01），WTI $80.87（+5.9%）；全年Brent约+48%、WTI约+41%，为2021年以来最大年度涨幅。",
+  "facts": "Reuters：Brent（3月）+$6.01（+7.1%）至$90.33，WTI（2月）+$4.51（+5.9%）至$80.87；国家安全官员周三在Mar-a-Lago讨论方案（知情人士）；交易员押注上半年Fed加息三次；Saxo称假期流动性放大涨幅。FT（经Archyde）：Trump称“Nothing imminent, but Iran is misbehaving”；伊朗外长称“ready for war”；伊朗计划1月3日与五国外长会面；卡塔尔埃米尔与Trump通话；沙特联军称胡塞在红海部署漂雷。Archyde另有标题称Brent $91.59，与三家来源不一致，未采用。",
+  "interpretation": "油价从“库存过剩”切换到“供应风险”，并直接传导至长端利率与Fed加息定价。低流动性可能放大了涨幅，1月4日是检验。",
+  "so_what": "能源客户锁价窗口；航空、物流、化工客户一季度燃料成本预算需上调并考虑对冲。",
+  "watch": [
+   "1月3日伊朗与五国外长会",
+   "1月4日开盘油价能否守住$90",
+   "红海航运保险费率"
+  ],
+  "chain": [
+   "伊朗打击报道",
+   "Brent +7%",
+   "通胀预期与长端利率上行"
+  ],
+  "sources": [
+   {
+    "name": "Reuters（经 Business Recorder）：Oil prices surge 7pc",
+    "url": "https://www.brecorder.com/news/40456272/oil-prices-surge-7pc",
+    "date": "2027-01-01",
+    "type": "media"
+   },
+   {
+    "name": "Archyde（引 FT）：Trump Says Nothing Imminent on Iran Strikes as Oil Prices Surge",
+    "url": "https://www.archyde.com/trump-nothing-imminent-iran-strikes-prices-surge/",
+    "date": "2027-01-01",
+    "type": "media"
+   },
+   {
+    "name": "Xinhua（经 The Star）：U.S. stocks sink as oil surges on reports of possible strikes on Iran",
+    "url": "https://www.thestar.com.my/news/world/2027/01/01/us-stocks-sink-as-oil-surges-on-reports-of-possible-strikes-on-iran",
+    "date": "2027-01-01",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "brent",
+   "wti"
+  ]
+ },
+ {
+  "id": "e-2027-01-01-ust10y-5-21-year-end",
+  "date": "2027-01-01",
+  "published": "2027-01-01",
+  "importance": 5,
+  "category": "Rates",
+  "market": "Rates",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "美债10Y升至约5.21%，为1999年以来最高的年末水平",
+  "summary": "油价推动长端收益率单日约+15bp；30Y约5.569%。",
+  "facts": "StockTitan引Treasury日度数据：10Y 12月31日约5.21%（前一日5.06%，2025年末4.18%），为1999年以来最高年末水平；Xinhua：10Y约5.208%、30Y约5.569%。2Y收盘未核实。Reuters：交易员押注2027年上半年加息三次。",
+  "interpretation": "纪要后长端曾下行，油价一出即重新定价通胀风险与期限溢价。",
+  "so_what": "固定利率锁定的相对便宜期结束；再融资客户需按更高长端利率重做测算。",
+  "watch": [
+   "1月8日NFP",
+   "1月13日CPI",
+   "1月27日FOMC"
+  ],
+  "chain": [
+   "油价上涨",
+   "通胀预期",
+   "期限溢价上升"
+  ],
+  "sources": [
+   {
+    "name": "StockTitan：Stock Market Today, December 31, 2026",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+    "date": "2026-12-31",
+    "type": "media"
+   },
+   {
+    "name": "Xinhua（经 The Star）：U.S. stocks sink as oil surges on reports of possible strikes on Iran",
+    "url": "https://www.thestar.com.my/news/world/2027/01/01/us-stocks-sink-as-oil-surges-on-reports-of-possible-strikes-on-iran",
+    "date": "2027-01-01",
+    "type": "media"
+   },
+   {
+    "name": "Reuters（经 Business Recorder）：Oil prices surge 7pc",
+    "url": "https://www.brecorder.com/news/40456272/oil-prices-surge-7pc",
+    "date": "2027-01-01",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "ust10y",
+   "fedfunds"
+  ]
+ },
+ {
+  "id": "e-2027-01-01-us-stocks-2026-final-day",
+  "date": "2027-01-01",
+  "published": "2027-01-01",
+  "importance": 4,
+  "category": "Markets",
+  "market": "Equities",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [
+   "Industrials & Manufacturing",
+   "Energy & Resources"
+  ],
+  "companies": [
+   "JetBlue",
+   "Carnival",
+   "Norwegian Cruise Line",
+   "Exxon Mobil",
+   "Chevron"
+  ],
+  "themes": [],
+  "verification": "media",
+  "title": "美股2026年最后一天−0.9%；全年S&P +6.1%，2022年以来最弱",
+  "summary": "S&P 7,265.61（−0.90%），Nasdaq 24,493.17（−0.96%），Dow 49,520.78（−0.88%），Russell 2,621.44（−0.9%）；只有能源板块上涨。",
+  "facts": "AP：全年S&P +6.1%、Nasdaq +5.4%、Dow +3.0%、Russell +5.6%；本周S&P −2.2%、Russell −3%。StockTitan：12月S&P −1.08%；XLE +0.11%唯一上涨，XLI −1.49%、XLK −1.37%；JetBlue −13.13%、Norwegian −5.06%、Carnival −4.00%；XOM +1.19%、CVX +1.29%。VIX收盘未核实。",
+  "interpretation": "本周四天下跌分别由长端利率、纪要和油价推动，终点都是“利率更高更久”。",
+  "so_what": "2027年开局：估值不便宜、10Y>5.2%、Fed仍在加息，周期与高杠杆客户的股权融资窗口收窄。",
+  "watch": [
+   "1月4日开盘",
+   "1月5日Anthropic解禁"
+  ],
+  "chain": [
+   "油价",
+   "成本冲击",
+   "工业与航空领跌"
+  ],
+  "sources": [
+   {
+    "name": "AP（经 Yahoo Finance）：How major US stock indexes fared Thursday 12/31/2026",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html",
+    "date": "2026-12-31",
+    "type": "media"
+   },
+   {
+    "name": "StockTitan：Stock Market Today, December 31, 2026",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+    "date": "2026-12-31",
+    "type": "media"
+   },
+   {
+    "name": "Xinhua（经 The Star）：U.S. stocks sink as oil surges on reports of possible strikes on Iran",
+    "url": "https://www.thestar.com.my/news/world/2027/01/01/us-stocks-sink-as-oil-surges-on-reports-of-possible-strikes-on-iran",
+    "date": "2027-01-01",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "vix"
+  ],
+  "mover": {
+   "ticker": "JBLU",
+   "move": "−13.13%"
+  }
+ },
+ {
+  "id": "e-2027-01-01-chip-export-law-effective",
+  "date": "2027-01-01",
+  "published": "2027-01-01",
+  "importance": 5,
+  "category": "Policy",
+  "market": "Equities",
+  "geography": "US",
+  "regions": [
+   "US",
+   "CN"
+  ],
+  "sectors": [
+   "Semis & Memory",
+   "AI"
+  ],
+  "companies": [
+   "Nvidia"
+  ],
+  "themes": [
+   "global-trade",
+   "ai-regulation"
+  ],
+  "verification": "media",
+  "title": "芯片出口管制法1月1日未经签字生效；中方称将“坚决反制”",
+  "summary": "Export Controls Modernization Act of 2026：禁售Blackwell给中国、位置验证、对华批准须通知国会。",
+  "facts": "国会12月21日无反对通过（S.6088）；Trump 12月27日：“I will allow this misguided Legislation to move forward, but will not sign it”，按十日规则1月1日成为法律（Himagnet引Reuters）。条款：通知国会、禁售Blackwell、位置验证防转运、与盟友协调设备管制（Express Gazette引CNBC）。商务部12月22日、25日称将坚决反制；12月27日称两项贸易壁垒调查已完成、结论适时公布。Reuters 12月23日称中方考虑更广泛稀土限制甚至全面禁令（消息人士，未经官方确认）。罚则金额未核实。",
+  "interpretation": "法律生效已被定价，焦点转向中方反制的形式和时点；1月10日稀土暂停到期是低成本选项。",
+  "so_what": "对有对华出口或亚洲分销链的科技客户，合规与渠道审查成本上升；关注稀土供应对制造业客户的影响。",
+  "watch": [
+   "1月10日稀土暂停到期",
+   "商务部贸易壁垒调查结论",
+   "稀土禁令是否官宣"
+  ],
+  "chain": [
+   "芯片法生效",
+   "中方反制",
+   "稀土与供应链风险"
+  ],
+  "sources": [
+   {
+    "name": "Himagnet（转述 Reuters、商务部声明）：Chip Law Arrives 1 January; Beijing Weighs Rare Earth Curbs",
+    "url": "https://www.himagnet.com/news/chip-law-january-rare-earth-countermeasure-85764005.html",
+    "date": "2026-12-29",
+    "type": "media"
+   },
+   {
+    "name": "Express Gazette（引 CNBC）：U.S. chip export curbs take effect Jan. 1",
+    "url": "https://www.express-gazette.com/business-markets/u-s-chip-export-curbs-take-effect-jan-1-straining-the-trade-truce-with-beijing-337129",
+    "date": "2026-12-29",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2027-01-01-us-refined-copper-tariff-15",
+  "date": "2027-01-01",
+  "published": "2027-01-01",
+  "importance": 4,
+  "category": "Policy",
+  "market": "Commodities",
+  "geography": "US",
+  "regions": [
+   "US",
+   "INTL"
+  ],
+  "sectors": [
+   "Energy & Resources",
+   "Industrials & Manufacturing",
+   "Data Centres"
+  ],
+  "companies": [
+   "Freeport-McMoRan",
+   "Antofagasta",
+   "Hudbay",
+   "Southern Copper"
+  ],
+  "themes": [
+   "global-trade"
+  ],
+  "verification": "media",
+  "title": "美国精炼铜15%进口关税1月1日生效：COMEX铜+10%，Freeport +12.5%",
+  "summary": "COMEX 3月铜收$6.031/磅（+10.06%）；伦敦Antofagasta领涨矿业股。",
+  "facts": "StockTitan：COMEX铜（3月）$6.0310/磅（+10.06%）；FCX +12.53%、Hudbay +13.05%、Ivanhoe Electric +16.67%、Southern Copper +4.53%。Xinhua：15%关税自1月1日起。Share Talk：Antofagasta领涨伦敦矿业股。2028年升至30%为此前报道，白宫原文未核实。",
+  "interpretation": "美国境内铜价形成关税溢价；电缆、变压器、数据中心与电网capex成本上升。",
+  "so_what": "铜加工与电力设备客户原料成本上升；ABL中铜存货估值需区分境内外并提高折扣保守度。",
+  "watch": [
+   "美国境内外铜价差",
+   "数据中心项目成本超支"
+  ],
+  "chain": [
+   "铜关税",
+   "境内铜价+10%",
+   "电力设备与数据中心成本上升"
+  ],
+  "sources": [
+   {
+    "name": "StockTitan：Stock Market Today, December 31, 2026",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+    "date": "2026-12-31",
+    "type": "media"
+   },
+   {
+    "name": "Xinhua（经 The Star）：U.S. stocks sink as oil surges on reports of possible strikes on Iran",
+    "url": "https://www.thestar.com.my/news/world/2027/01/01/us-stocks-sink-as-oil-surges-on-reports-of-possible-strikes-on-iran",
+    "date": "2027-01-01",
+    "type": "media"
+   },
+   {
+    "name": "Share Talk：FTSE 100 Closes 2026 at 10,954",
+    "url": "https://www.share-talk.com/ftse-100-closes-2026-at-10954-as-london-matches-historic-six-year-winning-streak/",
+    "date": "2026-12-31",
+    "type": "media"
+   }
+  ],
+  "indicators": [],
+  "mover": {
+   "ticker": "FCX",
+   "move": "+12.53%"
+  }
+ },
+ {
+  "id": "e-2027-01-01-us-jobless-claims-dec26",
+  "date": "2027-01-01",
+  "published": "2027-01-01",
+  "importance": 3,
+  "category": "Economic data",
+  "market": "Rates",
+  "geography": "US",
+  "regions": [
+   "US"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "media",
+  "title": "US初请失业金18.8万（预期19.0万），续请163.7万",
+  "summary": "截至12月26日当周初请18.8万，前值修订为18.2万。",
+  "facts": "StockTitan引DOL：初请18.8万，预期19.0万（Dow Jones），前值修订18.2万；续请163.7万（−1,000，截至12月19日当周）。DOL原文未读。",
+  "interpretation": "劳动力市场仍紧，Fed没有理由因增长担忧放慢加息。",
+  "so_what": "强化上半年加息情景。",
+  "watch": [
+   "1月8日NFP"
+  ],
+  "chain": [
+   "初请低位",
+   "劳动力市场紧",
+   "加息持续"
+  ],
+  "sources": [
+   {
+    "name": "StockTitan：Stock Market Today, December 31, 2026",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+    "date": "2026-12-31",
+    "type": "media"
+   },
+   {
+    "name": "Xinhua（经 The Star）：U.S. stocks sink as oil surges on reports of possible strikes on Iran",
+    "url": "https://www.thestar.com.my/news/world/2027/01/01/us-stocks-sink-as-oil-surges-on-reports-of-possible-strikes-on-iran",
+    "date": "2027-01-01",
+    "type": "media"
+   }
+  ],
+  "indicators": [
+   "nfp",
+   "unemployment"
+  ]
+ },
+ {
+  "id": "e-2027-01-01-ftse-2026-up-10pct",
+  "date": "2027-01-01",
+  "published": "2027-01-01",
+  "importance": 3,
+  "category": "Markets",
+  "market": "Equities",
+  "geography": "UK",
+  "regions": [
+   "UK"
+  ],
+  "sectors": [
+   "Energy & Resources",
+   "Banks"
+  ],
+  "companies": [
+   "Antofagasta"
+  ],
+  "themes": [],
+  "verification": "media",
+  "title": "FTSE 100收10,954（+0.05%），2026年约+10%，连续第六年上涨",
+  "summary": "半日市连续第九天上涨；全年初步统计+10.3%（另一口径10.1%），追平1984–1989年纪录。",
+  "facts": "Share Talk：收10,954（+5.5点），收盘纪录仍为12月9日10,978.17；12月盘中曾超11,000；City预测2027年末11,650（预测）。本站快照：英国主要银行股小幅下跌（−0.1%至−0.4%），StanChart +0.4%。",
+  "interpretation": "英国指数的能源、矿业和银行权重使其在商品与利率上行环境下相对抗跌。",
+  "so_what": "英国上市客户股权融资环境相对美国更稳。",
+  "watch": [
+   "1月4日重开",
+   "2月4日BoE"
+  ],
+  "chain": [
+   "商品上涨",
+   "能源矿业权重",
+   "FTSE跑赢"
+  ],
+  "sources": [
+   {
+    "name": "Share Talk：FTSE 100 Closes 2026 at 10,954",
+    "url": "https://www.share-talk.com/ftse-100-closes-2026-at-10954-as-london-matches-historic-six-year-winning-streak/",
+    "date": "2026-12-31",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2027-01-01-hkma-dsib-monetary-stats-nov",
+  "date": "2027-01-01",
+  "published": "2027-01-01",
+  "importance": 3,
+  "category": "Banking",
+  "market": "Banking",
+  "geography": "HK",
+  "regions": [
+   "HK"
+  ],
+  "sectors": [
+   "Banks",
+   "FIG"
+  ],
+  "companies": [],
+  "themes": [
+   "interest-rate-cycle"
+  ],
+  "verification": "official",
+  "title": "HKMA：D-SIB名单不变；11月港元存款−0.2%、外币存款+0.4%",
+  "summary": "年度D-SIB评估维持不变；1–11月总存款+8.3%；外汇基金总资产HK$43,677亿。",
+  "facts": "HKMA 12月31日：D-SIB名单与2025年12月31日公布的相同。11月总存款+0.2%，港元存款−0.2%，外币存款+0.4%；1–11月总存款+8.3%、港元存款+6.3%。外汇基金截至11月30日总资产HK$43,677亿，较10月末+HK$384亿。",
+  "interpretation": "港元存款下降与美港息差扩大、年末港元流动性偏紧一致。",
+  "so_what": "关注HIBOR与港元贷款定价；本地大行资本缓冲要求不变。",
+  "watch": [
+   "HIBOR走势",
+   "1月FOMC后HKMA基本利率"
+  ],
+  "chain": [
+   "Fed加息",
+   "美港息差",
+   "港元存款流出"
+  ],
+  "sources": [
+   {
+    "name": "HKMA：Designation of Domestic Systemically Important Authorized Institutions",
+    "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100489.htm",
+    "date": "2026-12-31",
+    "type": "official"
+   },
+   {
+    "name": "HKMA：Monetary Statistics for November 2026",
+    "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100487.htm",
+    "date": "2026-12-31",
+    "type": "official"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2027-01-01-hk-fiscal-8m-ctc-tax",
+  "date": "2027-01-01",
+  "published": "2027-01-01",
+  "importance": 2,
+  "category": "Policy",
+  "market": "Fiscal",
+  "geography": "HK",
+  "regions": [
+   "HK"
+  ],
+  "sectors": [
+   "FIG"
+  ],
+  "companies": [],
+  "themes": [],
+  "verification": "official",
+  "title": "港府首8个月盈余HK$82亿（含发债）；企业财资中心税务优惠咨询总结发布",
+  "summary": "财政储备HK$6,737亿；FSTB与税务局修订DIPN 52。",
+  "facts": "港府：4–11月支出HK$5,040亿、收入HK$4,224亿，计入发债HK$1,419亿与偿还本金HK$521亿后盈余HK$82亿；财政储备HK$6,737亿（11月30日）。FSTB与IRD 12月31日发布CTC税务优惠咨询总结，并修订DIPN 52以行政方式落实部分建议。",
+  "interpretation": "不计发债收入仍为赤字，基建与支出更依赖债券融资；CTC优惠提升香港作为区域资金中心的吸引力。",
+  "so_what": "可与在港设资金池的跨国客户沟通资金中心结构与现金管理。",
+  "watch": [
+   "2月财政预算案"
+  ],
+  "chain": [
+   "发债融资",
+   "香港债市供给",
+   "银行承销"
+  ],
+  "sources": [
+   {
+    "name": "港府：Government's financial results for eight months ended November 30, 2026",
+    "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100435.htm",
+    "date": "2026-12-31",
+    "type": "official"
+   },
+   {
+    "name": "FSTB / IRD：consultation conclusions on tax concession regime for corporate treasury centres",
+    "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100460.htm",
+    "date": "2026-12-31",
+    "type": "official"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2027-01-01-iran-red-sea-mines-diplomacy",
+  "date": "2027-01-01",
+  "published": "2027-01-01",
+  "importance": 4,
+  "category": "Geopolitics",
+  "market": "Commodities",
+  "geography": "Middle East",
+  "regions": [
+   "INTL"
+  ],
+  "sectors": [
+   "Energy & Resources"
+  ],
+  "companies": [],
+  "themes": [
+   "global-trade"
+  ],
+  "verification": "media",
+  "title": "伊朗称“ready for war”，1月3日将与五国外长会面；沙特联军称胡塞在红海部署漂雷",
+  "summary": "Trump称无迫在眉睫的打击；卡塔尔埃米尔与Trump通话讨论降级。",
+  "facts": "FT（经Archyde）：Araqchi：“Do not threaten us. We are ready for war, more ready than any time before”；伊朗计划周日与卡塔尔、土耳其、沙特、埃及、巴基斯坦外长会面；沙特联军称胡塞“have begun deploying drifting naval mines in the Red Sea”。Reuters：沙特联军称摧毁瞄准利雅得商业大楼的弹道导弹；胡塞称加强对Najran、Jazan能源设施与Aramco泵站攻击。",
+  "interpretation": "外交降级窗口与军事升级并存；漂雷会长期抬高航运保险与绕航成本。",
+  "so_what": "亚欧贸易客户现金转换周期可能拉长，贸易融资期限需相应调整。",
+  "watch": [
+   "1月3日外长会",
+   "红海航运"
+  ],
+  "chain": [
+   "红海漂雷",
+   "航运成本上升",
+   "贸易融资期限拉长"
+  ],
+  "sources": [
+   {
+    "name": "Archyde（引 FT）：Trump Says Nothing Imminent on Iran Strikes as Oil Prices Surge",
+    "url": "https://www.archyde.com/trump-nothing-imminent-iran-strikes-prices-surge/",
+    "date": "2027-01-01",
+    "type": "media"
+   },
+   {
+    "name": "Reuters（经 Business Recorder）：Oil prices surge 7pc",
+    "url": "https://www.brecorder.com/news/40456272/oil-prices-surge-7pc",
+    "date": "2027-01-01",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2027-01-01-pentagon-china-taiwan-report",
+  "date": "2027-01-01",
+  "published": "2027-01-01",
+  "importance": 3,
+  "category": "Geopolitics",
+  "market": "Macro",
+  "geography": "CN",
+  "regions": [
+   "CN",
+   "US"
+  ],
+  "sectors": [],
+  "companies": [],
+  "themes": [
+   "global-trade"
+  ],
+  "verification": "media",
+  "title": "Pentagon报告：中国演练在台海冲突中阻止美军介入",
+  "summary": "报告称中国扩展了打击、封锁或夺取台湾的选项。",
+  "facts": "CNBC（12月31日）：Pentagon称中国演练了阻止美军介入台海冲突的方式，并扩大了打击、封锁或夺取台湾的选项。",
+  "interpretation": "与芯片法生效同日出现，增加美中关系在1月的紧张度。",
+  "so_what": "对台湾供应链依赖度高的科技客户，情景分析需纳入封锁风险。",
+  "watch": [
+   "中方对报告与芯片法的回应"
+  ],
+  "chain": [
+   "军事报告",
+   "美中紧张",
+   "科技供应链风险"
+  ],
+  "sources": [
+   {
+    "name": "CNBC：China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+    "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+    "date": "2026-12-31",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
+  "id": "e-2027-01-01-crypto-hack-losses-record-2026",
+  "date": "2027-01-01",
+  "published": "2027-01-01",
+  "importance": 2,
+  "category": "Banking",
+  "market": "Digital assets",
+  "geography": "Global",
+  "regions": [
+   "INTL"
+  ],
+  "sectors": [
+   "FIG"
+  ],
+  "companies": [
+   "Binance"
+  ],
+  "themes": [],
+  "verification": "media",
+  "title": "2026年加密货币被盗损失创纪录$91亿，较上年增逾两倍",
+  "summary": "Binance占大部分损失（CNBC）。",
+  "facts": "CNBC：2026年加密黑客损失增逾两倍至纪录$91亿，Binance占多数，最大事件之外的损失也在增加；标题称总盗窃约$100亿。",
+  "interpretation": "与亚洲银行网络攻击一起，运营与网络风险成为数字资产与支付业务的核心约束。",
+  "so_what": "银行代币化与稳定币业务需把托管与网络安全作为产品卖点和风险核心。",
+  "watch": [
+   "监管对交易所托管要求"
+  ],
+  "chain": [
+   "黑客损失",
+   "监管收紧",
+   "合规成本上升"
+  ],
+  "sources": [
+   {
+    "name": "CNBC：Crypto hack losses more than tripled to a record high in 2026",
+    "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+    "date": "2026-12-31",
+    "type": "media"
+   }
+  ],
+  "indicators": []
+ },
+ {
   "id": "e-2026-12-31-fomc-minutes-hawkish",
   "date": "2026-12-31",
   "published": "2026-12-31",
@@ -115,7 +741,7 @@
   "verification": "media",
   "title": "NYT称Trump考虑再打伊朗，胡塞袭击沙特能源设施，Brent亚洲早盘+3.7%至$87.43",
   "summary": "Brent涨$3.11至$87.43，WTI涨$2.92至$79.28（04:20 GMT）。",
-  "facts": "Reuters：Brent +3.7%至$87.43、WTI +3.8%至$79.28（04:20 GMT）；NYT援引美以官员称Trump考虑新一轮打击伊朗，未做最终决定；胡塞宣称袭击Najran、Jazan能源设施及Yanbu以东Aramco泵站；利雅得危险警报约10分钟后解除。前一日WTI收$77.10（−2.11%，Weisberger）。",
+  "facts": "Reuters：Brent +3.7%至$87.43、WTI +3.8%至$79.28（04:20 GMT）；NYT援引美以官员称Trump考虑新一轮打击伊朗，未做最终决定；胡塞宣称袭击Najran、Jazan能源设施及Yanbu以东Aramco泵站；利雅得危险警报约10分钟后解除。前一日WTI收$77.10（−2.11%，Weisberger）。 更新（1月1日）：12月31日Brent结算$90.33（+7.1%），WTI $80.87（+5.9%）（Reuters经Business Recorder）。",
   "interpretation": "供应过剩叙事被地缘风险打断；霍尔木兹与红海风险叠加会扩大油价波动区间。",
   "so_what": "能源客户宜用collar管理更宽的价格区间；油价上行抬高通胀与Fed加息理由。",
   "watch": [

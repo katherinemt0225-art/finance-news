@@ -1,5 +1,73 @@
 [
  {
+  "date": "2027-01-01",
+  "title": "Market & AI Intelligence Report",
+  "subtitle": "2027年1月1日｜星期五（元旦休市）｜09:00 UK Time · 覆盖 12月31日早—1月1日早",
+  "file": "briefings/2027-01-01.html",
+  "headline": "Brent +7.1%至$90 × 10Y升至约5.21% × 美股全年S&P +6.1% × 芯片法与铜关税1月1日生效 × 1月10日稀土暂停到期",
+  "regime": {
+   "label": "油价冲击叠加长端利率上行：2027年以“利率更高更久”开局",
+   "basis": "Interpretation（基于报告事实，非模型打分；行情来自AP、Reuters、StockTitan）",
+   "evidence": [
+    "Brent 结算$90.33（+7.1%），WTI $80.87（+5.9%）（Reuters）",
+    "10Y 约5.21%（+15bp），1999年以来最高年末水平（StockTitan引Treasury）",
+    "S&P −0.90%至7,265.61，只有能源板块上涨（AP、StockTitan）",
+    "交易员押注上半年加息三次（Reuters）",
+    "COMEX铜 +10.06%（铜关税）"
+   ]
+  },
+  "missed": [
+   "NYT报道Trump考虑再打伊朗，Brent单日+7.1%至$90.33，全年约+48%",
+   "Trump：“Nothing imminent, but Iran is misbehaving”",
+   "10Y升至约5.21%，30Y约5.57%",
+   "美股全线下跌：S&P −0.90%，全年+6.1%（2022年以来最弱）",
+   "芯片出口管制法1月1日未经签字生效；中方称将坚决反制",
+   "美国精炼铜15%关税生效，COMEX铜+10%，Freeport +12.5%",
+   "初请失业金18.8万（预期19.0万）",
+   "FTSE 100收10,954，全年约+10%，连续第六年上涨",
+   "HKMA：D-SIB不变；11月港元存款−0.2%",
+   "中国稀土出口管制暂停期1月10日到期",
+   "沙特联军称胡塞在红海部署漂雷"
+  ],
+  "banking": [
+   {
+    "sector": "全行业 / 利率",
+    "change": "10Y +15bp至约5.21%；市场押注上半年加息三次",
+    "opportunity": "浮动利率cap / collar；提前规划再融资",
+    "risk": "长短端同时上行，利息覆盖率承压"
+   },
+   {
+    "sector": "Energy & Resources",
+    "change": "Brent +7.1%；精炼铜15%关税生效",
+    "opportunity": "生产商锁价对冲；商品贸易融资",
+    "risk": "铜加工企业成本上升；ABL存货估值高估"
+   },
+   {
+    "sector": "Industrials / Transport",
+    "change": "航空邮轮重挫；红海漂雷",
+    "opportunity": "燃油对冲；延长贸易融资期限",
+    "risk": "燃料与航运延误压缩现金流"
+   },
+   {
+    "sector": "TMT / Data Centres",
+    "change": "芯片法生效；铜价推高电力设备成本",
+    "opportunity": "项目融资成本超支备用额度",
+    "risk": "capex超预算；对华收入下降"
+   },
+   {
+    "sector": "FIG / Hong Kong",
+    "change": "港元存款下降；CTC税务优惠落地",
+    "opportunity": "在港资金中心与现金管理",
+    "risk": "港元流动性偏紧推高HIBOR"
+   }
+  ],
+  "knowledge": {
+   "term": "Borrowing Base",
+   "zh": "借款基数",
+   "text": "ABL（资产支持贷款）中，按合格存货和应收账款乘以折扣率（advance rate）算出的可借额度上限。商品价格上涨会自动扩大借款基数——12月31日铜价因关税+10%就是例子。但若价格由关税或地缘事件推动、可能快速回吐，按市价算的额度会高估抵押品，价格回落后出现超额放款（overadvance）。因此波动期常用更保守的折扣率、平均价，并提高报告频率。"
+  }
+ },
+ {
   "date": "2026-12-31",
   "title": "Market & AI Intelligence Report",
   "subtitle": "2026年12月31日｜星期四｜09:00 UK Time · 覆盖 12月30日早—12月31日早",

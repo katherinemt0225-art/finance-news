@@ -745,7 +745,7 @@
   "prev": "—",
   "consensus": "—",
   "why": "年末流动性",
-  "status": "已发生：恒指半日市+0.22%收22,773.48（Longbridge）"
+  "status": "已发生：恒指半日市+0.22%收22,773.48（Longbridge）；FTSE 100收10,954（+0.05%）"
  },
  {
   "date": "2026-12-31",
@@ -770,7 +770,7 @@
   "prev": "—",
   "consensus": "—",
   "why": "经济与对美关系表述",
-  "status": "预计：北京时间19:00播出（惯例），内容未核实"
+  "status": "已播出（CGTN）：内容本站未核实"
  },
  {
   "date": "2026-12-31",
@@ -782,7 +782,7 @@
   "prev": "18.1万",
   "consensus": "未入库",
   "why": "11月非农−6k后的劳动力市场",
-  "status": "预计（AP：周四）"
+  "status": "已公布：18.8万（预期19.0万，前值修订18.2万）；续请163.7万（StockTitan引DOL）"
  },
  {
   "date": "2026-12-31",
@@ -794,7 +794,7 @@
   "prev": "—",
   "consensus": "—",
   "why": "年末流动性",
-  "status": "Confirmed（Weisberger）"
+  "status": "已发生：10Y收于约5.21%（+15bp）"
  },
  {
   "date": "2027-01-01",
@@ -818,7 +818,7 @@
   "prev": "—",
   "consensus": "Trump 12月27日称不签也不否决",
   "why": "法案生效；中方可能稀土反制",
-  "status": "预计生效（Euronews）；中方：推动实施即反制"
+  "status": "已生效：未经签字成为法律（十日规则）；中方称将坚决反制，具体措施未公布"
  },
  {
   "date": "2027-01-01",
@@ -830,7 +830,7 @@
   "prev": "—",
   "consensus": "—",
   "why": "铜价、矿业与加工客户成本",
-  "status": "据报道（Longbridge引白宫12月30日消息，白宫原文未核实）"
+  "status": "已生效：COMEX铜12月31日+10.06%至$6.031/磅；FCX +12.53%（StockTitan；Xinhua确认1月1日起15%）"
  },
  {
   "date": "2027-01-01",
@@ -857,6 +857,18 @@
   "status": "Confirmed；芯片法案将于1月1日未经签字生效，新国会关注执行监督"
  },
  {
+  "date": "2027-01-03",
+  "time": "",
+  "country": "Global",
+  "type": "Geopolitics",
+  "event": "伊朗与卡塔尔、土耳其、沙特、埃及、巴基斯坦外长会面（周日）",
+  "importance": "High",
+  "prev": "—",
+  "consensus": "—",
+  "why": "伊朗局势降级或升级信号；油价",
+  "status": "据报道（FT经Archyde）"
+ },
+ {
   "date": "2027-01-04",
   "time": "",
   "country": "US",
@@ -867,6 +879,19 @@
   "consensus": "—",
   "why": "指数调整资金流",
   "status": "Confirmed（StockTitan）"
+ },
+ {
+  "date": "2027-01-04",
+  "time": "15:00",
+  "country": "US",
+  "type": "Economic data",
+  "event": "US ISM 制造业 PMI（12月，日期待确认）",
+  "importance": "Medium",
+  "prev": "未入库",
+  "consensus": "未入库",
+  "why": "Chicago PMI回落后全国制造业景气",
+  "status": "预计（日期未核实）",
+  "indicator": "pmi"
  },
  {
   "date": "2027-01-05",
@@ -944,6 +969,18 @@
   "indicator": "nfp"
  },
  {
+  "date": "2027-01-09",
+  "time": "",
+  "country": "US",
+  "type": "Policy",
+  "event": "USTR 178项 Section 301 关税豁免到期（23:59 ET，据二手来源）",
+  "importance": "Medium",
+  "prev": "—",
+  "consensus": "—",
+  "why": "对华关税与中方稀土暂停到期相差一天",
+  "status": "据报道（Hechuanjie引91 FR 72610，未读原文）"
+ },
+ {
   "date": "2027-01-10",
   "time": "",
   "country": "US",
@@ -954,6 +991,18 @@
   "consensus": "中方12月18日确认推进进一步延期；长度未定，分析师预计约1个月",
   "why": "关税、出口链、贸易融资",
   "status": "已变更：延长至2027年7月10日（AP）；Asia Times 称稀土管制暂停同步延期"
+ },
+ {
+  "date": "2027-01-10",
+  "time": "",
+  "country": "CN",
+  "type": "Policy",
+  "event": "中国六项稀土及相关出口管制暂停期到期（商务部/海关总署2026年第58号公告）",
+  "importance": "High",
+  "prev": "暂停自2026年11月11日起",
+  "consensus": "商务部未说明后续安排",
+  "why": "续延、修改或失效；芯片法反制的低成本选项",
+  "status": "Confirmed（公告日期）；后续安排未公布"
  },
  {
   "date": "2027-01-13",
